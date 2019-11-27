@@ -103,6 +103,6 @@ Note: This is a case where we are not following the Microsoft Writing Style Guid
 
 ### Avoid Abbreviations
 
-Try not to use abbreviations [except for well known ones and some jargon](MKDOCS-MARKDOWN-GUIDE.md#abbreviations).
+Try not to use abbreviations [except for well known ones and some jargon](MkDocs-And-Custom-Markdown-Guide#abbreviations).
 Don't use "e.g." but use "for example".
 Don't use "i.e." but use "that is".
