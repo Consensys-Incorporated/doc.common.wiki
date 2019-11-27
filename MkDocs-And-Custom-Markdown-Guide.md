@@ -1,5 +1,3 @@
-# MkDocs And Markdown Guide
-
 Pegasys documentation is written using [Markdown](https://daringfireball.net/projects/markdown/) syntax.
 
 However, we use two flavours of this syntax:
