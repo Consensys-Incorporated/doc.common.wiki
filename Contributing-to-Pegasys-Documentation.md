@@ -150,7 +150,7 @@ contribution, easy testing, and peer review.
 To contribute changes, use the following workflow:
 
 1. [**Fork the repository**](https://github.com/PegaSysEng/doc.ethsigner/fork).
-1. **Clone your fork** to your computer with the `--recusive` option to retrieve the submodules.
+1. **Clone your fork** to your computer with the `--recursive` option to retrieve the submodules.
 1. **Create a topic branch** and name it appropriately.
   Starting the branch name with the issue number is a good practice and a reminder to fix only one
   issue in a pull request.
