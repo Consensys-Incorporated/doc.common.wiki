@@ -1,8 +1,10 @@
 :+1::tada: First off, thanks for taking the time to contribute! :tada::+1:
 
-Welcome to the EthSigner documentation repository. The following guidelines explain how to contribute
-to this repo. They are mostly guidelines, not rules. Use your best judgment,
-and feel free to propose changes to this document in a pull request.
+Welcome to the Pegasys documentation common repository. The following guidelines explain how to contribute
+to this repo and to all other Pegasys documentation repositories (they include this one as a Git submodule). 
+
+They are mostly guidelines, not rules. Use your best judgment,
+and feel free to propose changes to this document by editing this wiki.
 
 ## Table Of Contents
 
@@ -27,22 +29,21 @@ and feel free to propose changes to this document in a pull request.
 
 ## Code of Conduct
 
-This project and everyone participating in it is governed by the [EthSigner Code of Conduct](CODE-OF-CONDUCT.md).
-By participating, you are expected to uphold this code. Please report unacceptable behavior to [private@pegasys.tech].
+This project and everyone participating in it is governed by the [Pegasys Code of Conduct](../Contributor-Covenant-Code-of-Conduct).
+By participating, you are expected to uphold this code. Please report unacceptable behaviour to [private@pegasys.tech].
 
 ## I just have a quick question
 
 > **Note:** Please don't create an issue to ask a question.  You'll get faster results by using the
 resources below.
 
-* [EthSigner documentation]
 * [Gitter]
 
 ## How To Contribute
 
 ### Reporting Documentation Bugs
 
-This section guides you through submitting a bug report for documentation. Following these guidelines
+This section guides you through submitting a bug report for Pegasys documentation. Following these guidelines
 helps maintainers and the community understand your report and find related reports.
 
 Before creating bug reports, please check the [before-submitting-a-bug-report](#before-submitting-a-bug-report)
@@ -65,6 +66,7 @@ Bugs are tracked as [Jira issues](https://pegasys1.atlassian.net/secure/Dashboar
 Explain the problem and include additional details to help maintainers understand the problem:
 
 * **Use a clear and descriptive summary** for the issue to identify the problem.
+* If applicable, **provide the exact URL** of the content where you noticed an issue.
 * **Describe the problem** in as many details as possible. If screenshots will help to explain the
   problem, attach them in the report.
 * **Provide specific examples to demonstrate the steps**. Include links to files or GitHub projects,
@@ -92,9 +94,8 @@ Include details about your configuration and environment:
   example, in the URL `https://docs.ethsigner.pegasys.tech/en/stable/`, the version is `stable`.
 * **Which OS & version are you running?**
 * **Which browser and version are you using?**
-* **What version of Java are you running?** You can get the exact version by looking at the EthSigner
-  logfile during startup or copy/pasteable snippets, which you use in those examples.
-  If you're providing code snippets in the issue, use backticks (```) to format the snippets.
+
+If you're providing code snippets in the issue, use backticks (```) to format the snippets.
 
 ### Suggesting Enhancements
 
@@ -149,7 +150,7 @@ contribution, easy testing, and peer review.
 To contribute changes, use the following workflow:
 
 1. [**Fork the repository**](https://github.com/PegaSysEng/doc.ethsigner/fork).
-1. **Clone your fork** to your computer.
+1. **Clone your fork** to your computer with the `--recusive` option to retrieve the submodules.
 1. **Create a topic branch** and name it appropriately.
   Starting the branch name with the issue number is a good practice and a reminder to fix only one
   issue in a pull request.
@@ -171,7 +172,7 @@ To contribute changes, use the following workflow:
   Make the changes, commit them to your branch, and push to your remote fork.
 1. **After your PR is validated**, all tests have passed, and your branch has no conflicts with the
   target branch, you can **squash and merge** your PR, and you're done.
-  You contributed to the EthSigner documentation! Thanks!
+  You contributed to the Pegasys documentation! Thanks!
 
 ### Pull Requests
 
@@ -186,8 +187,8 @@ The process described here has several goals:
 
 To have your contribution considered by the approvers, follow these steps:
 
-1. Complete the CLA, as described in [CLA.md].
-1. Follow all instructions in [PULL-REQUEST-TEMPLATE.md](.github/pull_request_template.md).
+1. Complete the CLA, as described in CLA.md file of each repository.
+1. Follow all instructions in the pull request template.
 1. Follow the [Style Guides](#style-guides).
 1. After you submit your pull request, verify that all [status checks](https://help.github.com/articles/about-status-checks/)
   are passing.
@@ -210,7 +211,7 @@ changes. The guidelines are not automatically enforced but are recommended to ma
 consistent and enhance the user experience.
 
 If you are unfamiliar with Markdown syntax, see our [MKDocs Markdown guide](MKDOCS-MARKDOWN-GUIDE.md).
-Additionally, we have extensions that are available in the EthSigner documentation described in this guide.
+Additionally, we have extensions that are available in the Pegasys documentation described in this guide.
 
 ### Git Commit Messages & Pull-Request Messages
 
@@ -229,10 +230,7 @@ Additionally, we have extensions that are available in the EthSigner documentati
 | [`needs engineering approval`][search-label-needs-engineering-approval] | Pull requests which need to be approved from a technical person, mainly documentation PRs. |
 
 [private@pegasys.tech]: mailto:private@pegasys.tech
-[Gitter]: https://gitter.im/PegaSysEng/EthSigner
-[EthSigner documentation]: https://docs.ethsigner.pegasys.tech/
-[CLA.md]: ./CLA.md
-[Code Reviews]: /docs/community/code-reviews.md
+[Gitter]: https://gitter.im/PegaSysEng
 [MkDocs]: https://www.mkdocs.org/
-[Good First Issue]:https://pegasys1.atlassian.net/issues/?jql=project%20%3D%20ES%20AND%20resolution%20%3D%20Unresolved%20AND%20labels%20%3D%20GoodFirstIssue%20ORDER%20BY%20priority%20DESC
-[Help wanted issues]:https://pegasys1.atlassian.net/issues/?jql=project%20%3D%20ES%20AND%20resolution%20%3D%20Unresolved%20AND%20labels%20%3D%20HelpWanted%20ORDER%20BY%20priority%20DESC
+[Good First Issue]:https://pegasys1.atlassian.net/issues/?jql=project%20%3D%20PAN%20AND%20resolution%20%3D%20Unresolved%20AND%20labels%20%3D%20GoodFirstIssue%20ORDER%20BY%20priority%20DESC
+[Help wanted issues]:https://pegasys1.atlassian.net/issues/?jql=project%20%3D%20PAN%20AND%20resolution%20%3D%20Unresolved%20AND%20labels%20%3D%20HelpWanted%20ORDER%20BY%20priority%20DESC
