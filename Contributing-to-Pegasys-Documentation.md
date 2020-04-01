@@ -1,31 +1,25 @@
 :+1::tada: First off, thanks for taking the time to contribute! :tada::+1:
 
 Welcome to the Pegasys documentation common repository. The following guidelines explain how to contribute
-to this repo and to all other Pegasys documentation repositories (they include this one as a Git submodule). 
+to this repo and to all other Pegasys documentation repositories (they include this one as a Git submodule, see [details on how to contribute to this common repository](#common-submodule)). 
 
 They are mostly guidelines, not rules. Use your best judgment,
 and feel free to propose changes to this document by editing this wiki.
 
 ## Table Of Contents
 
-[Code of Conduct](#code-of-conduct)
-
-[I just have a quick question](#i-just-have-a-quick-question)
-
-[How To Contribute](#how-to-contribute)
-
-* [Reporting Documentation Bugs](#reporting-documentation-bugs)
-* [Suggesting Enhancements](#suggesting-enhancements)
-* [Your First Contribution](#your-first-contribution)
-* [Pull Requests](#pull-requests)
-
-[Style Guides](#style-guides)
-
-* [Java Style Guide](#java-code-style-guide)
-* [Coding Conventions](#coding-conventions)
-* [Git Commit Messages & Pull Request Messages](#git-commit-messages--pull-request-messages)
-
-[Pull Request Labels](#pull-request-labels)
+* [Code of Conduct](#code-of-conduct)
+* [I just have a quick question](#i-just-have-a-quick-question)
+* [How To Contribute](#how-to-contribute)
+    * [Reporting Documentation Bugs](#reporting-documentation-bugs)
+    * [Suggesting Enhancements](#suggesting-enhancements)
+    * [Your First Contribution](#your-first-contribution)
+    * [Pull Requests](#pull-requests)
+* [Style Guides](#style-guides)
+    * [Java Style Guide](#java-code-style-guide)
+    * [Coding Conventions](#coding-conventions)
+    * [Git Commit Messages & Pull Request Messages](#git-commit-messages--pull-request-messages)
+* [Pull Request Labels](#pull-request-labels)
 
 ## Code of Conduct
 
@@ -55,15 +49,22 @@ open a new issue and include a link to the original issue in the body of your ne
 
 #### Before Submitting A Bug Report
 
-* **Perform a [cursory search of project issues](https://pegasys1.atlassian.net/secure/Dashboard.jspa?selectPageId=10121)**
+* **Perform a cursory search of project issues**
   to see if the problem has already been reported. If it has **and the issue is still open**, add a comment
   to the existing issue instead of opening a new one.
+  Issues are listed in each project repository issues section:
+    * [Common doc repository issues](https://github.com/PegaSysEng/doc.common/issues) (this is this repos)
+    * [EthSigner doc issues](https://github.com/PegaSysEng/doc.ethsigner/issues)
+    * [Orion doc issues](https://github.com/PegaSysEng/doc.orion/issues)
 
 #### How To Submit A (Good) Bug Report
 
-Bugs are tracked as [Jira issues](https://pegasys1.atlassian.net/secure/Dashboard.jspa?selectPageId=10000).
+Bugs are tracked as Github issues (see links in previous section) in each project doc repository.
 
-Explain the problem and include additional details to help maintainers understand the problem:
+##### Common submodule issues
+As projects include a common submodule, you can either log issues related to this common part in the common repository Github issues.
+
+##### Explain the problem and include additional details to help maintainers understand the problem:
 
 * **Use a clear and descriptive summary** for the issue to identify the problem.
 * If applicable, **provide the exact URL** of the content where you noticed an issue.
@@ -78,7 +79,7 @@ Explain the problem and include additional details to help maintainers understan
 * **Include screenshots, a video, or both**, which show you following the described steps and clearly
   demonstrate the problem.
 
-Provide more context by answering these questions:
+##### Provide more context by answering these questions:
 
 * **Did the problem start happening recently** (e.g. after switching to a new version of the software)
   or was this always a problem?
@@ -88,7 +89,7 @@ Provide more context by answering these questions:
 * **Can you reliably reproduce the issue?** If not, provide details about how often the problem
   happens and under which conditions it normally happens.
 
-Include details about your configuration and environment:
+##### Include details about your configuration and environment:
 
 * **Which version of the documentation are you using?** The exact version is shown in the URL. For
   example, in the URL `https://docs.ethsigner.pegasys.tech/en/stable/`, the version is `stable`.
@@ -113,14 +114,18 @@ When you are creating an enhancement suggestion,
 
 #### Before Submitting An Enhancement Suggestion
 
-* **Perform a [cursory search of project issues](https://pegasys1.atlassian.net/secure/Dashboard.jspa?selectPageId=10121)**
-  to see whether the suggestion has been made already. If it has **and the issue is still open**, add a comment
+* **Perform a cursory search of project issues**
+  to see if the suggestion has already been made. If it has **and the issue is still open**, add a comment
   to the existing issue instead of opening a new one.
+  Issues are listed in each project repository issues section:
+    * [Common doc repository issues](https://github.com/PegaSysEng/doc.common/issues) (this is this repos)
+    * [EthSigner doc issues](https://github.com/PegaSysEng/doc.ethsigner/issues)
+    * [Orion doc issues](https://github.com/PegaSysEng/doc.orion/issues)
 
 #### How To Submit A (Good) Enhancement Suggestion
 
-Enhancement suggestions are tracked as
-[Jira issues](https://pegasys1.atlassian.net/secure/Dashboard.jspa?selectPageId=10000).
+Enhancement suggestions are tracked as Github issues (see links in previous section) in each project doc repository.
+
 Provide the following information:
 
 * **Use a clear and descriptive title** for the issue to identify the suggestion.
@@ -133,11 +138,16 @@ Provide the following information:
 
 ## Your First Contribution
 
-Start by looking through the issues that contain the Good First Issue and Help Wanted labels on the
-[Jira dashboard](https://pegasys1.atlassian.net/secure/Dashboard.jspa?selectPageId=10000):
+Start by looking through the issues that contain the `Good First Issue` and `Help Wanted` labels on the project documentation repository:
 
-* [Good First Issue]: issues that should only require a few lines of documentation.
-* [Help wanted issues]: issues that require more work than Good First Issue issues.
+* [Common doc repository issues](https://github.com/PegaSysEng/doc.common/issues) (this is this repos)
+* [EthSigner doc issues](https://github.com/PegaSysEng/doc.ethsigner/issues)
+* [Orion doc issues](https://github.com/PegaSysEng/doc.orion/issues)
+
+Issue labels:
+
+* `Good First Issue`: issues that should only require a few lines of documentation.
+* `Help wanted` issues: issues that require more work than Good First Issue issues.
 
 When you've identified an issue you want to work on, ping us on [Gitter], and we'll assign it to you.
 
@@ -162,12 +172,12 @@ To contribute changes, use the following workflow:
   * Displaying the doc with [MkDocs] in a preview mode enables you to check the rendering as explained
   in the [MkDocs And Markdown Guide](MKDOCS-MARKDOWN-GUIDE.md#preview-the-documentation).
 1. **Push your changes** to your remote fork (usually labeled as `origin`).
-1. **Create a pull request** on the EthSigner documentation repository. If the PR addresses an
-  existing Jira issue, include the issue number in the PR title in square brackets, such as
-  `[PAN-2374]`, for example.
-1. **Add the "documentation" label** to identify the type of your PR.
+1. **Create a pull request** on the related documentation repository. If the PR addresses an
+  existing Github issue, link it to the PR as instructed in [Github "Linking a pull request to an issue" help](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue).
+1. **Add the a label** to identify the type of your PR if it's not a regular documentation change. For instance changes in the CI should be labeled "DocOps" or bugs in code samples should be labeled "bug".
 1. **Ensure your changes are reviewed** by selecting the reviewers who should review your PR.
-  If you don't know who to choose, select the reviewers listed by GitHub or leave the option blank.
+  If you don't know who to choose or can't because you're not a maintainer yet, select the reviewers listed by GitHub or leave the option blank.
+    > **Note:** You can ask anyone in the Pegasys documentation team for review by selecting "Pliny team" as a reviewer.
 1. **Make any required changes** on your contribution, based on the reviewers' feedback.
   Make the changes, commit them to your branch, and push to your remote fork.
 1. **After your PR is validated**, all tests have passed, and your branch has no conflicts with the
@@ -223,14 +233,76 @@ Additionally, we have extensions that are available in the Pegasys documentation
 
 ## Pull-Request Labels
 
-| Label name                                                              | Description                                                                                |
-|-------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| [`work-in-progress`][search-label-work-in-progress]                     | Pull requests which are still being worked on, more changes will follow.                   |
-| [`requires-changes`][search-label-requires-changes]                     | Pull requests which need to be updated based on review comments and then reviewed again.   |
-| [`needs engineering approval`][search-label-needs-engineering-approval] | Pull requests which need to be approved from a technical person, mainly documentation PRs. |
+| Label name                   | Description                                                                                       |
+|------------------------------|---------------------------------------------------------------------------------------------------|
+| `bug`                        | Pull requests fixing a bug on the doc site or a doc code sample. Can be used together with DocOps |
+| `DocOps`                     | Pull requests making a change on CI system or the way doc is generated and published .            |
+| `work-in-progress`           | Pull requests which are still being worked on, more changes will follow.                          |
+| `requires-changes`           | Pull requests which need to be updated based on review comments and then reviewed again.          |
+| `needs engineering approval` | Pull requests which need to be approved from a technical person, mainly documentation PRs.        |
+
+## Common Submodule
+
+Each Pegasys doc repository includes a common submodule.
+It contains templates and scripts used on each of them and helps having a single place to update.
+
+### Structure
+
+The common submodule structure looks like the following:
+
+```
+.
+├── CLA.md
+├── CODE-OF-CONDUCT.md
+├── CONTRIBUTING.md
+├── LICENSE
+├── README.md
+├── build_tools
+│   ├── linkchecker
+│   ├── markdownlint
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── requirements.txt
+│   ├── scripts
+│   └── vale
+└── custom_theme
+    ├── 404.html
+    ├── assets
+    ├── favicon.ico -> ../../specific/favicon.ico
+    ├── logo.svg -> ../../specific/logo.svg
+    ├── main.html
+    ├── partials
+    └── template-404.html
+```
+
+Apart from the usual licence and readme files at the root of the common submodules, you will find two directories:
+
+#### build_tools
+
+Contains all the CI related scripts and configuration files
+
+`scripts` subdirectory contains shortcut scripts to run the CI jobs locally to test your changes. Read the README.md file in the script directory for more details.
+
+#### Custom_theme
+
+Contains the MkDocs custom HTML templates, CSS and JS scripts and images for our custom design.
+
+### Symbolic link
+
+#### Root scripts and files
+
+The common submodule contains files that have to be in the project root (`package.json` and `package-lock.json`). The real file is in common and a symbolic link points to it from the project root.
+
+#### Project logo
+
+The common submodule can't contain a logo that fits all projects. The logo is then created in a folder named "specific" (see for instance how it's done on [Orion's doc repos](https://github.com/PegaSysEng/doc.orion/tree/master/specific)) and symbolic links are pointing from the common directory to these files.
+
+### Handling the submodule with Git
+
+When you clone a Pegasys doc repository, make sure you use the `--recursive` option to also retrieve the submodule.
+
+If you did not use the `--recursive` option when first cloning the repository, you can fix this and update your local repository by running [`git submodule update --init`](https://git-scm.com/docs/git-submodule#Documentation/git-submodule.txt-update--init--remote-N--no-fetch--no-recommend-shallow-f--force--checkout--rebase--merge--referenceltrepositorygt--depthltdepthgt--recursive--jobsltngt--no-single-branch--ltpathgt82308203)
 
 [private@pegasys.tech]: mailto:private@pegasys.tech
 [Gitter]: https://gitter.im/PegaSysEng
 [MkDocs]: https://www.mkdocs.org/
-[Good First Issue]:https://pegasys1.atlassian.net/issues/?jql=project%20%3D%20PAN%20AND%20resolution%20%3D%20Unresolved%20AND%20labels%20%3D%20GoodFirstIssue%20ORDER%20BY%20priority%20DESC
-[Help wanted issues]:https://pegasys1.atlassian.net/issues/?jql=project%20%3D%20PAN%20AND%20resolution%20%3D%20Unresolved%20AND%20labels%20%3D%20HelpWanted%20ORDER%20BY%20priority%20DESC
