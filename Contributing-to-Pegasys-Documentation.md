@@ -18,7 +18,7 @@ feel free to propose changes to this document by editing this Wiki and ask on on
 
 ## Code of Conduct
 
-This project and everyone participating in it is governed by the [Pegasys Code of Conduct](Code-of-Conduct.md).
+This project and everyone participating in it is governed by the [Pegasys Code of Conduct](../Code-of-Conduct.md).
 By participating, you are expected to uphold this code. Please report unacceptable behaviour to [private@pegasys.tech].
 
 ## I just have a quick question
