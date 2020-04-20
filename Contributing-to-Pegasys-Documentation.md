@@ -1,25 +1,20 @@
 :+1::tada: First off, thanks for taking the time to contribute! :tada::+1:
 
 Welcome to the PegaSys documentation common repository. The following guidelines explain how to contribute
-to this repo and all other PegaSys documentation repositories. The PegaSys documentation repositories all include the common repository as a Git submodule. 
+to this repo and the other PegaSys documentation repositories. The PegaSys documentation repositories all include the common repository as a Git submodule. 
 
 They are mostly guidelines, not rules. Use your best judgment,
-and feel free to propose changes to this document by editing this Wiki.
+feel free to propose changes to this document by editing this Wiki and ask on on [Gitter] if you're not sure about anything.
 
 ## Table Of Contents
 
 * [Code of Conduct](#code-of-conduct)
 * [I just have a quick question](#i-just-have-a-quick-question)
-* [How To Contribute](#how-to-contribute)
-    * [Reporting Documentation Bugs](#reporting-documentation-bugs)
-    * [Suggesting Enhancements](#suggesting-enhancements)
-    * [Your First Contribution](#your-first-contribution)
-    * [Pull Requests](#pull-requests)
+* [PegaSys Documentation Repositories](#pegasys-documentation-repositories)
+* [Your First Contribution](#your-first-contribution)
+* [Contribution Workflow](#contribution-workflow)
 * [Style Guides](#style-guides)
-    * [Java Style Guide](#java-code-style-guide)
-    * [Coding Conventions](#coding-conventions)
-    * [Git Commit Messages & Pull Request Messages](#git-commit-messages--pull-request-messages)
-* [Pull Request Labels](#pull-request-labels)
+* [Common Submodule](#common-submodule)
 
 ## Code of Conduct
 
@@ -82,16 +77,12 @@ To contribute changes:
 
 ## Style Guides
 
-### Documentation Style Guide
-
 Use the [documentation guidelines and examples](DOC-STYLE-GUIDE.md) when you suggest documentation
 changes. The guidelines are not automatically enforced but are recommended to make the documentation
 consistent and enhance the user experience.
 
 If you are unfamiliar with Markdown syntax, see our [MKDocs Markdown guide](MKDOCS-MARKDOWN-GUIDE.md).
 Additionally, we have extensions that are available in the Pegasys documentation described in this guide.
-
-
 
 ## Common Submodule
 
