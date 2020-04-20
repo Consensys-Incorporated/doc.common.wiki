@@ -10,11 +10,11 @@ feel free to propose changes to this document by editing this Wiki and ask on on
 
 * [Code of Conduct](#code-of-conduct)
 * [I just have a quick question](#i-just-have-a-quick-question)
-* [PegaSys Documentation Repositories](#pegasys-documentation-repositories)
-* [Your First Contribution](#your-first-contribution)
-* [Contribution Workflow](#contribution-workflow)
-* [Style Guides](#style-guides)
-* [Common Submodule](#common-submodule)
+* [PegaSys documentation repositories](#pegasys-documentation-repositories)
+* [Your first contribution](#your-first-contribution)
+* [Contribution workflow](#contribution-workflow)
+* [Style guides](#style-guides)
+* [Common submodule](#common-submodule)
 
 ## Code of Conduct
 
@@ -25,7 +25,7 @@ By participating, you are expected to uphold this code. Please report unacceptab
 
 You'll get the quickest response by asking us on [Gitter]. 
 
-## PegaSys Documentation Repositories 
+## PegaSys documentation repositories 
 
 The PegSys documentation repositories are: 
 
@@ -34,7 +34,7 @@ The PegSys documentation repositories are:
     * [Orion doc issues](https://github.com/PegaSysEng/doc.orion)
     * [Teku doc issues](https://github.com/PegaSysEng/doc.teku)
 
-## Your First Contribution
+## Your first contribution
 
 Start by looking through the issues that contain the `Good First Issue` and `Help Wanted` labels on the project documentation repository. 
 
@@ -45,7 +45,7 @@ Issue labels:
 
 When you've identified an issue you want to work on, ping us on [Gitter], and we'll assign it to you. When you submit a pull request for your contribution, you must sign the [CLA](CLA.md) when prompted to contribute. 
 
-## Contribution Workflow
+## Contribution workflow
 
 The documentation is maintained by using the same contributor workflow in which everyone, without
 exception, suggests an enhancement by submitting a pull request (PR). This facilitates social
@@ -75,7 +75,7 @@ To contribute changes:
   target branch, a PegaSys docs maintainer will squash and merge your PR.
   You contributed to the Pegasys documentation! Thanks!
 
-## Style Guides
+## Style guides
 
 Use the [documentation guidelines and examples](DOC-STYLE-GUIDE.md) when you suggest documentation
 changes. The guidelines are not automatically enforced but are recommended to make the documentation
@@ -84,7 +84,7 @@ consistent and enhance the user experience.
 If you are unfamiliar with Markdown syntax, see our [MKDocs Markdown guide](MKDOCS-MARKDOWN-GUIDE.md).
 Additionally, we have extensions that are available in the Pegasys documentation described in this guide.
 
-## Common Submodule
+## Common submodule
 
 Each Pegasys doc repository includes a common submodule.
 It contains templates and scripts used on each of them and helps having a single place to update.
