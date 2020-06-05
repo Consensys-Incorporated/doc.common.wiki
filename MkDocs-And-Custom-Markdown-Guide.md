@@ -54,14 +54,27 @@ to ensure the Markdown is correctly understood and displayed.
 To preview documentation site locally:
 
 * [Install Python 3](https://www.python.org/downloads/)
-* Have PIP3 installed alongside Python 3.
-* Install all the required dependencies :
+* Create a virtual environment for the project running:
 
   ```bash
-  pip3 install -r common/build_tools/requirements.txt
+  python3 -m venv env
   ```
 
-* Run the following command in the project directory :
+  This will add an env dir in your project. Never commit it, it should be ignored by git but if not, ignore it 
+  and commit the changes in the .gitignore file.
+* Activate the virtual environment:
+
+  ```bash
+  source env/bin/activate
+  ```
+
+  Notice the `(env)` at the beginning of your prompt now, you activated the virtual environment.
+* Install all the required dependencies in this virtual environment:
+
+  ```bash
+  pip install -r common/build_tools/requirements.txt
+  ```
+* Run the following command in the project directory:
 
   ```bash
   mkdocs serve
@@ -69,10 +82,13 @@ To preview documentation site locally:
 
 * Follow the link displayed on the output of this command that
   looks like `[I 190206 18:48:47 server:298] Serving on http://127.0.0.1:8000`,
-  here connect to [http://127.0.0.1:8000]
+  here connect to http://127.0.0.1:8000
 
 You can let this doc server run while you work on the doc, it updates the local website
 automatically when you save changes in your Markdown files.
+
+_Note: Deactivate the virtual environment if you work on another Python project. To do so, run: `deactivate`
+See [Python 3 virtual environment doc](https://docs.python.org/3/library/venv.html) for more details._  
 
 >**Important**
 >
