@@ -51,10 +51,10 @@ Being proactive means anticipating user needs and guiding them through a process
 This most often takes the form of notes or tip messages alongside the main explanation.
 Put yourself in the user's shoes and consider what questions you would have when reading the documentation.
 
-Do not assume required steps are implied. Err on the side of including them if you are unsure.
+Do not assume required steps are implied, include them if you are unsure.
 
 Documenting good practices is also important.
-For example, instruct users to secure private keys and protect RPC endpoints a production environments.
+For example, instruct users to secure private keys and protect RPC endpoints on production environments.
 
 ### 4. Be Informative But Concise
 
@@ -62,6 +62,12 @@ We seek a balance between providing enough relevant information to help our user
 mental model of how software works without forcing them to read too much text or redundant detail.
 
 To provide additional detail, use sub-sections.
+
+### 5. Be Inclusive
+
+Consider that users who will read the docs are from different background and cultures and that they have different sensitivities.
+Avoid potential offensive terms and, for instance, prefer "allow list and deny list" to "white list and black list".
+We suggest to refer to [Google inclusive doc writing guide](https://developers.google.com/style/inclusive-documentation) and [Microsoft bias free writing guidelines](https://docs.microsoft.com/en-us/style-guide/bias-free-communication) as starting points.
 
 ## Writing Style Guide
 
