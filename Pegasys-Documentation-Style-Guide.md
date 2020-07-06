@@ -26,6 +26,7 @@ The guiding principles for the Pegasys documentation are:
 1. Keep it simple but technically correct
 1. Be proactive and suggest good practices
 1. Be informative and exhaustive.
+1. Be inclusive
 
 ### 1. Be Consistent
 
