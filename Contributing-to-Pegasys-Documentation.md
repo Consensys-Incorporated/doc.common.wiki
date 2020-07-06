@@ -29,10 +29,10 @@ You'll get the quickest response by asking us on [Gitter].
 
 The PegSys documentation repositories are: 
 
-    * [Common doc repository issues](https://github.com/PegaSysEng/doc.common) (this repo)
-    * [EthSigner doc issues](https://github.com/PegaSysEng/doc.ethsigner)
-    * [Orion doc issues](https://github.com/PegaSysEng/doc.orion)
-    * [Teku doc issues](https://github.com/PegaSysEng/doc.teku)
+* [Common doc repository issues](https://github.com/PegaSysEng/doc.common) (this repo)
+* [EthSigner doc issues](https://github.com/PegaSysEng/doc.ethsigner)
+* [Orion doc issues](https://github.com/PegaSysEng/doc.orion)
+* [Teku doc issues](https://github.com/PegaSysEng/doc.teku)
 
 ## Your first contribution
 
@@ -67,7 +67,7 @@ To contribute changes:
   existing Github issue, link it to the PR as instructed in [Github "Linking a pull request to an issue" help](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue).
 1. Add a label if relevant. For example, label changes in the CI "DocOps" and bugs in code samples "bug".
 1. Request a review by selecting the reviewers who should review your PR.
-  If you don't know who to choose or can't because you're not a maintainer yet, select the reviewers listed by GitHub or leave the option blank.
+  If you don't know who to choose or can't because you're not a maintainer yet, select the reviewers listed by GitHub or keep the default value.
     > **Note:** You can ask anyone in the Pegasys documentation team for review by selecting "Pliny team" as a reviewer.
 1. Make any required changes on your contribution, based on the reviewers' feedback.
   Make the changes, commit them to your branch, and push to your remote fork.
@@ -78,8 +78,8 @@ To contribute changes:
 ## Style guides
 
 Use the [documentation guidelines and examples](DOC-STYLE-GUIDE.md) when you suggest documentation
-changes. The guidelines are not automatically enforced but are recommended to make the documentation
-consistent and enhance the user experience.
+changes. The guidelines are not all automatically enforced but are recommended to make the documentation
+consistent and enhance the user experience. Check for errors before CI finds then using the [helper scripts](#build_tools).
 
 If you are unfamiliar with Markdown syntax, see our [MKDocs Markdown guide](MKDOCS-MARKDOWN-GUIDE.md).
 Additionally, we have extensions that are available in the Pegasys documentation described in this guide.
