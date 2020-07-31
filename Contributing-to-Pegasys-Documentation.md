@@ -84,6 +84,14 @@ consistent and enhance the user experience. Check for errors before CI finds the
 If you are unfamiliar with Markdown syntax, see our [MKDocs Markdown guide](MKDOCS-MARKDOWN-GUIDE.md).
 Additionally, we have extensions that are available in the Pegasys documentation described in this guide.
 
+## Latest version banner debug
+
+When built and hosted on ReadTheDocs, our doc sites display a warning banner for the latest versions only.
+
+As you don't have `/latest/` path when testing locally you need to use a small trick to test the banner changes locally before pushing your PR.
+
+Once the site is running locally using `mkdocs serve` and is visible on http://127.0.0.1:8000/ you can navigate to http://127.0.0.1:8000/#/latest/ to display the banner.
+
 ## Common submodule
 
 Each Pegasys doc repository includes a common submodule.
