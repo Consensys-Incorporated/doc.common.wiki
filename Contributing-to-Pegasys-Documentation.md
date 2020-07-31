@@ -14,6 +14,7 @@ feel free to propose changes to this document by editing this Wiki and ask on on
 * [Your first contribution](#your-first-contribution)
 * [Contribution workflow](#contribution-workflow)
 * [Style guides](#style-guides)
+* [Latest version banner debug](#latest-version-banner-debug)
 * [Common submodule](#common-submodule)
 
 ## Code of Conduct
