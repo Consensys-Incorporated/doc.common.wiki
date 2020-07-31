@@ -122,9 +122,23 @@ The common submodule can't contain a logo that fits all projects. The logo is th
 
 ### Handling the submodule with Git
 
+#### Retrieve the submodule
+
 When you clone a Pegasys doc repository, make sure you use the `--recursive` option to also retrieve the submodule.
 
 If you did not use the `--recursive` option when first cloning the repository, you can fix this and update your local repository by running [`git submodule update --init`](https://git-scm.com/docs/git-submodule#Documentation/git-submodule.txt-update--init--remote-N--no-fetch--no-recommend-shallow-f--force--checkout--rebase--merge--referenceltrepositorygt--depthltdepthgt--recursive--jobsltngt--no-single-branch--ltpathgt82308203)
+
+#### Update repos to the latest submodule version
+
+When in the doc repos, run the following commands (please understand then before dunning them):
+
+```
+cd common
+git checkout master && git pull
+cd ..
+git add common
+git commit -m "updating submodule to latest"
+```
 
 [private@pegasys.tech]: mailto:private@pegasys.tech
 [Gitter]: https://gitter.im/PegaSysEng
