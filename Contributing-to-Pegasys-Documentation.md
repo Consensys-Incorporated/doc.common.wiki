@@ -126,7 +126,7 @@ The common submodule can't contain a logo that fits all projects. The logo is th
 
 When you clone a Pegasys doc repository, make sure you use the `--recursive` option to also retrieve the submodule.
 
-If you did not use the `--recursive` option when first cloning the repository, you can fix this and update your local repository by running [`git submodule update --init`](https://git-scm.com/docs/git-submodule#Documentation/git-submodule.txt-update--init--remote-N--no-fetch--no-recommend-shallow-f--force--checkout--rebase--merge--referenceltrepositorygt--depthltdepthgt--recursive--jobsltngt--no-single-branch--ltpathgt82308203)
+If you did not use the `--recursive` option when first cloning the repository, or if you removed the common submodule directory and links you can fix this and update your local repository by running [`git submodule update --init`](https://git-scm.com/docs/git-submodule#Documentation/git-submodule.txt-update--init--remote-N--no-fetch--no-recommend-shallow-f--force--checkout--rebase--merge--referenceltrepositorygt--depthltdepthgt--recursive--jobsltngt--no-single-branch--ltpathgt82308203)
 
 #### Update repos to the latest submodule version
 
