@@ -107,13 +107,14 @@ Formatting the Markdown code helps reviewers and writers to navigate in the code
 A few basic rules:
 
 * Each file must contain a header composed of [meta-data](https://squidfunk.github.io/mkdocs-material/extensions/metadata/)
-  and ended by a specific comment.
+  and limited by 3 dashes `---`.
     Ex:
 
   ```markdown
+    ---
     title: Installation overview
     description: Overview and requirements to install the software
-    <!--- END of page meta data -->
+    ---
   ```
 
 * [As for other code](https://google.github.io/styleguide/javaguide.html#s4.4-column-limit),
