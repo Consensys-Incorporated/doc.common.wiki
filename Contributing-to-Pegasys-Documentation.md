@@ -19,21 +19,24 @@ feel free to propose changes to this document by editing this Wiki and ask on on
 
 ## Code of Conduct
 
-This project and everyone participating in it is governed by the [Pegasys Code of Conduct](../Code-of-Conduct.md).
-By participating, you are expected to uphold this code. Please report unacceptable behaviour to [private@pegasys.tech].
+This project and everyone participating in it is governed by the [Contributor Covenant Code of Conduct](Contributor-Covenant-Code-of-Conduct).
+By participating, you are expected to uphold this code. Please report unacceptable behaviour to [private-quorum@consensys.net].
 
 ## I just have a quick question
 
-You'll get the quickest response by asking us on [Gitter]. 
+You'll get the quickest response by asking us on [Discord]. 
 
-## PegaSys documentation repositories 
+## Consensys documentation repositories 
 
-The PegSys documentation repositories are: 
+The Consensys documentation repositories are: 
 
-* [Common doc repository issues](https://github.com/PegaSysEng/doc.common) (this repo)
-* [EthSigner doc issues](https://github.com/PegaSysEng/doc.ethsigner)
-* [Orion doc issues](https://github.com/PegaSysEng/doc.orion)
-* [Teku doc issues](https://github.com/PegaSysEng/doc.teku)
+* [Common doc repository](https://github.com/PegaSysEng/doc.common) (this repo)
+* [EthSigner doc](https://github.com/PegaSysEng/doc.ethsigner)
+* [Orion doc](https://github.com/PegaSysEng/doc.orion)
+* [Teku doc](https://github.com/PegaSysEng/doc.teku)
+* [Web3Signer doc](https://github.com/PegaSysEng/doc.eth2signer)
+* [GoQuorum doc](https://github.com/ConsenSys/doc.goquorum)
+* [Tessera doc](https://github.com/ConsenSys/doc.tessera)
 
 ## Your first contribution
 
@@ -44,12 +47,12 @@ Issue labels:
 * `Good First Issue`: issues that should only require a few lines of documentation.
 * `Help wanted` issues: issues that require more work than Good First Issue issues.
 
-When you've identified an issue you want to work on, ping us on [Gitter], and we'll assign it to you. When you submit a pull request for your contribution, you must sign the [CLA](CLA.md) when prompted to contribute. 
+When you've identified an issue you want to work on, ping us on [Discord], and we'll assign it to you. When you submit a pull request for your contribution, you must sign the [CLA](https://github.com/PegaSysEng/doc.common/blob/master/CLA.md) when prompted to contribute. 
 
 ## Contribution workflow
 
 The documentation is maintained by using the same contributor workflow in which everyone, without
-exception, suggests an enhancement by submitting a pull request (PR). This facilitates social
+exception, suggests an enhancement by submitting a [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests) (PR). This facilitates social
 contribution, easy testing, and peer review.
 
 To contribute changes:
@@ -69,16 +72,16 @@ To contribute changes:
 1. Add a label if relevant. For example, label changes in the CI "DocOps" and bugs in code samples "bug".
 1. Request a review by selecting the reviewers who should review your PR.
   If you don't know who to choose or can't because you're not a maintainer yet, select the reviewers listed by GitHub or keep the default value.
-    > **Note:** You can ask anyone in the Pegasys documentation team for review by selecting "Pliny team" as a reviewer.
+    > **Note:** You can ask anyone in the Consensys documentation team for review by selecting "Pliny team" as a reviewer.
 1. Make any required changes on your contribution, based on the reviewers' feedback.
   Make the changes, commit them to your branch, and push to your remote fork.
 1. After your PR is validated, all tests have passed, and your branch has no conflicts with the
   target branch, a PegaSys docs maintainer will squash and merge your PR.
-  You contributed to the Pegasys documentation! Thanks!
+  You contributed to the documentation! Thanks!
 
 ## Style guides
 
-Use the [documentation guidelines and examples](DOC-STYLE-GUIDE.md) when you suggest documentation
+Use the [documentation guidelines and examples](Documentation-Style-Guide) when you suggest documentation
 changes. The guidelines are not all automatically enforced but are recommended to make the documentation
 consistent and enhance the user experience. Check for errors before CI finds then using the [helper scripts](#build_tools).
 
@@ -104,11 +107,11 @@ Apart from the usual licence and readme files at the root of the common submodul
 
 Contains all the CI related scripts and configuration files
 
-`scripts` subdirectory contains shortcut scripts to run the CI jobs locally to test your changes. Read the README.md file in the script directory for more details.
+[`scripts` subdirectory](https://github.com/PegaSysEng/doc.common/tree/master/build_tools/scripts) contains shortcut scripts to run the CI jobs locally to test your changes.
 
 #### Custom_theme
 
-Contains the MkDocs custom HTML templates, CSS and JS scripts and images for our custom design.
+Common [custom_theme directory](https://github.com/PegaSysEng/doc.common/tree/master/custom_theme) contains the MkDocs custom HTML templates, CSS and JS scripts and images for our custom design.
 
 ### Symbolic link
 
@@ -116,9 +119,11 @@ Contains the MkDocs custom HTML templates, CSS and JS scripts and images for our
 
 The common submodule contains files that have to be in the project root (`package.json` and `package-lock.json`). The real file is in common and a symbolic link points to it from the project root.
 
-#### Project logo
+#### Project specific logos and favicon
 
-The common submodule can't contain a logo that fits all projects. The logo is then created in a folder named "specific" (see for instance how it's done on [Orion's doc repos](https://github.com/PegaSysEng/doc.orion/tree/master/specific)) and symbolic links are pointing from the common directory to these files.
+These images have to be in SVG format. The favicon is specific as its code includes a style to adapt it to dark and light browser themes. Check it before overriting!
+
+Images are in the /docs/images directory on each doc site as they are specific to each docs.
 
 ### Handling the submodule with Git
 
@@ -132,7 +137,7 @@ If you did not use the `--recursive` option when first cloning the repository, o
 
 When in the doc repos, run the following commands (please understand then before dunning them):
 
-```
+```bash
 cd common
 git checkout master && git pull
 cd ..
@@ -141,6 +146,6 @@ git commit -m "updating submodule to latest"
 ```
 
 [private@pegasys.tech]: mailto:private@pegasys.tech
-[Gitter]: https://gitter.im/PegaSysEng
+[Discord]: https://discord.gg/WRumvkY
 [MkDocs]: https://www.mkdocs.org/
-[MkDocs And Markdown Guide]: ../MkDocs-And-Custom-Markdown-Guide
+[MkDocs And Markdown Guide]: MkDocs-And-Custom-Markdown-Guide
