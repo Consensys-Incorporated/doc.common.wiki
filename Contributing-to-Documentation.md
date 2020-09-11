@@ -113,15 +113,13 @@ Contains all the CI related scripts and configuration files
 
 Common [custom_theme directory](https://github.com/PegaSysEng/doc.common/tree/master/custom_theme) contains the MkDocs custom HTML templates, CSS and JS scripts and images for our custom design.
 
-### Symbolic link
-
-#### Root scripts and files
+### Node Package Symbolic link
 
 The common submodule contains files that have to be in the project root (`package.json` and `package-lock.json`). The real file is in common and a symbolic link points to it from the project root.
 
-#### Project specific logos and favicon
+### Project specific logos and favicon
 
-These images have to be in SVG format. The favicon is specific as its code includes a style to adapt it to dark and light browser themes. Check it before overriting!
+These images have to be in SVG format. The favicon is specific as its code includes a style to adapt it to dark and light browser themes. Check it before overwritting!
 
 Images are in the /docs/images directory on each doc site as they are specific to each docs.
 
