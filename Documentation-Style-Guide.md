@@ -1,26 +1,26 @@
 ## Purpose of this Document
 
-This document contains guidelines to ensure the Pegasys documentation is consistent and well organised.
+This document contains guidelines to ensure our documentation is consistent and well organised.
 
-This is a living document and will evolve to better suit Pegasys users and contributors needs.
+This is a living document and will evolve to better suit users and contributors needs.
 
-> **Note:** Although not everything in this style guide is currently followed in the Pegasys
+> **Note:** Although not everything in this style guide is currently followed in the
 documentation, these guidelines are intended to be applied when writing new content and revising
 existing content.
 
 **The primary audience for this document is:**
 
-* Members of the Pegasys team
-* Developers and technical writers contributing to the Pegasys documentation
+* Members of the Consensys doc team
+* All developers and technical writers contributing to the Consensys documentation
 
 ## Mission Statement
 
-The Pegasys documentation contributes to a consistent and easy to understand experience for end users.
+The documentation contributes to a consistent and easy to understand experience for end users.
 We're focused on creating a great experience for both new and expert users of Ethereum clients.
 
 ## General Guidelines
 
-The guiding principles for the Pegasys documentation are:
+The guiding principles for the documentation are:
 
 1. Be consistent
 1. Keep it simple but technically correct
@@ -30,7 +30,7 @@ The guiding principles for the Pegasys documentation are:
 
 ### 1. Be Consistent
 
-Consistency is important to help our end users build a mental model of how Pegasys software works.
+Consistency is important to help our end users build a mental model of how our software works.
 By being consistent with our word choices, visual formatting, and style of communication it helps
 users know what to expect when they refer to or search Pegasys documentation.
 
@@ -103,7 +103,7 @@ Example: Instead of _This is not recommended for production code_ use _We don't 
 
 ### Directory vs Folder
 
-Use _directory_ over _folder_ because we are writing for developers.
+Use _directory_ over _folder_ because we are writing for technical people.
 
 ### Title Case For Headings
 
