@@ -62,7 +62,7 @@ To contribute changes:
 1. Make your changes.
 1. Commit your changes by using a clear commit message.
 1. Preview your changes with [MkDocs] to check the updates are rendering correctly as explained
-  in the [MkDocs And Markdown Guide](MKDOCS-MARKDOWN-GUIDE.md#preview-the-documentation).
+  in the [MkDocs And Markdown Guide].
 1. Push your changes to your remote fork (usually labeled as `origin`).
 1. Create a pull request on the related documentation repository. If the PR addresses an
   existing Github issue, link it to the PR as instructed in [Github "Linking a pull request to an issue" help](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue).
@@ -82,7 +82,7 @@ Use the [documentation guidelines and examples](DOC-STYLE-GUIDE.md) when you sug
 changes. The guidelines are not all automatically enforced but are recommended to make the documentation
 consistent and enhance the user experience. Check for errors before CI finds then using the [helper scripts](#build_tools).
 
-If you are unfamiliar with Markdown syntax, see our [MKDocs Markdown guide](MKDOCS-MARKDOWN-GUIDE.md).
+If you are unfamiliar with Markdown syntax, see our [MkDocs And Markdown Guide].
 Additionally, we have extensions that are available in the Pegasys documentation described in this guide.
 
 ## Latest version banner debug
@@ -143,3 +143,4 @@ git commit -m "updating submodule to latest"
 [private@pegasys.tech]: mailto:private@pegasys.tech
 [Gitter]: https://gitter.im/PegaSysEng
 [MkDocs]: https://www.mkdocs.org/
+[MkDocs And Markdown Guide]: ../MkDocs-And-Custom-Markdown-Guide
