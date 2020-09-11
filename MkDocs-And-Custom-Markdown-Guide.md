@@ -122,7 +122,7 @@ A few basic rules:
   Lines have to be wrapped without cutting the line in the middle of a word. A line break displays as a space.
 * No HTML markup can be used inside a Markdown document.
   We provide [a lot of extensions](#installed-markdown-extensions) that are able to do the same thing
-  without HTML. If you think one is missing, just discuss it with the team on [Gitter] and we'll
+  without HTML. If you think one is missing, just discuss it with the team on [Discord] and we'll
   decide together if it's worth adding an extension.
 * Only one first level title can be present on a page.
 * Format tables so they are also readable in the source code.
@@ -450,5 +450,5 @@ for a list of the supported languages.
 [MkDocs]: https://www.mkdocs.org/
 [readthedocs.org]: https://readthedocs.org/
 [Mkdocs Material]: https://squidfunk.github.io/mkdocs-material/
-[Gitter]: https://gitter.im/PegaSysEng/EthSigner
+[Discord]: https://discord.gg/WRumvkY
 [SuperFences]: https://squidfunk.github.io/mkdocs-material/extensions/pymdown/#superfences
