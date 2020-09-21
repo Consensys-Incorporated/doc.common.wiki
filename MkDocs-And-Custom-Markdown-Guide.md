@@ -8,6 +8,38 @@ However, we use two flavours of this syntax:
   for pages outside of this documentation directory. These are mainly files to support our
   [open source community](https://github.com/PegaSysEng/doc.ethsigner/community).
 
+## Table of content of this page
+
+- [Documentation Website](#documentation-website)
+  - [/docs Directory](#-docs-directory)
+  - [MkDocs Configuration](#mkdocs-configuration)
+  - [Preview The Documentation](#preview-the-documentation)
+- [Formatting Markdown For Doc Site](#formatting-markdown-for-doc-site)
+- [Installed Markdown Extensions](#installed-markdown-extensions)
+  - [TOC](#toc)
+  - [Include](#include)
+  - [Admonition](#admonition)
+  - [Footnotes](#footnotes)
+  - [Definitions List](#definitions-list)
+  - [Abbreviations](#abbreviations)
+  - [Math](#math)
+  - [Better Emphasis](#better-emphasis)
+  - [Keyboard Shortcuts](#keyboard-shortcuts)
+  - [Folding Details Blocks](#folding-details-blocks)
+  - [Emojis](#emojis)
+  - [Magic Links](#magic-links)
+  - [Highlight Content](#highlight-content)
+  - [Strike Through](#strike-through)
+  - [Symbols](#symbols)
+  - [Task lists](#task-lists)
+  - [Code Samples And Examples With SuperFences](#code-samples-and-examples-with--superfences-)
+    - [Format The Code](#format-the-code)
+    - [Including Code in the Documentation](#including-code-in-the-documentation)
+    - [Tabbed Code Blocks](#tabbed-code-blocks)
+    - [Line Numbers On Long Code Samples](#line-numbers-on-long-code-samples)
+    - [Code Syntax Highlight](#code-syntax-highlight)
+
+
 ## Documentation Website
 
 Pegasys documentation websites are maintained by PegaSys from
