@@ -118,15 +118,18 @@ A few basic rules:
   ```
 
 * [As for other code](https://google.github.io/styleguide/javaguide.html#s4.4-column-limit),
-  each line of Markdown code must be limited to 100 columns long to be readable on any editor.
+  each line of Markdown code should (not an error but just a warning) be limited to 100 columns long to be readable on any editor.
   Lines have to be wrapped without cutting the line in the middle of a word. A line break displays as a space.
 * No HTML markup can be used inside a Markdown document.
   We provide [a lot of extensions](#installed-markdown-extensions) that are able to do the same thing
   without HTML. If you think one is missing, just discuss it with the team on [Discord] and we'll
   decide together if it's worth adding an extension.
+  Only one specific case where HTML is tolerated: Tables that are too complex and already exist. If possible, use another way to display your content and keep the table simple without any other elements than TABLE, TR and TD.
 * Only one first level title can be present on a page.
-* Format tables so they are also readable in the source code.
+* If using Markdown tables, format them so they are also readable in the source code.
   You can quickly achieve this by using a tool like http://markdowntable.com/
+* Code blocks require the language type.
+* Code examples can be copied and pasted and work directly without modifying it.
 
 ## Installed Markdown Extensions
 
