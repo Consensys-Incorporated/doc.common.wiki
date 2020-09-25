@@ -245,21 +245,27 @@ in our documentation:
 !!! example
     This example shows how to use the `net_listening` RPC method.
 
-    ```bash tab="curl HTTP request"
-    $ curl -X POST --data '{"jsonrpc":"2.0","method":"net_listening","params":[],"id":53}' <JSON-RPC-http-endpoint:port>
-    ```
+    === "curl HTTP request"
 
-    ```bash tab="wscat WS request"
-    {"jsonrpc":"2.0","method":"net_listening","params":[],"id":53}
-    ```
+        ```bash
+        curl -X POST --data '{"jsonrpc":"2.0","method":"net_listening","params":[],"id":53}' <JSON-RPC-http-endpoint:port>
+        ```
 
-    ```json tab="JSON result"
-    {
-      "jsonrpc" : "2.0",
-      "id" : 53,
-      "result" : true
-    }
-    ```
+    === "wscat WS request"
+
+        ```json
+        {"jsonrpc":"2.0","method":"net_listening","params":[],"id":53}
+        ```
+
+    === "JSON result"
+
+        ```json
+        {
+          "jsonrpc" : "2.0",
+          "id" : 53,
+          "result" : true
+        }
+        ```
 ````
 
 ### Footnotes
@@ -432,14 +438,20 @@ For example, a JSON result is written as:
 For example, to group the usage syntax and a usage example in the same block with tabs:
 
 ````markdown
-```bash tab="Syntax"
-ethsigner --chain-id=<chainId>
-```
+=== "Syntax"
 
-```bash tab="Example"
-ethsigner --chain-id=1337
-```
+    ```bash
+    ethsigner --chain-id=<chainId>
+    ```
+
+=== "Example"
+
+    ```bash
+    ethsigner --chain-id=1337
+    ```
 ````
+
+Be careful about line increment and always surround code blocks with blank lines. Code blocks also always have to be defined with the language type. Here `bash`. See [Code Syntax Highlight](#code-hyntax-highlight)
 
 #### Line Numbers On Long Code Samples
 
