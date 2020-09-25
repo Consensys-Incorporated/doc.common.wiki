@@ -286,8 +286,9 @@ Place abbreviations at the beginning of the Markdown file just after the meta-da
 Example:
 
 ```markdown
+---
 description: This is an example page
-<!--- END of page meta data -->
+---
 
 *[PoA]: Proof of Work
 
