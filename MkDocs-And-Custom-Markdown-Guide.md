@@ -287,7 +287,7 @@ Avoid the use of abbreviations but some like "PoW" for proof-of-work or "dApp" f
 decentralized application are now part of the Ethereum jargon. The [Abbreviation extension](https://python-markdown.github.io/extensions/abbreviations/)
 enables a tool tip hint to be provided for abbreviations.
 
-Place abbreviations at the beginning of the Markdown file just after the meta-data header.
+Place abbreviations at the end of the Markdown file just before the end of file blank line.
 
 Example:
 
@@ -296,9 +296,14 @@ Example:
 description: This is an example page
 ---
 
+# My Example
+
+This page explains PoA networks.
+
+... more text
+
 *[PoA]: Proof of Work
 
-Clique is a PoA mechanism used in the Rinkeby test network
 ```
 
 ### Math
