@@ -451,7 +451,7 @@ For example, to group the usage syntax and a usage example in the same block wit
     ```
 ````
 
-Be careful about line increment and always surround code blocks with blank lines. Code blocks also always have to be defined with the language type. Here `bash`. See [Code Syntax Highlight](#code-hyntax-highlight)
+Be careful about line increment and always surround code blocks with blank lines. Code blocks also always have to be defined with the language type. Here `bash`. See [Code Syntax Highlight](#code-syntax-highlight)
 
 #### Line Numbers On Long Code Samples
 
