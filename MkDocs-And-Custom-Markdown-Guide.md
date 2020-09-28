@@ -83,6 +83,8 @@ We recommended previewing your work locally before pushing your changes within a
 As the final documentation is build with [MkDocs], you have to build your docs locally with this tool
 to ensure the Markdown is correctly understood and displayed.
 
+[[images/rtd_pr_preview.png]]
+
 #### Preview the doc site for your PR on ReadTheDocs
 
 When creating a PR on the doc repository, checks will trigger to verify links, markdown syntax, writing style and some more.
@@ -99,7 +101,7 @@ You can find the link to this preview in the check list at the bottom of your PR
   python3 -m venv env
   ```
 
-  This will add an env dir in your project. Never commit it, it should be ignored by git but if not, ignore it 
+  This will add an env dir in your project. Never commit it, it should be ignored by git but if not, ignore it
   and commit the changes in the .gitignore file.
 * Activate the virtual environment:
 
