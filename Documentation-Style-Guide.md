@@ -32,7 +32,9 @@ The guiding principles for the documentation are:
 
 Consistency is important to help our end users build a mental model of how our software works.
 By being consistent with our word choices, visual formatting, and style of communication it helps
-users know what to expect when they refer to or search Pegasys documentation.
+users know what to expect when they refer to or search Consensys documentation.
+
+For instance, always prefer the US version of a word or syntax. Use "color" instead of "colour", [Use US punctuation.](https://www.thepunctuationguide.com/british-versus-american-style.html).
 
 ### 2. Keep It Simple But Technically Correct
 
@@ -81,6 +83,8 @@ We take guidance from it but do not apply every rule.
 For example, we use title case rather than sentence case.
 
 The Microsoft Style Guide aims for natural, simple, and clear communication.
+
+[Read the slides about using short sentences, removing passive voice and redundant words.](https://docs.google.com/presentation/d/e/2PACX-1vSwgz7vXVt3uaU5RPglRNBQkJpvOfIw1EGyLWN2f1-EU6Hb5ETp4G0A8CWqdXxeJq5vXSNLJqWbnIbm/pub?start=false&loop=false&delayms=3000)
 
 Here are some important points we follow:
 
