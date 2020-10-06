@@ -318,7 +318,7 @@ This page explains PoA networks.
 ### Math
 
 [Arithmatex extension](https://squidfunk.github.io/mkdocs-material/extensions/pymdown/#arithmatex-mathjax )
-enables writing math formulas in the documentation using the provided syntax.
+uses [MathJax](https://www.mathjax.org/) to enables math formulas in the documentation using [the provided syntax](https://www.mathjax.org/#demo).
 
 Example:
 
@@ -329,6 +329,10 @@ Constructing the threshold signature $\sigma$ from $t$ individual
 signatures $\sigma_{i_k}$, $k=1,\dots,t$ and the Lagrange polynomials
 $L_{i_1}, \dots,L_{i_t}$ associated to the set $I=\{i_1,\dots,i_t\}$ of signers.
 ```
+
+will render as the following math formulas:
+
+![Math formula rendered by MathJax](images/mathjax.png)
 
 ### Better Emphasis
 
