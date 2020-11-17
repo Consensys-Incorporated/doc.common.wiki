@@ -120,3 +120,17 @@ Note: This is a case where we are not following the Microsoft Writing Style Guid
 Try not to use abbreviations [except for well known ones and some jargon](MkDocs-And-Custom-Markdown-Guide#abbreviations).
 Don't use "e.g." but use "for example".
 Don't use "i.e." but use "that is".
+
+### Code Samples
+
+Code samples are very handy to show how it works.
+But it's even handier for new users and not very technical users who will not necessarily easily understand exactly how the code works and how to use it or edit it.
+
+Make sure all your code sample are displayed in correctly configured [code blocks](MkDocs-And-Custom-Markdown-Guide#code-samples-and-examples-with-superfences) and that they can be copied and pasted directly (manually or using the copy icon in code blocks) in a console or editor with minimal editing:
+
+- always provide code samples as text, never use screenshots that would force user to type it manually.
+- don't include prompt (`>`,`$`,`#`,`%` or full `user@mycomputer Develop %`) or other character that would prevent the command to run in a console when pasted.
+- add line breaks `\` if you break lines to make sure it can work directly.
+- if values have to be replaced in the sample, use placeholders as `<your IP address here>`.
+- do not add line numbers manually.
+- if your sample is too long and you need to use an ellipsis `...` in it, make sure it's advertised top the user by a sentence such as "Partial configuration file", "Incomplete configuration file" or similar.
