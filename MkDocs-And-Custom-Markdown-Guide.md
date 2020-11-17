@@ -48,7 +48,7 @@ the content of the [/docs] directory of each doc repository.
 ### /docs Directory
 
 The [/docs] directory in the Pegasys doc repository contains all the documentation that
-is generated into a static HTML website using [MkDocs] and the [Mkdocs Material] theme and hosted by [readthedocs.org] for open source software or [readthedocs.com] for closed source ones.
+is generated into a static HTML website using [MkDocs] and the [Mkdocs Material] theme and hosted by [readthedocs.com].
 
 The documentation is automatically updated using [WebHooks](https://docs.readthedocs.io/en/stable/webhooks.html)
 linking GitHub to the readthedocs sites when you merge a pull-request in the master branch of the Pegasys doc repos.
@@ -86,10 +86,10 @@ We recommended previewing your work locally before pushing your changes within a
 As the final documentation is build with [MkDocs], you have to build your docs locally with this tool
 to ensure the Markdown is correctly understood and displayed.
 
-#### Preview the doc site for your PR on ReadTheDocs
+#### Preview the doc site for your PR on [readthedocs.com]
 
 When creating a PR on the doc repository, checks will trigger to verify links, markdown syntax, writing style and some more.
-It will also build the doc on ReadTheDocs as a PR preview.
+It will also build the doc on [readthedocs.com] as a PR preview.
 
 You can find the link to this preview in the check list at the bottom of your PR page.
 
@@ -517,7 +517,7 @@ for a list of the supported languages.
 
 [/docs]: ./docs
 [MkDocs]: https://www.mkdocs.org/
-[readthedocs.org]: https://readthedocs.org/
+[readthedocs.com]: https://readthedocs.com/
 [Mkdocs Material]: https://squidfunk.github.io/mkdocs-material/
 [Discord]: https://discord.gg/WRumvkY
 [SuperFences]: https://squidfunk.github.io/mkdocs-material/extensions/pymdown/#superfences
