@@ -18,7 +18,7 @@ The best way to reproduce the issues is to run `mkdocs build -s` locally in a vi
 In Circle CI site, check the artefact `linkchecker.out`, it will display all the broken links including the HTTP code for the error.
 
 - `404`: page doesn't exist anymore. Update the link.
-- `429`: site consider that you made too many tests at once. It's being fixed to use a retry system. Look at <https://github.com/tcort/link-check/issues/24> or ask @NicolasMassart for more info about this fix release
+- `429`: should not happen anymore, so ask @NicolasMassart for more info about this if it happens.
 - `4xx`: for other 4xx http codes, refer to the [HTTP codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes).
 - `5xx`: the web server is experiencing issues. You may rerun the job later.
 
