@@ -168,7 +168,7 @@ A few basic rules:
   Only one specific case where HTML is tolerated: Tables that are too complex and already exist. If possible, use another way to display your content and keep the table simple without any other elements than TABLE, TR and TD.
 * Only one first level title can be present on a page.
 * If using Markdown tables, format them so they are also readable in the source code.
-  You can quickly achieve this by using a tool like http://markdowntable.com/
+  You can quickly achieve this by using a tool like http://markdowntable.com/ or create tables from scratch with https://www.tablesgenerator.com/markdown_tables
 * Code blocks require the language type.
 * Code examples can be copied and pasted and work directly without modifying it.
 
