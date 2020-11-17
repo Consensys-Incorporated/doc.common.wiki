@@ -73,9 +73,12 @@ This file configures:
 * Page navigation
 * Extensions
 * Plugins
+* Page redirects
 
-If you add pages to the documentation (rather than updating existing pages), update the "nav" section
+**If you add pages to the documentation** (rather than updating existing pages), update the "nav" section
 to add your page and specify the page name.
+
+**If you move an existing page to another location or rename it**, the public path will change. Create a redirection in the configuration file (see instructions after the `redirects` plugin section at the end of the mkdocs.yml file).
 
 ### Preview The Documentation
 
