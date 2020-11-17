@@ -86,3 +86,6 @@ This kind of errors mean that you file `docs/Reference/CLI/CLI-Syntax.md`, has o
 The first one is a typo on the word `attestions` that should be `attestations`. The warning is about the use of passive form. Try to avoid passive forms and more generally complex sentences.
 
 ## `docs/readthedocs.org:[project name here]` job errors
+
+Follow the "Details" link to the ReadTheDocs.com PR build.
+Note that this link is only visible for registered and allowed ReadTheDocs.com users. [Ask for help if needed](Ask-questions).
