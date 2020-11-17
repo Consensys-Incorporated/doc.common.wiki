@@ -57,6 +57,16 @@ Indicates that you have an error in the file `docs/Reference/Responsible-Disclos
 
 See <https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md> for a description of each error and fix suggestions.
 
+The most frequent Markdown errors on our docs are:
+
+- not trimming end of line spaces -> configure your editor.
+- no blank line around list or code blocks or title.
+- wrong title level (starting page with `##` instead of `#` or jumping from `#` directly to `###`).
+- forgotten code blocks language.
+- numbered list marker (they allways have to be `1.` and numbers will increment automatically).
+- unordered list markers not being consistent on a page. We don't really care if you use `*` or `-` as soon as you use the same everywhere on a page.
+- HTML used when Markdown could do the job. Don't use HTML unless it's a matter of life and death!
+
 ## `ci/circleci: vale` job errors
 
 Writing guideline are checked in CI using [Errata Vale](https://docs.errata.ai/vale/about).
