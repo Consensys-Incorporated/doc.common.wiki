@@ -2,6 +2,9 @@ For all Circle CI steps errors, click on the corresponding `Details` link on the
 
 ## Rerun failed jobs
 
+- Rerun job on Circle CI: requires to be able to login, only for Consensys. [Ask for help if needed](Ask-questions). 
+- Try job on your local machine using Circle CI CLI and the [Consensys common building tools scripts](Contributing-to-Documentation#build_tools) 
+
 ## `ci/circleci: build` job errors
 
 This job builds the doc using MkDocs with the `-s` flag. It means that it uses the `strict` mode.
@@ -55,4 +58,31 @@ Indicates that you have an error in the file `docs/Reference/Responsible-Disclos
 See <https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md> for a description of each error and fix suggestions.
 
 ## `ci/circleci: vale` job errors
+
+Writing guideline are checked in CI using [Errata Vale](https://docs.errata.ai/vale/about).
+
+Style and guidelines are automatically enforced by rules. All these rules are configured in the [common submodule vale directory](https://github.com/ConsenSys/doc.common/tree/master/build_tools/vale).
+
+It's usually enough to read the error message to understand the required fix, but if needed you can look at the rule directly (YAML files) in the `vale_styles` directory.
+
+Example:
+
+```
+docs/Reference/CLI/CLI-Syntax.md
+1349:34  error    Did you really mean             Vale.Spelling          
+                   'attestions'?                                          
+1436:19  warning  'is used' may be passive        write-good.Passive     
+                   voice. Use active voice if you                         
+                   can.                                                                                                   
+
+✖ 1 error, 1 warnings and 0 suggestions in 1 file.
+
+Exited with code exit status 1
+CircleCI received exit code 1
+```
+
+This kind of errors mean that you file `docs/Reference/CLI/CLI-Syntax.md`, has one error and one warning about writing style.
+
+The first one is a typo on the word `attestions` that should be `attestations`. The warning is about the use of passive form. Try to avoid passive forms and more generally complex sentences.
+
 ## `docs/readthedocs.org:[project name here]` job errors
