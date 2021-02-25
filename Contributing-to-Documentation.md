@@ -20,7 +20,7 @@ feel free to propose changes to this document by editing this Wiki and ask on on
 ## Code of Conduct
 
 This project and everyone participating in it is governed by the [Contributor Covenant Code of Conduct](Contributor-Covenant-Code-of-Conduct).
-By participating, you are expected to uphold this code. Please report unacceptable behaviour to [private-quorum@consensys.net].
+By participating, you are expected to uphold this code. Please report unacceptable behaviour to [private-quorum@consensys.net](mailto:private-quorum@consensys.net).
 
 ## I just have a quick question
 
