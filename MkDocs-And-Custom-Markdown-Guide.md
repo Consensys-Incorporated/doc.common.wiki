@@ -1,4 +1,4 @@
-Pegasys documentation is written using [Markdown](https://daringfireball.net/projects/markdown/) syntax.
+ConsenSys documentation is written using [Markdown](https://daringfireball.net/projects/markdown/) syntax.
 
 However, we use two flavours of this syntax:
 
@@ -42,12 +42,12 @@ However, we use two flavours of this syntax:
 
 ## Documentation Website
 
-Pegasys documentation websites are maintained by PegaSys from
+ConsenSys documentation websites are maintained by ConsenSys from
 the content of the [/docs] directory of each doc repository.
 
 ### /docs Directory
 
-The [/docs] directory in the Pegasys doc repository contains all the documentation that
+The [/docs] directory in the ConsenSys doc repository contains all the documentation that
 is generated into a static HTML website using [MkDocs] and the [Mkdocs Material] theme and hosted by [readthedocs.com].
 
 The documentation is automatically updated using [WebHooks](https://docs.readthedocs.io/en/stable/webhooks.html)
