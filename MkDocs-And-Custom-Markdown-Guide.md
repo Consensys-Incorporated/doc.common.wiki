@@ -21,6 +21,7 @@ However, we use two flavours of this syntax:
   - [Admonition](#admonition)
   - [Footnotes](#footnotes)
   - [Definitions List](#definitions-list)
+  - [Extra data variables](#extra-data-variables)
   - [Abbreviations](#abbreviations)
   - [Math](#math)
   - [Better Emphasis](#better-emphasis)
@@ -292,6 +293,25 @@ The extension also adds a link at the end of the footnote back to the text.
 
 The [def_list extension](https://python-markdown.github.io/extensions/definition_lists/) enables listing definitions
 directly in the Markdown.
+
+### Extra data variables
+
+Lets you use values from the `mkdocs.yml` `extra` section as variables in the markdown code.
+
+See [MkDocs Markdown extra data plugin](https://pypi.org/project/mkdocs-markdownextradata-plugin/)
+
+If you have for example the following in `mkdocs.yml`
+
+```yml
+extra:
+  support:
+    email: quorum@consensys.net
+```
+You can display the email in any pages with the following code:
+
+```markdown
+{{support.email}}
+```
 
 ### Abbreviations
 
