@@ -24,6 +24,7 @@ However, we use two flavours of this syntax:
   - [Extra data variables](#extra-data-variables)
   - [Abbreviations](#abbreviations)
   - [Math](#math)
+  - [Plant UML][#plant-uml]
   - [Better Emphasis](#better-emphasis)
   - [Keyboard Shortcuts](#keyboard-shortcuts)
   - [Folding Details Blocks](#folding-details-blocks)
@@ -356,6 +357,17 @@ $L_{i_1}, \dots,L_{i_t}$ associated to the set $I=\{i_1,\dots,i_t\}$ of signers.
 will render as the following math formulas:
 
 ![Math formula rendered by MathJax](images/mathjax.png)
+
+### Plant UML
+
+You can add diagrams using [Plant UML](https://plantuml.com/) syntax.
+
+````markdown
+```plantuml format="svg" alt="Plantum diagram example" title="My super diagram"
+Actor1 ->  Actor2: calls
+Actor1 <-- Actor2: responds
+```
+````
 
 ### Better Emphasis
 
