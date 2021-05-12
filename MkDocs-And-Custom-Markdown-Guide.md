@@ -24,7 +24,7 @@ However, we use two flavours of this syntax:
   - [Extra data variables](#extra-data-variables)
   - [Abbreviations](#abbreviations)
   - [Math](#math)
-  - [Plant UML][#plant-uml]
+  - [Plant UML](#plant-uml)
   - [Better Emphasis](#better-emphasis)
   - [Keyboard Shortcuts](#keyboard-shortcuts)
   - [Folding Details Blocks](#folding-details-blocks)
