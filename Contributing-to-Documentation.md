@@ -34,7 +34,7 @@ The Consensys documentation repositories are:
 * [EthSigner doc](https://github.com/Consensys/doc.ethsigner)
 * [Orion doc](https://github.com/Consensys/doc.orion)
 * [Teku doc](https://github.com/Consensys/doc.teku)
-* [Web3Signer doc](https://github.com/Consensys/doc.eth2signer)
+* [Web3Signer doc](https://github.com/Consensys/doc.web3signer)
 * [GoQuorum doc](https://github.com/ConsenSys/doc.goquorum)
 * [Tessera doc](https://github.com/ConsenSys/doc.tessera)
 
