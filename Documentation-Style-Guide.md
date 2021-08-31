@@ -109,7 +109,7 @@ Example: Instead of _This is not recommended for production code_ use _We don't 
 
 Use _directory_ over _folder_ because we are writing for technical people.
 
-### Sentence case For headings
+### Sentence case for headings
 
 Use sentence case for headings.
 
