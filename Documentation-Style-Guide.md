@@ -1,4 +1,4 @@
-## Purpose of this Document
+## Purpose of this document
 
 This document contains guidelines to ensure our documentation is consistent and well organised.
 
@@ -13,12 +13,12 @@ existing content.
 * Members of the Consensys doc team
 * All developers and technical writers contributing to the Consensys documentation
 
-## Mission Statement
+## Mission statement
 
 The documentation contributes to a consistent and easy to understand experience for end users.
 We're focused on creating a great experience for both new and expert users of Ethereum clients.
 
-## General Guidelines
+## General guidelines
 
 The guiding principles for the documentation are:
 
@@ -28,7 +28,7 @@ The guiding principles for the documentation are:
 1. Be informative and exhaustive.
 1. Be inclusive
 
-### 1. Be Consistent
+### 1. Be consistent
 
 Consistency is important to help our end users build a mental model of how our software works.
 By being consistent with our word choices, visual formatting, and style of communication it helps
@@ -36,7 +36,7 @@ users know what to expect when they refer to or search Consensys documentation.
 
 For instance, always prefer the US version of a word or syntax. Use "color" instead of "colour", [Use US punctuation.](https://www.thepunctuationguide.com/british-versus-american-style.html).
 
-### 2. Keep It Simple But Technically Correct
+### 2. Keep it simple but technically correct
 
 Avoid technical jargon and always assume our end users may not be Ethereum experts.
 
@@ -48,7 +48,7 @@ https://github.com/ethereum/wiki/wiki/Ethereum-Virtual-Machine-(EVM)-Awesome-Lis
 
 Simple explanations must still be technically correct.
 
-### 3. Be Proactive And Suggest Good Practices
+### 3. Be proactive and suggest good practices
 
 Being proactive means anticipating user needs and guiding them through a process.
 This most often takes the form of notes or tip messages alongside the main explanation.
@@ -59,14 +59,14 @@ Do not assume required steps are implied, include them if you are unsure.
 Documenting good practices is also important.
 For example, instruct users to secure private keys and protect RPC endpoints on production environments.
 
-### 4. Be Informative But Concise
+### 4. Be informative but concise
 
 We seek a balance between providing enough relevant information to help our users develop a solid
 mental model of how software works without forcing them to read too much text or redundant detail.
 
 To provide additional detail, use sub-sections.
 
-### 5. Be Inclusive
+### 5. Be inclusive
 
 Consider that users who will read the docs are from different background and cultures and that they have different sensitivities.
 Avoid potential offensive terms and, for instance, prefer "allow list and deny list" to "white list and black list".
@@ -88,7 +88,7 @@ The Microsoft Style Guide aims for natural, simple, and clear communication.
 
 Here are some important points we follow:
 
-### Active Voice
+### Active voice
 
 Use active voice. Use _you_ to create a more personal friendly style. Avoid gendered pronouns (_he_ or _she_).
 
@@ -105,23 +105,23 @@ Don't use "PegaSys recommends" or "it is recommended."
 
 Example: Instead of _This is not recommended for production code_ use _We don't recommend this for production code_.
 
-### Directory vs Folder
+### Directory vs folder
 
 Use _directory_ over _folder_ because we are writing for technical people.
 
-### Title Case For Headings
+### Sentence case For headings
 
-Use title case for headings.
+Use sentence case for headings.
 
 Note: This is a case where we are not following the Microsoft Writing Style Guide.
 
-### Avoid Abbreviations
+### Avoid abbreviations
 
 Try not to use abbreviations [except for well known ones and some jargon](MkDocs-And-Custom-Markdown-Guide#abbreviations).
 Don't use "e.g." but use "for example".
 Don't use "i.e." but use "that is".
 
-### Code Samples
+### Code samples
 
 Code samples are very handy to show how it works.
 But it's even handier for new users and not very technical users who will not necessarily easily understand exactly how the code works and how to use it or edit it.
