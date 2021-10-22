@@ -59,6 +59,7 @@ To contribute changes:
 
 1. Fork the doc repository in which you want to make a change.
 1. Clone your fork to your computer with the `--recursive` option to retrieve [the common submodule](https://github.com/Consensys/doc.common).
+1. [Add an upstream remote](https://docs.github.com/en/github/collaborating-with-pull-requests/working-with-forks/configuring-a-remote-for-a-fork).
 1. Create a topic branch and name it appropriately.
   Starting the branch name with the issue number is a good practice and a reminder to fix only one
   issue in a pull request.
