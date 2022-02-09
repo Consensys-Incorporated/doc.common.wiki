@@ -1,5 +1,3 @@
-# ConsenSys common documentation repository
-
 This repository is a common place to store tools, template files, and guidelines for all ConsenSys documentation sites that are based on [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/).
 
 You're viewing the wiki of this repository, which contains documentation guidelines.
