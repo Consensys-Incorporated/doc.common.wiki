@@ -1,15 +1,12 @@
-:+1::tada: First off, thanks for taking the time to contribute! :tada::+1:
+The following guidelines explain how to contribute to this repository and the other ConsenSys documentation repositories.
+The ConsenSys documentation repositories all include this common repository as a Git submodule.
 
-Welcome to the ConsenSys documentation common repository. The following guidelines explain how to contribute
-to this repo and the other Consensys documentation repositories. The ConsenSys documentation repositories all include the common repository as a Git submodule. 
+The following are mostly guidelines, not strict rules.
+Use your best judgment, and you can ask questions on [Discord](https://discord.gg/6cfyqRGbzq).
 
-They are mostly guidelines, not rules. Use your best judgment,
-feel free to propose changes to this document by editing this Wiki and ask on on [Discord] if you're not sure about anything.
-
-## Table Of Contents
+## Table of contents
 
 * [Code of Conduct](#code-of-conduct)
-* [I just have a quick question](#i-just-have-a-quick-question)
 * [Consensys documentation repositories](#consensys-documentation-repositories)
 * [Your first contribution](#your-first-contribution)
 * [Contribution workflow](#contribution-workflow)
@@ -21,10 +18,6 @@ feel free to propose changes to this document by editing this Wiki and ask on on
 
 This project and everyone participating in it is governed by the [Contributor Covenant Code of Conduct](Contributor-Covenant-Code-of-Conduct).
 By participating, you are expected to uphold this code. Please report unacceptable behaviour to [private-quorum@consensys.net](mailto:private-quorum@consensys.net).
-
-## I just have a quick question
-
-You'll get the quickest response by asking us on [Discord]. 
 
 ## Consensys documentation repositories 
 
@@ -144,6 +137,5 @@ git add common
 git commit -m "updating submodule to latest"
 ```
 
-[Discord]: https://discord.gg/WRumvkY
 [MkDocs]: https://www.mkdocs.org/
 [MkDocs And Markdown Guide]: MkDocs-And-Custom-Markdown-Guide
