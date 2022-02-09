@@ -6,3 +6,5 @@ You're viewing the wiki of this repository, which contains documentation guideli
 See the wiki table of contents on the right sidebar.
 
 View the [code](https://github.com/ConsenSys/doc.common) for tools and templates.
+
+If you have any questions about ConsenSys products or documentation, ask us on [Discord](https://discord.gg/6cfyqRGbzq).
