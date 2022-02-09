@@ -7,5 +7,4 @@
     * [Documentation release process](https://github.com/ConsenSys/doc.common/wiki/Documentation-release-process)
 * **Additional reference**
     * [Contributor covenant code of conduct](https://github.com/ConsenSys/doc.common/wiki/Contributor-Covenant-Code-of-Conduct)
-    * [Contributor License Agreement](https://github.com/ConsenSys/doc.common/wiki/Contributor-License-Agreement)
     * [Governance](https://github.com/ConsenSys/doc.common/wiki/Governance)
