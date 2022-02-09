@@ -1,90 +1,112 @@
 The following guidelines explain how to contribute to this repository and the other ConsenSys documentation repositories.
-The ConsenSys documentation repositories all include this common repository as a Git submodule.
 
-The following are mostly guidelines, not strict rules.
-Use your best judgment, and you can ask questions on [Discord](https://discord.gg/6cfyqRGbzq).
+These are mostly guidelines, not strict rules.
+Use your best judgment, and you can ask questions on [Discord].
 
-## Table of contents
+# Table of contents
 
-* [Code of Conduct](#code-of-conduct)
-* [Consensys documentation repositories](#consensys-documentation-repositories)
+* [ConsenSys documentation repositories](#consensys-documentation-repositories)
 * [Your first contribution](#your-first-contribution)
 * [Contribution workflow](#contribution-workflow)
 * [Style guides](#style-guides)
-* [Latest version banner debug](#latest-version-banner-debug)
+* [Latest version banner changes](#latest-version-banner-changes)
 * [Common submodule](#common-submodule)
+* [Code of conduct](#code-of-conduct)
+* [Contributor License Agreement](#contributor-license-agreement)
 
-## Code of Conduct
+## ConsenSys documentation repositories 
 
-This project and everyone participating in it is governed by the [Contributor Covenant Code of Conduct](Contributor-Covenant-Code-of-Conduct).
-By participating, you are expected to uphold this code. Please report unacceptable behaviour to [private-quorum@consensys.net](mailto:private-quorum@consensys.net).
+The following are the public ConsenSys documentation repositories that use this common repository.
+Use this guide to contribute to this repository or any of these repositories:
 
-## Consensys documentation repositories 
+- [Tessera documentation](https://github.com/Consensys/doc.tessera)
+- [Teku documentation](https://github.com/Consensys/doc.teku)
+- [EthSigner documentation](https://github.com/Consensys/doc.ethsigner)
+- [Web3Signer documentation](https://github.com/Consensys/doc.web3signer)
+- [Gnark documentation](https://github.com/consensys/doc.gnark)
+- [Quorum Key Manager documentation](https://github.com/consensys/doc.quorum-key-manager)
+- [ConsenSys Rollups documentation](https://github.com/consensys/doc.rollups)
 
-The Consensys documentation repositories are: 
+The following are the private ConsenSys documentation repositories that use this common repository:
 
-* [Common doc repository](https://github.com/Consensys/doc.common) (this repo)
-* [EthSigner doc](https://github.com/Consensys/doc.ethsigner)
-* [Orion doc](https://github.com/Consensys/doc.orion)
-* [Teku doc](https://github.com/Consensys/doc.teku)
-* [Web3Signer doc](https://github.com/Consensys/doc.web3signer)
-* [GoQuorum doc](https://github.com/ConsenSys/doc.goquorum)
-* [Tessera doc](https://github.com/ConsenSys/doc.tessera)
+- [Orchestrate documentation](https://github.com/Consensys/doc.orchestrate)
+- [Quorum Plugins documentation](https://github.com/Consensys/doc.quorumplugins)
+- [Quorum Blockchain Service documentation](https://github.com/consensys/doc.qbs)
 
 ## Your first contribution
 
-Start by looking through the issues that contain the `Good First Issue` and `Help Wanted` labels on the project documentation repository. 
+Start by choosing a documentation repository and looking for issues that have a `Good First Issue` or `Help Wanted` label.
 
-Issue labels:
+`Good First Issue` issues might only require a few lines of documentation, or have enough information for a newcomer to easily document.
+`Help wanted` issues require more work than `Good First Issue` issues.
 
-* `Good First Issue`: issues that should only require a few lines of documentation.
-* `Help wanted` issues: issues that require more work than Good First Issue issues.
-
-When you've identified an issue you want to work on, ping us on [Discord], and we'll assign it to you. When you submit a pull request for your contribution, you must sign the [CLA](https://github.com/Consensys/doc.common/blob/master/CLA.md) when prompted to contribute. 
+When you've identified an issue you want to work on, message us on that project's channel on [Discord], and we'll assign it to you.
 
 ## Contribution workflow
 
-The documentation is maintained by using the same contributor workflow in which everyone, without
-exception, suggests an enhancement by submitting a [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests) (PR). This facilitates social
-contribution, easy testing, and peer review.
+The documentation contribution workflow consists of suggesting enhancements by submitting [pull requests (PRs)](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests).
+This facilitates social contribution, easy testing, and peer review.
 
 To contribute changes:
 
-1. Fork the doc repository in which you want to make a change.
-1. Clone your fork to your computer with the `--recursive` option to retrieve [the common submodule](https://github.com/Consensys/doc.common).
+1. [Fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) the documentation repository in which you want to make a change.
+1. [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) your fork to your computer with the `--recursive` option to retrieve this [common submodule](#common-submodule).
+
+    ```bash
+    git clone --recursive <FORKED-REPO>
+    ```
+
 1. [Add an upstream remote](https://docs.github.com/en/github/collaborating-with-pull-requests/working-with-forks/configuring-a-remote-for-a-fork).
-1. Create a topic branch and name it appropriately.
-  Starting the branch name with the issue number is a good practice and a reminder to fix only one
-  issue in a pull request.
-1. Make your changes.
-1. Commit your changes by using a clear commit message.
-1. Preview your changes with [MkDocs] to check the updates are rendering correctly as explained
-  in the [MkDocs And Markdown Guide].
-1. Push your changes to your remote fork (usually labeled as `origin`).
-1. Create a pull request on the related documentation repository. If the PR addresses an
-  existing Github issue, link it to the PR as instructed in [Github "Linking a pull request to an issue" help](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue).
-1. Add a label if relevant. For example, label changes in the CI "DocOps" and bugs in code samples "bug".
-1. Request a review by selecting the reviewers who should review your PR.
+
+    ```bash
+    git remote add upstream <ORIGINAL-REPO>
+    ```
+
+1. [Create and checkout a topic branch](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging), naming it appropriately.
+  We recommend using the issue number and short description, which is a reminder to fix only one issue in a PR.
+  For example, `183-doc-cli-option`.
+
+    ```bash
+    git checkout -b <ISSUE-NUM>-<ISSUE-DESC>
+    ```
+
+1. Open the documentation repository in a text editor of your choice, for example [IntelliJ](https://www.jetbrains.com/idea/), and make your changes.
+1. Preview your changes with [MkDocs] to check that the changes render correctly, as explained in the [MkDocs and Markdown guide].
+1. Add and commit your changes, using a clear commit message.
+  Push your changes to your remote fork (usually labeled as `origin`).
+
+    ```bash
+    git add *
+    git commit -m "<COMMIT-MESSAGE>"
+    git push origin
+    ```
+
+1. Navigate to the original documentation repository, and you'll see a banner prompting you to create a PR with your recent changes.
+  Create a PR, [linking the issue](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) that it fixes in the description.
+
+    ```text
+    fixes #<ISSUE-NUM>
+    ```
+
+    Fill out the rest of the PR description according to its template.
+
+1. In the right sidebar of your PR, select the reviewer(s) who should review your PR (typically the original issue raiser).
+  Ask the ConsenSys documentation team to review by selecting "Pliny team" as a reviewer.
   If you don't know who to choose or can't because you're not a maintainer yet, select the reviewers listed by GitHub or keep the default value.
-    > **Note:** You can ask anyone in the Consensys documentation team for review by selecting "Pliny team" as a reviewer.
-1. Make any required changes on your contribution, based on the reviewers' feedback.
-  Make the changes, commit them to your branch, and push to your remote fork.
-1. After your PR is validated, all tests have passed, and your branch has no conflicts with the
-  target branch, a Consensys docs maintainer will squash and merge your PR.
-  You contributed to the documentation! Thanks!
+1. Make any required changes to your PR based on reviewer feedback, repeating steps 5-7.
+1. After your PR is validated, all tests have passed, and your branch has no conflicts with the target branch, a ConsenSys documentation maintainer will merge your PR.
 
-## Style guides
+## Style guide
 
-Use the [documentation guidelines and examples](Documentation-Style-Guide) when you suggest documentation
-changes. The guidelines are not all automatically enforced but are recommended to make the documentation
-consistent and enhance the user experience. Check for errors before CI finds then using the [helper scripts](#build_tools).
+Refer to the [documentation style guide](Documentation-Style-Guide) when making documentation changes.
+The style guidelines aren't all automatically enforced but are recommended to make the documentation consistent and enhance user experience.
+Check for style errors using the [helper scripts](#build_tools).
 
-If you are unfamiliar with Markdown syntax, see our [MkDocs And Markdown Guide].
-Additionally, we have extensions that are available in the Consensys documentation described in this guide.
+If you're unfamiliar with Markdown syntax, see the [MkDocs and Markdown guide].
 
-## Latest version banner debug
+## Latest version banner changes
 
-When built and hosted on ReadTheDocs, our doc sites display a warning banner for the latest versions only.
+When built and hosted on ReadTheDocs, our documentation sites display a warning banner for the latest versions only.
 
 As you don't have `/latest/` path when testing locally you need to use a small trick to test the banner changes locally before pushing your PR.
 
@@ -92,10 +114,10 @@ Once the site is running locally using `mkdocs serve` and is visible on http://1
 
 ## Common submodule
 
-Each Consensys doc repository includes a common submodule.
-It contains templates and scripts used on each of them and helps having a single place to update.
+Every [listed ConsenSys documentation repository](#consensys-documentation-repositories) includes this common repository as a [Git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
+This repository contains templates and scripts used on each of them and helps having a single place to update.
 
-Apart from the usual licence and readme files at the root of the common submodules, the repo contains:
+Apart from the usual license and `README` files at the root of the common submodules, the repo contains:
 
 #### build_tools
 
@@ -121,7 +143,7 @@ Images are in the /docs/images directory on each doc site as they are specific t
 
 #### Retrieve the submodule
 
-When you clone a Consensys doc repository, make sure you use the `--recursive` option to also retrieve the submodule.
+When you clone a ConsenSys documentation repository, make sure you use the `--recursive` option to also retrieve the submodule.
 
 If you did not use the `--recursive` option when first cloning the repository, or if you removed the common submodule directory and links you can fix this and update your local repository by running [`git submodule update --init`](https://git-scm.com/docs/git-submodule#Documentation/git-submodule.txt-update--init--remote-N--no-fetch--no-recommend-shallow-f--force--checkout--rebase--merge--referenceltrepositorygt--depthltdepthgt--recursive--jobsltngt--no-single-branch--ltpathgt82308203)
 
@@ -137,5 +159,16 @@ git add common
 git commit -m "updating submodule to latest"
 ```
 
+## Code of conduct
+
+This project and everyone participating in it is governed by the [contributor covenant code of conduct](https://github.com/ConsenSys/doc.common/blob/master/CODE-OF-CONDUCT.md).
+By contributing to documentation, you're expected to uphold this code.
+Please report unacceptable behavior to [private-quorum@consensys.net](mailto:private-quorum@consensys.net).
+
+## Contributor License Agreement
+
+When you submit a pull request for your contribution, you must read and sign the [ConsenSys Individual Contributor License Agreement (CLA)](https://gist.github.com/rojotek/978b48a5e8b68836856a8961d6887992) when prompted before you can merge the pull request.
+
+[Discord]: https://discord.gg/6cfyqRGbzq
 [MkDocs]: https://www.mkdocs.org/
-[MkDocs And Markdown Guide]: MkDocs-And-Custom-Markdown-Guide
+[MkDocs and Markdown guide]: MkDocs-And-Custom-Markdown-Guide
