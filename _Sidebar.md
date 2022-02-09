@@ -1,4 +1,4 @@
-* **[Home](https://github.com/ConsenSys/doc.common/wiki)**
+* **[Home](https://github.com/ConsenSys/doc.common/wiki/ConsenSys-common-documentation-repository)**
 * **Documentation guidelines**
     * [Contributing to documentation](https://github.com/ConsenSys/doc.common/wiki/Contributing-to-Documentation)
     * [MkDocs and custom Markdown guide](https://github.com/ConsenSys/doc.common/wiki/MkDocs-And-Custom-Markdown-Guide)
