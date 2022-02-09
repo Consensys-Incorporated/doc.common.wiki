@@ -1,19 +1,12 @@
 Welcome to the doc.common wiki!
-The goal of this repository is to have a common place to store tools and template files for all our documentations based on MkDocs + MkDocs-material.
+This repository is a common place to store tools and template files for all our documentation sites that are based on [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/).
 
-## Code part
+You're viewing the [wiki part](https://github.com/ConsenSys/doc.common/wiki) of this repository.
+See the wiki table of contents on the right sidebar.
 
-Code part of this repository is going to include:
+The [code part](https://github.com/ConsenSys/doc.common) of this repository includes:
 
-* CI scripts
-* check tools test scripts and configuration
-* MkDocs-material template overrides
-* Mkdocs configurations and requirement files.
-
-## Wiki part
-
-Wiki part of this repository is going to include:
-
-* Explanation on how to use the doc system
-* Contribution guidelines
-* any "meta" doc content
+* CI scripts.
+* Check tools test scripts and configuration.
+* `mkdocs-material` template overrides.
+* MkDocs configurations and requirement files.
