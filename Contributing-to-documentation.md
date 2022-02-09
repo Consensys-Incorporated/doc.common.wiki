@@ -36,10 +36,8 @@ The following are the private ConsenSys documentation repositories that use this
 
 ## Your first contribution
 
-Start by choosing a documentation repository and looking for issues that have a `Good First Issue` or `Help Wanted` label.
-
-`Good First Issue` issues might only require a few lines of documentation, or have enough information for a newcomer to easily document.
-`Help wanted` issues require more work than `Good First Issue` issues.
+Start by choosing a documentation repository and looking for issues that have a `Good First Issue` label.
+`Good First Issue` issues might require only a few lines of documentation, or have enough information for a newcomer to easily document.
 
 When you've identified an issue you want to work on, message us on that project's channel on [Discord], and we'll assign it to you.
 
