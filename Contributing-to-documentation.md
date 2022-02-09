@@ -3,7 +3,7 @@ The following guidelines explain how to contribute to this repository and the ot
 These are mostly guidelines, not strict rules.
 Use your best judgment, and you can ask questions on [Discord].
 
-# Table of contents
+## Table of contents
 
 - [List of ConsenSys documentation repositories](#list-of-consensys-documentation-repositories)
 - [Your first contribution](#your-first-contribution)
@@ -74,7 +74,7 @@ To contribute changes:
 1. Open the documentation repository in a text editor of your choice, for example [IntelliJ](https://www.jetbrains.com/idea/), and make your changes.
 1. Preview your changes with [MkDocs] to check that the changes render correctly, as explained in the [MkDocs and Markdown guide].
 1. Add and commit your changes, using a clear commit message.
-  Push your changes to your remote fork (usually labeled as `origin`).
+  Push your changes to your remote fork (usually named `origin`).
 
     ```bash
     git add *
@@ -83,19 +83,18 @@ To contribute changes:
     ```
 
 1. Navigate to the original documentation repository, and you'll see a banner prompting you to create a PR with your recent changes.
-  Create a PR, [linking the issue](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) that it fixes in the description.
+  Create a PR, filling out the description according to the template.
+  Remember to [link the issue](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) that the PR fixes in the description.
 
     ```text
     fixes #<ISSUE-NUM>
     ```
 
-    Fill out the rest of the PR description according to its template.
-
 1. In the right sidebar of your PR, select the reviewer(s) who should review your PR (typically the original issue raiser).
-  Ask the ConsenSys documentation team to review by selecting "Pliny team" as a reviewer.
+  Ask the ConsenSys documentation team to review by selecting **ConsenSys/protocol-pliny** as a reviewer.
   If you don't know who to choose or can't because you're not a maintainer yet, select the reviewers listed by GitHub or keep the default value.
 1. Make any required changes to your PR based on reviewer feedback, repeating steps 5-7.
-1. After your PR is validated, all tests have passed, and your branch has no conflicts with the target branch, a ConsenSys documentation maintainer will merge your PR.
+1. After your PR is validated, all tests have passed, and your branch has no conflicts with the target branch, you can merge your PR.
 
 ## Style guide
 
@@ -129,7 +128,7 @@ If you didn't use the `--recursive` option when first cloning the repository, or
 
 ### Update repositories to the latest submodule version
 
-When someone updates this common repository, you must update any forked documentation repositories to the latest common submodule version in order to incorporate the common repository changes into your documentation repository.
+When someone updates the code files in this common repository, you must update any forked documentation repositories to the latest common submodule version in order to incorporate the common repository changes into your documentation repository.
 You can do this by running the following commands in your project's root directory:
 
 ```bash
@@ -148,7 +147,7 @@ Please report unacceptable behavior to [private-quorum@consensys.net](mailto:pri
 
 ## Contributor License Agreement
 
-When you submit a pull request for your contribution, you must read and sign the [ConsenSys Individual Contributor License Agreement (CLA)](https://gist.github.com/rojotek/978b48a5e8b68836856a8961d6887992) when prompted before you can merge the pull request.
+When you submit a PR for your first contribution to a documentation repository, you must read and sign the [ConsenSys Individual Contributor License Agreement (CLA)](https://gist.github.com/rojotek/978b48a5e8b68836856a8961d6887992) when prompted before you can merge the PR.
 
 [Discord]: https://discord.gg/6cfyqRGbzq
 [MkDocs]: https://www.mkdocs.org/
