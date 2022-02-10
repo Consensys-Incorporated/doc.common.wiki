@@ -1,56 +1,47 @@
 ConsenSys documentation is written using [Markdown](https://daringfireball.net/projects/markdown/) syntax.
 
-However, we use two flavours of this syntax:
+## Table of contents
 
-* One for pages inside the [/docs] directory that will be rendered by [MkDocs] as described below
-  in the [Installed Markdown Extensions](#installed-markdown-extensions) section.
-* Another using the [Github syntax](https://guides.github.com/features/mastering-markdown/)
-  for pages outside of this documentation directory. These are mainly files to support our
-  [open source community](https://github.com/PegaSysEng/doc.ethsigner/community).
-
-## Table of content of this page
-
-- [Documentation Website](#documentation-website)
-  - [/docs Directory](#-docs-directory)
-  - [MkDocs Configuration](#mkdocs-configuration)
-  - [Preview The Documentation](#preview-the-documentation)
-- [Formatting Markdown For Doc Site](#formatting-markdown-for-doc-site)
-- [Installed Markdown Extensions](#installed-markdown-extensions)
-  - [TOC](#toc)
+- [Documentation website](#documentation-website)
+  - [`docs` directory](#docs-directory)
+  - [MkDocs configuration](#mkdocs-configuration)
+  - [Preview the documentation](#preview-the-documentation)
+- [Formatting Markdown for documentation](#formatting-markdown-for-documentation)
+- [Installed Markdown extensions](#installed-markdown-extensions)
+  - [Table of contents](#table-of-contents)
   - [Include](#include)
   - [Admonition](#admonition)
   - [Footnotes](#footnotes)
-  - [Definitions List](#definitions-list)
+  - [Definitions list](#definitions-list)
   - [Extra data variables](#extra-data-variables)
   - [Abbreviations](#abbreviations)
   - [Math](#math)
   - [Plant UML](#plant-uml)
-  - [Better Emphasis](#better-emphasis)
-  - [Keyboard Shortcuts](#keyboard-shortcuts)
-  - [Folding Details Blocks](#folding-details-blocks)
+  - [Better emphasis](#better-emphasis)
+  - [Keyboard shortcuts](#keyboard-shortcuts)
+  - [Folding details blocks](#folding-details-blocks)
   - [Emojis](#emojis)
-  - [Magic Links](#magic-links)
-  - [Highlight Content](#highlight-content)
-  - [Strike Through](#strike-through)
+  - [Magic links](#magic-links)
+  - [Highlight content](#highlight-content)
+  - [Strikethrough](#strike-through)
   - [Symbols](#symbols)
   - [Task lists](#task-lists)
-  - [Code Samples And Examples With SuperFences](#code-samples-and-examples-with--superfences-)
-    - [Format The Code](#format-the-code)
-    - [Including Code in the Documentation](#including-code-in-the-documentation)
-    - [Tabbed Code Blocks](#tabbed-code-blocks)
-    - [Line Numbers On Long Code Samples](#line-numbers-on-long-code-samples)
-    - [Code Syntax Highlight](#code-syntax-highlight)
+  - [Code samples and examples with SuperFences](#code-samples-and-examples-with-superfences)
+    - [Format the code](#format-the-code)
+    - [Including code in the documentation](#including-code-in-the-documentation)
+    - [Tabbed code blocks](#tabbed-code-blocks)
+    - [Line numbers on long code samples](#line-numbers-on-long-code-samples)
+    - [Code syntax highlight](#code-syntax-highlight)
 
 
-## Documentation Website
+## Documentation website
 
-ConsenSys documentation websites are maintained by ConsenSys from
-the content of the [/docs] directory of each doc repository.
+ConsenSys documentation websites are maintained by ConsenSys from the content of the `docs` directory of each documentation repository.
 
-### /docs Directory
+### `docs` directory
 
-The [/docs] directory in the ConsenSys doc repository contains all the documentation that
-is generated into a static HTML website using [MkDocs] and the [Mkdocs Material] theme and hosted by [readthedocs.com].
+The `docs` directory in the ConsenSys doc repository contains all the documentation that
+is generated into a static HTML website using [MkDocs] and the [Material for MkDocs] theme and hosted by [Read the Docs].
 
 The documentation is automatically updated using [WebHooks](https://docs.readthedocs.io/en/stable/webhooks.html)
 linking GitHub to the readthedocs sites when you merge a pull-request in the master branch of the Pegasys doc repos.
@@ -60,7 +51,7 @@ and previous versions available.
 
 If any issues occur, contact the maintainers of the documentation project.
 
-### MkDocs Configuration
+### MkDocs configuration
 
 [MkDocs] is a Python tool that generates the static HTML website that is published.
 
@@ -82,13 +73,13 @@ to add your page and specify the page name.
 
 **If you move an existing page to another location or rename it**, the public path will change. Create a redirection in the configuration file (see instructions after the `redirects` plugin section at the end of the mkdocs.yml file).
 
-### Preview The Documentation
+### Preview the documentation
 
 We recommended previewing your work locally before pushing your changes within a pull-request.
 As the final documentation is build with [MkDocs], you have to build your docs locally with this tool
 to ensure the Markdown is correctly understood and displayed.
 
-#### Preview the doc site for your PR on [readthedocs.com]
+#### Preview documentation for your PR on Read the Docs
 
 When creating a PR on the doc repository, checks will trigger to verify links, markdown syntax, writing style and some more.
 It will also build the doc on [readthedocs.com] as a PR preview.
@@ -97,7 +88,7 @@ You can find the link to this preview in the check list at the bottom of your PR
 
 [[images/rtd_pr_preview.png]]
 
-#### Preview documentation site locally
+#### Preview documentation locally
 
 * [Install Python 3](https://www.python.org/downloads/)
 * Create a virtual environment for the project running:
@@ -144,7 +135,7 @@ See [Python 3 virtual environment doc](https://docs.python.org/3/library/venv.ht
 > If you are updating from a previous Python version you will also have to run pip3 install again and
 check your path.
 
-## Formatting Markdown For Doc Site
+## Formatting Markdown for documentation
 
 Final documentation rendering is essential, but the format of the Markdown files is also important.
 
@@ -177,7 +168,7 @@ A few basic rules:
 * Code blocks require the language type.
 * Code examples can be copied and pasted and work directly without modifying it.
 
-## Installed Markdown Extensions
+## Installed Markdown extensions
 
 >**Important**
 > Extensions are only available for the docs under [/docs] directory.
@@ -192,95 +183,103 @@ For consistency reasons we only allow the specific renderings available in the e
 
 Here is a list of the available extensions:
 
-### TOC
+### Table of contents
 
-This extension automatically displays a table of content of the current page on the right side of the page.
-It displays titles to the third level (`###`). After the third level, titles won't be displayed in the TOC.
+This extension automatically displays a table of contents of the current page on the right side of the page.
+It displays titles to the third level (`###`).
+After the third level, titles won't be displayed in the table of contents.
 
-This extension also displays a link on the right of any title called "permalink".
+This extension also displays a link on the right of any title called `permalink`.
 This link can be used to point directly to the title from another website.
 
 ### Include
 
-If you have content to be repeated on multiple pages, you can create it in a common page in and include
-it in all required pages.
+If you have content to be repeated on multiple pages, you can create it in a common page in and include it in all required pages.
 
-Example:
-To include the content of the "test_accounts.md" page in the "/docs/global" directory in another page, use:
+> Example:
+> 
+> To include the content of the "test_accounts.md" page in the "/docs/global" directory in another page, use:
+>
+> ```markdown
+> {!global/test_accounts.md!}
+> ```
 
-```markdown
-{!global/test_accounts.md!}
-```
-
->**Important**
-> An [exclude plugin](https://github.com/apenwarr/mkdocs-exclude) is installed
-> (see [mkdocs.yml](mkdocs.yml) file for the config of exclusions).
+> **Important:**
+> An [exclude plugin](https://github.com/apenwarr/mkdocs-exclude) is installed (see [mkdocs.yml](mkdocs.yml) file for the config of exclusions).
 > It excludes pages from the final rendered site as otherwise every .md file is rendered and copied.
-> Pages will still be in the source repository but they won't be copied in the final site and won't
-> appear in the search results even if you did not link them from the navigation. It's handy to
-> prevent include files to be reachable as standalone pages as they are intended to be included in
-> other pages.
+> Pages will still be in the source repository but they won't be copied in the final site and won't appear in the search results even if you did not link them from the navigation.
+> It's handy to prevent include files to be reachable as standalone pages as they are intended to be included in other pages.
 
 ### Admonition
 
-The [Admonition extension](https://squidfunk.github.io/mkdocs-material/extensions/admonition/#admonition)
-enables information, warning, and danger blocks.
+The [Admonition](https://squidfunk.github.io/mkdocs-material/extensions/admonition/#admonition) extension enables information, warning, and danger blocks.
 
-Example:
+> Example:
+>
+> ````markdown
+> !!! note
+>
+>     This is a multi-line note
+>     in the EthSigner documentation.
+> ````
 
-````markdown
-!!! note
-    This is a multi line note
-    in the EthSigner documentation.
-````
+The four spaces indentation is required for the content to be part of the admonition.
 
-The 4 spaces indentation is required for the content to be part of the admonition.
+We use the following [types](https://squidfunk.github.io/mkdocs-material/extensions/admonition/#types) in our documentation:
 
-We use the following [types](https://squidfunk.github.io/mkdocs-material/extensions/admonition/#types)
-in our documentation:
+* **Note**: Used to add information about a subject that doesn't directly need to be taken in account to use this specific part.
+  For example, "Available since version 0.8.0."
 
-* **Note** : Used to add information about a subject that doesn't directly needs to be taken in account
-  to use this specific part.
-  Example: "Available since v0.8.3"
-* **Abstract** : Used at the beginning of a long article. Also known as "TL;DR", this can help users jump
-  into the content knowing that they will find their answer somewhere in the page.
-* **Info** : Used to provide detail about a specific part of the documentation.
-  Ex: "The miner coinbase account is one of the accounts defined in the genesis file."
-* **Tip** : Used to provide information that could help improve the use of the tool, make it faster.
-  Example: "To restart the private network in the future, start from 4. Restart First Node as Bootnode."
-* **Warning** : Used to warn the users about something important.
-  Ex: "This will be deprecated in next version."
-* **Danger** : Used to alert the user about a potential dangerous effect such as a risk of destroying
+* **Important**:
+
+* **Example**: used to display an example. We usually use it with a single or tabbed code-block.
+
+    > Example of an example admonition: 
+    >
+    > ````markdown
+    > !!! example
+    >
+    >     This example shows how to use the `net_listening` RPC method.
+    >
+    >     === "curl HTTP request"
+    >
+    >         ```bash
+    >         curl -X POST --data '{"jsonrpc":"2.0","method":"net_listening","params":[],"id":53}' <JSON-RPC-http-endpoint:port>
+    >         ```
+    >
+    >     === "wscat WS request"
+    >
+    >         ```json
+    >         {"jsonrpc":"2.0","method":"net_listening","params":[],"id":53}
+    >         ```
+    >
+    >     === "JSON result"
+    >
+    >         ```json
+    >         {
+    >           "jsonrpc" : "2.0",
+    >           "id" : 53,
+    >           "result" : true
+    >         }
+    >         ```
+    > ````
+
+* **Info**: Used to provide detail about a specific part of the documentation.
+  For example, "The miner coinbase account is one of the accounts defined in the genesis file."
+
+* **Tip**: Used to provide information that could help improve the use of the tool, make it faster.
+  For example, "To restart the private network in the future, start from 4. Restart First Node as Bootnode."
+
+* **Caution**:
+
+* **Warning**: Used to warn the users about something important.
+  For example, "This will be deprecated in next version."
+
+* **Danger**: Used to alert the user about a potential dangerous effect such as a risk of destroying
   something or losing assets.
-  Ex: "Never use the development private keys for production use".
-* **Example** : used to display an example. We usually use it with a single or tabbed code-block:
+  For example, "Never use the development private keys for production use."
 
-````markdown
-!!! example
-    This example shows how to use the `net_listening` RPC method.
-
-    === "curl HTTP request"
-
-        ```bash
-        curl -X POST --data '{"jsonrpc":"2.0","method":"net_listening","params":[],"id":53}' <JSON-RPC-http-endpoint:port>
-        ```
-
-    === "wscat WS request"
-
-        ```json
-        {"jsonrpc":"2.0","method":"net_listening","params":[],"id":53}
-        ```
-
-    === "JSON result"
-
-        ```json
-        {
-          "jsonrpc" : "2.0",
-          "id" : 53,
-          "result" : true
-        }
-        ```
-````
+* **Critical**:
 
 ### Footnotes
 
@@ -429,127 +428,121 @@ Example:
 ==This is highlighted text==
 ```
 
-### Strike Through
+### Strikethrough
 
-The [tilde syntax](https://squidfunk.github.io/mkdocs-material/extensions/pymdown/#tilde) extensions enables text
-strike through to be displayed.
+The [Tilde](https://facelessuser.github.io/pymdown-extensions/extensions/tilde/) extension enables text strikethrough to be displayed.
 
-Example:
-
-```markdown
-~~This is the wrong way to do~~
-```
+> Example:
+>
+> ```markdown
+> ~~This text will be struck through~~
+> ```
 
 ### Symbols
 
-The [Smart symbols syntax](https://facelessuser.github.io/pymdown-extensions/extensions/smartsymbols/) enables
-the inclusion of symbols.
+The [SmartSymbols](https://facelessuser.github.io/pymdown-extensions/extensions/smartsymbols/) extension enables the inclusion of symbols.
 
-Ex:
-
-`-->` will draw a nice right arrow.
+> Example:
+>
+> `-->` draws a nice right arrow.
 
 ### Task lists
 
-The [Task list syntax](https://squidfunk.github.io/mkdocs-material/extensions/pymdown/#tasklist) extension
-enables displaying a list as a checklist.
+The [Tasklist](https://squidfunk.github.io/mkdocs-material/reference/lists/#using-task-lists) extension enables displaying a list as a checklist.
 
-### Code Samples And Examples With [SuperFences]
+### Code samples and examples with SuperFences
 
-#### Format The Code
+#### Format the code
 
 For writing code examples inside the documentation, refer to the developer style guides:
 
-* Java : refer to EthSigner [coding convention](https://github.com/PegaSysEng/ethsigner/blob/master/CODING-CONVENTIONS.md).
-* JSON : use https://jsonformatter.curiousconcept.com/ to format your JSON code.
-* TOML : we follow version 0.5.0 language definition.
-* JavaScript : see [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html).
+- [Java](https://github.com/ConsenSys/ethsigner/blob/master/CODING-CONVENTIONS.md)
+- [JSON](https://jsonformatter.curiousconcept.com/)
+- [TOML](https://toml.io/en/v1.0.0)
+- [JavaScript](https://google.github.io/styleguide/jsguide.html)
 
-#### Including Code in the Documentation
+#### Including code in the documentation
 
-We use code-blocks provided by the [SuperFences] extension to present code samples and examples in the
-documentation.
+We use code blocks provided by the [SuperFences] extension to present code samples and examples in the documentation.
 
-A basic code-block uses triple back ticks and the language name to enable syntax highlighting.
+A basic code block uses triple back ticks (`) and the language name to [enable syntax highlighting](#code-syntax-highlighting).
 
-For example, a JSON result is written as:
+> Example of how to write a JSON result:
+>
+> ````markdown
+> ```json
+> {
+>   "jsonrpc": "2.0",
+>   "id": 1,
+>   "result": true
+> }
+> ```
+> ````
 
-````markdown
-```json
-{
-  "jsonrpc": "2.0",
-  "id": 1,
-  "result": true
-}
-```
-````
-
-#### Tabbed Code Blocks
+#### Tabbed code blocks
 
 [SuperFences] enables additional functionality such as the tabbed code-block.
 
-For example, to group the usage syntax and a usage example in the same block with tabs:
+> Example grouping usage syntax and an example in different tabs in the same block:
+>
+> ````markdown
+> === "Syntax"
+>
+>     ```bash
+>     ethsigner --chain-id=<chainId>
+>     ```
+>
+> === "Example"
+>
+>     ```bash
+>     ethsigner --chain-id=1337
+>     ```
+> ````
 
-````markdown
-=== "Syntax"
+Always surround code blocks with blank lines.
+Code blocks also always have to be [defined with the language type](#code-syntax-highlight), for example `bash`.
 
-    ```bash
-    ethsigner --chain-id=<chainId>
-    ```
-
-=== "Example"
-
-    ```bash
-    ethsigner --chain-id=1337
-    ```
-````
-
-Be careful about line increment and always surround code blocks with blank lines. Code blocks also always have to be defined with the language type. Here `bash`. See [Code Syntax Highlight](#code-syntax-highlight)
-
-#### Line Numbers On Long Code Samples
+#### Line numbers on long code samples
 
 [SuperFences] can also add [line numbers](https://facelessuser.github.io/pymdown-extensions/extensions/superfences/#showing-line-numbers)
 to the code sample which makes it easier when discussing the code the sample.
 
-The line numbers will only appear on the code block that uses the `linenums="1"` parameter.
+The line numbers only appear on the code block that uses the `linenums="1"` parameter.
 
-Example:
+> Example:
+>
+> ````markdown
+> ```javascript linenums="1"
+> // A very long javascript sample code
+> ```
+> ````
 
-````markdown
-    ```javascript linenums="1"
-    // A very long javascript sample code
-    ```
-````
+#### Code syntax highlight
 
-#### Code Syntax Highlight
+Codehilite extension enables automatic syntax highlighting of code blocks.
+Define the language after the code block delimiter to ensure correct highlighting.
+If you don't provide the language name, the extension attempts to automatically discover it but this can lead to errors.
 
-Codehilite extension enables automatic syntax highlighting of code blocks. Define the language after
-the code block delimiter to ensure correct highlighting.
-If you don't provide the language name, the extension attempts to automatically discover it
-but this can lead to errors.
+> Example:
+>
+> ````markdown
+> ```json
+> {
+>   "jsonrpc" : "2.0",
+>   "id" : 51,
+>   "result" : {
+>     "startingBlock" : "0x5a0",
+>     "currentBlock" : "0xad9",
+>     "highestBlock" : "0xad9"
+>   }
+> }
+> ```
+> ````
 
-Example:
+Pygments is the implementation for this extension, refer to [Pygments website](https://pygments.org/) for a list of the supported languages.
 
-````markdown
-```json
-{
-  "jsonrpc" : "2.0",
-  "id" : 51,
-  "result" : {
-    "startingBlock" : "0x5a0",
-    "currentBlock" : "0xad9",
-    "highestBlock" : "0xad9"
-  }
-}
-```
-````
-
-Pygment is the implementation for this extension, refer to [Pygment website](https://pygments.org/)
-for a list of the supported languages.
-
-[/docs]: ./docs
 [MkDocs]: https://www.mkdocs.org/
-[readthedocs.com]: https://readthedocs.com/
-[Mkdocs Material]: https://squidfunk.github.io/mkdocs-material/
-[Discord]: https://discord.gg/WRumvkY
-[SuperFences]: https://squidfunk.github.io/mkdocs-material/extensions/pymdown/#superfences
+[Read the Docs]: https://readthedocs.org/
+[Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/
+[Discord]: https://discord.gg/6cfyqRGbzq
+[SuperFences]: https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown-extensions/#superfences
