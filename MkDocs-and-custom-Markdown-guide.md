@@ -9,16 +9,11 @@ ConsenSys documentation is written using [Markdown](https://daringfireball.net/p
 - [Format Markdown for documentation](#format-markdown-for-documentation)
 - [Installed Markdown extensions](#installed-markdown-extensions)
   - [Abbreviations](#abbreviations)
-  - [Admonition](#admonition)
+  - [Admonitions](#admonitions)
   - [Code samples](#code-samples)
-    - [Format the code](#format-the-code)
-    - [Including code in the documentation](#including-code-in-the-documentation)
-    - [Tabbed code blocks](#tabbed-code-blocks)
-    - [Line numbers](#line-numbers)
-    - [Code syntax highlight](#code-syntax-highlight)
-  - [Definitions list](#definitions-list)
+  - [Definitions](#definitions)
   - [Emojis](#emojis)
-  - [Extra data variables](#extra-data-variables)
+  - [Extra variables](#extra-variables)
   - [Folding details blocks](#folding-details-blocks)
   - [Footnotes](#footnotes)
   - [Highlight](#highlight)
@@ -121,166 +116,182 @@ You can find the link to this preview in the checklist at the bottom of your PR 
 
 ## Format Markdown for documentation
 
-Final documentation rendering is essential, but the format of the Markdown files is also important.
+Having a standard for formatting Markdown helps writers and reviewers navigate the code and review changes.
+The following are rules for formatting Markdown in ConsenSys documentation:
 
-Formatting the Markdown code helps reviewers and writers to navigate in the code and review your changes.
+- Each Markdown file must contain a header composed of [metadata](https://squidfunk.github.io/mkdocs-material/extensions/metadata/) and limited by three dashes (`-`).
 
-A few basic rules:
+    > **Example:**
+    >
+    > ```markdown
+    > ---
+    > title: Installation overview
+    > description: Overview and requirements to install the software
+    > ---
+    > ```
 
-* Each file must contain a header composed of [meta-data](https://squidfunk.github.io/mkdocs-material/extensions/metadata/)
-  and limited by 3 dashes `---`.
-    Ex:
+- For the rest of the Markdown code, each line should be (roughly) [limited to 100 columns long](https://google.github.io/styleguide/javaguide.html#s4.4-column-limit) to be readable on any editor.
+  You'll receive a warning, not an error, if you exceed 100 columns.
+  Lines must be wrapped without cutting the line in the middle of a word.
+  One line break displays as a space.
 
-  ```markdown
-    ---
-    title: Installation overview
-    description: Overview and requirements to install the software
-    ---
-  ```
+    > **Example:**
+    >
+    > ```markdown
+    > In this example, this first sentence exceeds 100 characters, so we recommend wrapping it into
+    > multiple lines.
+    > One line break displays as a space, so this Markdown renders as one paragraph without line breaks.
+    > We also recommend starting each new sentence on a new line, even if the previous line didn't reach
+    > 100 columns, for easy reviewing.
+    > You can set a column marker in your text editor as a heuristic.
 
-* [As for other code](https://google.github.io/styleguide/javaguide.html#s4.4-column-limit),
-  each line of Markdown code should (not an error but just a warning) be limited to 100 columns long to be readable on any editor.
-  Lines have to be wrapped without cutting the line in the middle of a word. A line break displays as a space.
-* No HTML markup can be used inside a Markdown document.
-  We provide [a lot of extensions](#installed-markdown-extensions) that are able to do the same thing
-  without HTML. If you think one is missing, just discuss it with the team on [Discord] and we'll
-  decide together if it's worth adding an extension.
-  Only one specific case where HTML is tolerated: Tables that are too complex and already exist. If possible, use another way to display your content and keep the table simple without any other elements than TABLE, TR and TD.
-* Only one first level title can be present on a page.
-* If using Markdown tables, format them so they are also readable in the source code.
-  You can quickly achieve this by using a tool like http://markdowntable.com/ or create tables from scratch with https://www.tablesgenerator.com/markdown_tables
-* Code blocks require the language type.
-* Code examples can be copied and pasted and work directly without modifying it.
+- Use only one first level title (prefixed with a single `#`) on a page.
+
+- No HTML markup can be used inside a Markdown document.
+  There are many [extensions](#installed-markdown-extensions) you can use that have similar capabilities without HTML.
+
+  There's one exception where HTML is tolerated: tables that are too complex and already exist.
+  If possible, keep the table simple without any elements other than `table`, `tr`, and `td`.
+
+- If using Markdown tables, format them so they're also readable in the source code.
+  For example, add an appropriate number of spaces to align the columns in the source code.
+
+    > **Example:**
+    >
+    > ```markdown
+    > | Syntax    | Description |
+    > | --------- | ----------- |
+    > | Name      | Title       |
+    > | Paragraph | Text        |
+    > ```
+
+    You can quickly formate tables by using [Markdown Table Formatter](http://markdowntable.com/) or create tables from scratch using [Tables Generator](https://www.tablesgenerator.com/markdown_tables).
+
+- Code examples should be written so that readers can copy and paste them and have them work without modifying them.
 
 ## Installed Markdown extensions
 
->**Important**
-> Extensions are only available for the docs under [/docs] directory.
+> **Important:** Extensions are only available for the Markdown files under the `docs` directory.
 
-As markdown can be a bit limited when it comes to some specific rendering of code, TOCs, and other documentation
-elements, we configured some extensions for these items.
-Extensions enable you to use simple Markdown syntax to achieve some complex rendering.
-
->**Important**
-> Never use HTML tags directly in the Markdown files to try to render content.
-For consistency reasons we only allow the specific renderings available in the extensions.
-
-Here is a list of the available extensions:
+Extensions allow you to use simple Markdown syntax to achieve some complex rendering.
+The following are the available extensions.
 
 ### Abbreviations
 
-Avoid the use of abbreviations but some like "PoW" for proof-of-work or "dApp" for
-decentralized application are now part of the Ethereum jargon. The [Abbreviation extension](https://python-markdown.github.io/extensions/abbreviations/)
-enables a tool tip hint to be provided for abbreviations.
+We recommend avoiding the use of abbreviations, but some such as "PoW" for "proof of work" or "dapp" for "decentralized application" have become part of the Ethereum jargon.
+The [Abbreviations](https://python-markdown.github.io/extensions/abbreviations/) extension enables defining abbreviations, so that the full form displays when you hover over the abbreviation.
 
-Place abbreviations at the end of the Markdown file just before the end of file blank line.
+Define abbreviations at the end of the Markdown file.
 
-Example:
-
-```markdown
----
-description: This is an example page
----
-
-# My Example
-
-This page explains PoA networks.
-
-... more text
-
-*[PoA]: Proof of Work
-
-```
-
-### Admonition
-
-The [Admonition](https://squidfunk.github.io/mkdocs-material/extensions/admonition/#admonition) extension enables information, warning, and danger blocks.
-
-> Example:
+> **Example:**
 >
-> ````markdown
-> !!! note
+> ```markdown
+> ---
+> description: This is an example page
+> ---
 >
->     This is a multi-line note
->     in the EthSigner documentation.
-> ````
+> # My example
+>
+> This page explains PoA networks.
+>
+> ... more text ...
+>
+> *[PoA]: proof of authority
+>
+> ```
 
-The four spaces indentation is required for the content to be part of the admonition.
+### Admonitions
 
-We use the following [types](https://squidfunk.github.io/mkdocs-material/extensions/admonition/#types) in our documentation:
+The [Admonition](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) extension enables nested call-out blocks.
+Begin each admonition with three exclamation points and the [admonition type](https://squidfunk.github.io/mkdocs-material/reference/admonitions/#supported-types).
+You can [change the admonition title](https://squidfunk.github.io/mkdocs-material/reference/admonitions/#changing-the-title) by adding it in quotes.
 
-* **Note**: Used to add information about a subject that doesn't directly need to be taken in account to use this specific part.
-  For example, "Available since version 0.8.0."
+> **Example:**
+>
+> ```markdown
+> !!! note "Note title"
+>
+>     This is a multi-line note in the ConsenSys documentation.
+>     You can replace `note` with a different admonition type.
+>     If you omit the custom note title, the default title is `Note`.
+>     Each line in the admonition content must be indented by four spaces in order to be included in the
+>     admonition.
+> ```
 
-* **Important**:
+Supported types include:
 
-* **Example**: used to display an example. We usually use it with a single or tabbed code-block.
+* **Note**: Used to add information about a subject that doesn't always need to be taken into account.
+  For example, "When running on localhost, include 127.0.0.1 as a listed IP address."
 
-    > Example of an example admonition: 
+* **Important**: Used to add important information about a subject that should always be taken into account.
+  For example, "Allow Docker up to 6G of memory."
+
+* **Example**: Used to display an example.
+  This is often used with a [code sample](#code-samples).
+
+    > **Example of an example admonition:**
     >
     > ````markdown
-    > !!! example
+    > !!! example "Example JSON result"
     >
-    >     This example shows how to use the `net_listening` RPC method.
-    >
-    >     === "curl HTTP request"
-    >
-    >         ```bash
-    >         curl -X POST --data '{"jsonrpc":"2.0","method":"net_listening","params":[],"id":53}' <JSON-RPC-http-endpoint:port>
-    >         ```
-    >
-    >     === "wscat WS request"
-    >
-    >         ```json
-    >         {"jsonrpc":"2.0","method":"net_listening","params":[],"id":53}
-    >         ```
-    >
-    >     === "JSON result"
-    >
-    >         ```json
-    >         {
-    >           "jsonrpc" : "2.0",
-    >           "id" : 53,
-    >           "result" : true
-    >         }
-    >         ```
+    >     ```json
+    >     {
+    >       "jsonrpc" : "2.0",
+    >       "id" : 53,
+    >       "result" : true
+    >     }
+    >     ```
     > ````
 
-* **Info**: Used to provide detail about a specific part of the documentation.
+* **Info**: Used to provide non-essential detail about a subject.
   For example, "The miner coinbase account is one of the accounts defined in the genesis file."
 
-* **Tip**: Used to provide information that could help improve the use of the tool, make it faster.
-  For example, "To restart the private network in the future, start from 4. Restart First Node as Bootnode."
+* **Tip**: Used to provide information that could help improve the use of a tool.
+  For example, "To restart the private network in the future, start from step 4."
 
-* **Caution**:
+* **Caution**: Used to warn the users to proceed with caution.
+  For example, "Configuring alternative elliptic curves is an experimental feature."
 
 * **Warning**: Used to warn the users about something important.
   For example, "This will be deprecated in next version."
 
-* **Danger**: Used to alert the user about a potential dangerous effect such as a risk of destroying
-  something or losing assets.
+* **Critical**: Used to alert the user about a potential dangerous effect such as a risk of destroying something or losing assets.
   For example, "Never use the development private keys for production use."
 
-* **Critical**:
+#### Collapsible admonitions
+
+The [Details](https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown-extensions/#details) extension enables collapsible admonitions by replacing the exclamation points with question marks.
+The admonition can be open or collapsed by default.
+This pattern helps reduce the content length and enables a faster overview of the whole page.
+
+> **Example:**
+>
+> ```markdown
+> ???+ note "Collapsible note"
+>
+>     This is a collapsible note.
+>     The plus sign makes it open by default.
+>     Remove the plus sign and it will be collapsed by default.
+> ```
 
 ### Code samples
 
 #### Format the code
 
-For writing code examples inside the documentation, refer to the developer style guides:
+When writing code samples in the documentation, refer to the developer style guides:
 
 - [Java](https://github.com/ConsenSys/ethsigner/blob/master/CODING-CONVENTIONS.md)
 - [JSON](https://jsonformatter.curiousconcept.com/)
 - [TOML](https://toml.io/en/v1.0.0)
 - [JavaScript](https://google.github.io/styleguide/jsguide.html)
 
-#### Including code in the documentation
+#### Code blocks
 
-We use code blocks provided by the [SuperFences] extension to present code samples and examples in the documentation.
+The [SuperFences] extension enables using code blocks to present code samples in the documentation.
+A basic code block uses triple back ticks (`) and the language name to enable [syntax highlighting](#code-syntax-highlighting).
+Always surround code blocks with blank lines.
 
-A basic code block uses triple back ticks (`) and the language name to [enable syntax highlighting](#code-syntax-highlighting).
-
-> Example of how to write a JSON result:
+> **Example:**
 >
 > ````markdown
 > ```json
@@ -294,9 +305,10 @@ A basic code block uses triple back ticks (`) and the language name to [enable s
 
 #### Tabbed code blocks
 
-[SuperFences] enables additional functionality such as the tabbed code-block.
+[SuperFences] also enables tabbed code blocks.
+The following example groups usage syntax and an example in different tabs in the same block.
 
-> Example grouping usage syntax and an example in different tabs in the same block:
+> **Example:**
 >
 > ````markdown
 > === "Syntax"
@@ -312,31 +324,27 @@ A basic code block uses triple back ticks (`) and the language name to [enable s
 >     ```
 > ````
 
-Always surround code blocks with blank lines.
-Code blocks also always have to be [defined with the language type](#code-syntax-highlight), for example `bash`.
-
 #### Line numbers
 
-[SuperFences] can also add [line numbers](https://facelessuser.github.io/pymdown-extensions/extensions/superfences/#showing-line-numbers)
-to long code samples which makes it easier when discussing the code the sample.
+[SuperFences] also enables adding [line numbers](https://facelessuser.github.io/pymdown-extensions/extensions/superfences/#showing-line-numbers)
+to long code samples, which makes it easier when discussing the sample.
+The line numbers only appear in a code block that uses the `linenums="1"` parameter.
 
-The line numbers only appear on the code block that uses the `linenums="1"` parameter.
-
-> Example:
+> **Example:**
 >
 > ````markdown
 > ```javascript linenums="1"
-> // A very long javascript sample code
+> // A long JavaScript code sample
 > ```
 > ````
 
 #### Code syntax highlight
 
-Codehilite extension enables automatic syntax highlighting of code blocks.
-Define the language after the code block delimiter to ensure correct highlighting.
-If you don't provide the language name, the extension attempts to automatically discover it but this can lead to errors.
+The [Highlight](https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown-extensions/#highlight) extension enables automatic syntax highlighting of code blocks.
+Define the code language after the code block delimiter to ensure correct highlighting.
+If you don't provide the language name, the extension attempts to automatically discover it, but this can lead to errors.
 
-> Example:
+> **Example:**
 >
 > ````markdown
 > ```json
@@ -352,65 +360,62 @@ If you don't provide the language name, the extension attempts to automatically 
 > ```
 > ````
 
-Pygments is the implementation for this extension, refer to [Pygments website](https://pygments.org/) for a list of the supported languages.
+Refer to the [full list of support languages](https://pygments.org/languages/).
 
-### Definitions List
+### Definitions
 
-The [Definitions List](https://python-markdown.github.io/extensions/definition_lists/) extension enables listing definitions directly in the Markdown.
+The [Definition List](https://python-markdown.github.io/extensions/definition_lists/) extension enables listing definitions in the Markdown.
 This may be useful for creating glossaries.
 
 ### Emojis
 
+You can use emojis in the Markdown.
 Emojis are fun, but they can also be useful to draw the reader's attention.
-Try to use only neutral emojis like :warning:
+Use only neutral emojis such as `:warning:`, which displays :warning:.
 
-Refer to a [supported full list of available emojis](https://www.webfx.com/tools/emoji-cheat-sheet/)
-to find the suitable code.
+Refer to a the [full list of available emojis](https://www.webfx.com/tools/emoji-cheat-sheet/).
 
-Example:
+### Extra variables
 
-`:warning:` displays :warning:
+The [Extra Variables](https://pypi.org/project/mkdocs-markdownextradata-plugin/) plugin enables using values from the `extra` section in the `mkdocs.yml` file as variables in the Markdown code.
 
-### Extra data variables
-
-Lets you use values from the `mkdocs.yml` `extra` section as variables in the markdown code.
-
-See [MkDocs Markdown extra data plugin](https://pypi.org/project/mkdocs-markdownextradata-plugin/)
-
-If you have for example the following in `mkdocs.yml`
+For example, if you have the following in `mkdocs.yml`:
 
 ```yml
 extra:
   support:
     email: quorum@consensys.net
 ```
-You can display the email in any pages with the following code:
+You can display the email in any documentation page with the following code:
 
 ```markdown
 {{support.email}}
 ```
 
-### Folding details blocks
-
-You can use a folding block to hide content. The block can be closed by default or open.
-This pattern helps reduce the content length and enables a faster overview of the whole page.
-
-Ex:
-
-```markdown
-???+ note "Folding details"
-    This is the detail of my content.
-    The plus sign makes it unfolded by default.
-    Remove the plus sign and it will be folded by default.
-```
-
 ### Footnotes
 
-The [Footnotes extension](https://squidfunk.github.io/mkdocs-material/extensions/footnotes/) enables
-adding footnotes.
+The [Footnotes](https://squidfunk.github.io/mkdocs-material/reference/footnotes/) extension enables adding footnotes at the end of a page.
 
-Footnotes display content at the end of the page and a numbered link inside the text to go to this content.
-The extension also adds a link at the end of the footnote back to the text.
+> **Example:**
+>
+> ```markdown
+> ---
+> description: This is an example page
+> ---
+>
+> # My example
+>
+> You can add a footnote[^1] to provide additional information about a subject.
+> The footnote number displays as a clickable superscript that takes the reader to the footnote.
+>
+> ... more text ...
+>
+> [^1]:
+>    The footnote goes here.
+>    A clickable arrow displays that takes the reader back to the original text.
+>    When writing multi-line footnotes, indent each line with four spaces.
+>
+> ```
 
 ### Highlight
 
