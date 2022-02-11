@@ -8,6 +8,7 @@ ConsenSys documentation is written using [Markdown](https://daringfireball.net/p
 - [Preview documentation on Read the Docs](#preview-documentation-on-read-the-docs)
 - [Format Markdown for documentation](#format-markdown-for-documentation)
 - [Installed Markdown extensions](#installed-markdown-extensions)
+  - [Abbreviations](#abbreviations)
   - [Admonition](#admonition)
   - [Code samples](#code-samples)
     - [Format the code](#format-the-code)
@@ -18,18 +19,17 @@ ConsenSys documentation is written using [Markdown](https://daringfireball.net/p
   - [Definitions list](#definitions-list)
   - [Emojis](#emojis)
   - [Extra data variables](#extra-data-variables)
-  - [Table of contents](#toc)
-  - [Include](#include)
+  - [Folding details blocks](#folding-details-blocks)
   - [Footnotes](#footnotes)
-  - [Abbreviations](#abbreviations)
+  - [Highlight](#highlight)
+  - [Include](#include)
+  - [Keyboard shortcuts](#keyboard-shortcuts)
+  - [Magic links](#magic-links)
   - [Math](#math)
   - [Plant UML](#plant-uml)
-  - [Keyboard shortcuts](#keyboard-shortcuts)
-  - [Folding details blocks](#folding-details-blocks)
-  - [Magic links](#magic-links)
-  - [Highlight content](#highlight-content)
   - [Strikethrough](#strike-through)
   - [Symbols](#symbols)
+  - [Table of contents](#toc)
   - [Task lists](#task-lists)
 
 ## Documentation site
@@ -390,14 +390,40 @@ You can display the email in any pages with the following code:
 {{support.email}}
 ```
 
-### Table of contents
+### Folding details blocks
 
-This extension automatically displays a table of contents of the current page on the right side of the page.
-It displays titles to the third level (`###`).
-After the third level, titles won't be displayed in the table of contents.
+You can use a folding block to hide content. The block can be closed by default or open.
+This pattern helps reduce the content length and enables a faster overview of the whole page.
 
-This extension also displays a link on the right of any title called `permalink`.
-This link can be used to point directly to the title from another website.
+Ex:
+
+```markdown
+???+ note "Folding details"
+    This is the detail of my content.
+    The plus sign makes it unfolded by default.
+    Remove the plus sign and it will be folded by default.
+```
+
+### Footnotes
+
+The [Footnotes extension](https://squidfunk.github.io/mkdocs-material/extensions/footnotes/) enables
+adding footnotes.
+
+Footnotes display content at the end of the page and a numbered link inside the text to go to this content.
+The extension also adds a link at the end of the footnote back to the text.
+
+### Highlight
+
+The [Mark extension](https://facelessuser.github.io/pymdown-extensions/extensions/mark/) enables highlighting of
+content.
+
+Text surrounded by double equals is highlighted in yellow.
+
+Example:
+
+```markdown
+==This is highlighted text==
+```
 
 ### Include
 
@@ -417,13 +443,21 @@ If you have content to be repeated on multiple pages, you can create it in a com
 > Pages will still be in the source repository but they won't be copied in the final site and won't appear in the search results even if you did not link them from the navigation.
 > It's handy to prevent include files to be reachable as standalone pages as they are intended to be included in other pages.
 
-### Footnotes
+### Keyboard shortcuts
 
-The [Footnotes extension](https://squidfunk.github.io/mkdocs-material/extensions/footnotes/) enables
-adding footnotes.
+The [Keys syntax](https://facelessuser.github.io/pymdown-extensions/extensions/keys/) extension enables
+displaying keyboard shortcuts.
 
-Footnotes display content at the end of the page and a numbered link inside the text to go to this content.
-The extension also adds a link at the end of the footnote back to the text.
+Example:
+
+```markdown
+++ctrl+C++
+```
+
+### Magic links
+
+If you want a URL to be displayed as a link, simply write it and this extension automatically displays it as
+a link. You don't need to surround it with Markdown links syntax.
 
 ### Math
 
@@ -455,54 +489,6 @@ Actor1 <-- Actor2: responds
 ```
 ````
 
-### Better Emphasis
-
-The [Betterem extension](https://facelessuser.github.io/pymdown-extensions/extensions/betterem/) is
-automatically applied to your bold and italic content.
-
-### Keyboard Shortcuts
-
-The [Keys syntax](https://facelessuser.github.io/pymdown-extensions/extensions/keys/) extension enables
-displaying keyboard shortcuts.
-
-Example:
-
-```markdown
-++ctrl+C++
-```
-
-### Folding Details Blocks
-
-You can use a folding block to hide content. The block can be closed by default or open.
-This pattern helps reduce the content length and enables a faster overview of the whole page.
-
-Ex:
-
-```markdown
-???+ note "Folding details"
-    This is the detail of my content.
-    The plus sign makes it unfolded by default.
-    Remove the plus sign and it will be folded by default.
-```
-
-### Magic Links
-
-If you want a URL to be displayed as a link, simply write it and this extension automatically displays it as
-a link. You don't need to surround it with Markdown links syntax.
-
-### Highlight Content
-
-The [Mark extension](https://facelessuser.github.io/pymdown-extensions/extensions/mark/) enables highlighting of
-content.
-
-Text surrounded by double equals is highlighted in yellow.
-
-Example:
-
-```markdown
-==This is highlighted text==
-```
-
 ### Strikethrough
 
 The [Tilde](https://facelessuser.github.io/pymdown-extensions/extensions/tilde/) extension enables text strikethrough to be displayed.
@@ -520,6 +506,15 @@ The [SmartSymbols](https://facelessuser.github.io/pymdown-extensions/extensions/
 > Example:
 >
 > `-->` draws a nice right arrow.
+
+### TOC
+
+This extension automatically displays a table of contents of the current page on the right side of the page.
+It displays titles to the third level (`###`).
+After the third level, titles won't be displayed in the table of contents.
+
+This extension also displays a link on the right of any title called `permalink`.
+This link can be used to point directly to the title from another website.
 
 ### Task lists
 
