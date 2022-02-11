@@ -8,30 +8,29 @@ ConsenSys documentation is written using [Markdown](https://daringfireball.net/p
 - [Preview documentation on Read the Docs](#preview-documentation-on-read-the-docs)
 - [Format Markdown for documentation](#format-markdown-for-documentation)
 - [Installed Markdown extensions](#installed-markdown-extensions)
-  - [Table of contents](#table-of-contents)
-  - [Include](#include)
   - [Admonition](#admonition)
-  - [Footnotes](#footnotes)
+  - [Code samples](#code-samples)
+    - [Format the code](#format-the-code)
+    - [Including code in the documentation](#including-code-in-the-documentation)
+    - [Tabbed code blocks](#tabbed-code-blocks)
+    - [Line numbers](#line-numbers)
+    - [Code syntax highlight](#code-syntax-highlight)
   - [Definitions list](#definitions-list)
+  - [Emojis](#emojis)
   - [Extra data variables](#extra-data-variables)
+  - [Table of contents](#toc)
+  - [Include](#include)
+  - [Footnotes](#footnotes)
   - [Abbreviations](#abbreviations)
   - [Math](#math)
   - [Plant UML](#plant-uml)
-  - [Better emphasis](#better-emphasis)
   - [Keyboard shortcuts](#keyboard-shortcuts)
   - [Folding details blocks](#folding-details-blocks)
-  - [Emojis](#emojis)
   - [Magic links](#magic-links)
   - [Highlight content](#highlight-content)
   - [Strikethrough](#strike-through)
   - [Symbols](#symbols)
   - [Task lists](#task-lists)
-  - [Code samples and examples with SuperFences](#code-samples-and-examples-with-superfences)
-    - [Format the code](#format-the-code)
-    - [Including code in the documentation](#including-code-in-the-documentation)
-    - [Tabbed code blocks](#tabbed-code-blocks)
-    - [Line numbers on long code samples](#line-numbers-on-long-code-samples)
-    - [Code syntax highlight](#code-syntax-highlight)
 
 ## Documentation site
 
@@ -168,32 +167,30 @@ For consistency reasons we only allow the specific renderings available in the e
 
 Here is a list of the available extensions:
 
-### Table of contents
+### Abbreviations
 
-This extension automatically displays a table of contents of the current page on the right side of the page.
-It displays titles to the third level (`###`).
-After the third level, titles won't be displayed in the table of contents.
+Avoid the use of abbreviations but some like "PoW" for proof-of-work or "dApp" for
+decentralized application are now part of the Ethereum jargon. The [Abbreviation extension](https://python-markdown.github.io/extensions/abbreviations/)
+enables a tool tip hint to be provided for abbreviations.
 
-This extension also displays a link on the right of any title called `permalink`.
-This link can be used to point directly to the title from another website.
+Place abbreviations at the end of the Markdown file just before the end of file blank line.
 
-### Include
+Example:
 
-If you have content to be repeated on multiple pages, you can create it in a common page in and include it in all required pages.
+```markdown
+---
+description: This is an example page
+---
 
-> Example:
-> 
-> To include the content of the "test_accounts.md" page in the "/docs/global" directory in another page, use:
->
-> ```markdown
-> {!global/test_accounts.md!}
-> ```
+# My Example
 
-> **Important:**
-> An [exclude plugin](https://github.com/apenwarr/mkdocs-exclude) is installed (see [mkdocs.yml](mkdocs.yml) file for the config of exclusions).
-> It excludes pages from the final rendered site as otherwise every .md file is rendered and copied.
-> Pages will still be in the source repository but they won't be copied in the final site and won't appear in the search results even if you did not link them from the navigation.
-> It's handy to prevent include files to be reachable as standalone pages as they are intended to be included in other pages.
+This page explains PoA networks.
+
+... more text
+
+*[PoA]: Proof of Work
+
+```
 
 ### Admonition
 
@@ -266,18 +263,113 @@ We use the following [types](https://squidfunk.github.io/mkdocs-material/extensi
 
 * **Critical**:
 
-### Footnotes
+### Code samples
 
-The [Footnotes extension](https://squidfunk.github.io/mkdocs-material/extensions/footnotes/) enables
-adding footnotes.
+#### Format the code
 
-Footnotes display content at the end of the page and a numbered link inside the text to go to this content.
-The extension also adds a link at the end of the footnote back to the text.
+For writing code examples inside the documentation, refer to the developer style guides:
+
+- [Java](https://github.com/ConsenSys/ethsigner/blob/master/CODING-CONVENTIONS.md)
+- [JSON](https://jsonformatter.curiousconcept.com/)
+- [TOML](https://toml.io/en/v1.0.0)
+- [JavaScript](https://google.github.io/styleguide/jsguide.html)
+
+#### Including code in the documentation
+
+We use code blocks provided by the [SuperFences] extension to present code samples and examples in the documentation.
+
+A basic code block uses triple back ticks (`) and the language name to [enable syntax highlighting](#code-syntax-highlighting).
+
+> Example of how to write a JSON result:
+>
+> ````markdown
+> ```json
+> {
+>   "jsonrpc": "2.0",
+>   "id": 1,
+>   "result": true
+> }
+> ```
+> ````
+
+#### Tabbed code blocks
+
+[SuperFences] enables additional functionality such as the tabbed code-block.
+
+> Example grouping usage syntax and an example in different tabs in the same block:
+>
+> ````markdown
+> === "Syntax"
+>
+>     ```bash
+>     ethsigner --chain-id=<chainId>
+>     ```
+>
+> === "Example"
+>
+>     ```bash
+>     ethsigner --chain-id=1337
+>     ```
+> ````
+
+Always surround code blocks with blank lines.
+Code blocks also always have to be [defined with the language type](#code-syntax-highlight), for example `bash`.
+
+#### Line numbers
+
+[SuperFences] can also add [line numbers](https://facelessuser.github.io/pymdown-extensions/extensions/superfences/#showing-line-numbers)
+to long code samples which makes it easier when discussing the code the sample.
+
+The line numbers only appear on the code block that uses the `linenums="1"` parameter.
+
+> Example:
+>
+> ````markdown
+> ```javascript linenums="1"
+> // A very long javascript sample code
+> ```
+> ````
+
+#### Code syntax highlight
+
+Codehilite extension enables automatic syntax highlighting of code blocks.
+Define the language after the code block delimiter to ensure correct highlighting.
+If you don't provide the language name, the extension attempts to automatically discover it but this can lead to errors.
+
+> Example:
+>
+> ````markdown
+> ```json
+> {
+>   "jsonrpc" : "2.0",
+>   "id" : 51,
+>   "result" : {
+>     "startingBlock" : "0x5a0",
+>     "currentBlock" : "0xad9",
+>     "highestBlock" : "0xad9"
+>   }
+> }
+> ```
+> ````
+
+Pygments is the implementation for this extension, refer to [Pygments website](https://pygments.org/) for a list of the supported languages.
 
 ### Definitions List
 
-The [def_list extension](https://python-markdown.github.io/extensions/definition_lists/) enables listing definitions
-directly in the Markdown.
+The [Definitions List](https://python-markdown.github.io/extensions/definition_lists/) extension enables listing definitions directly in the Markdown.
+This may be useful for creating glossaries.
+
+### Emojis
+
+Emojis are fun, but they can also be useful to draw the reader's attention.
+Try to use only neutral emojis like :warning:
+
+Refer to a [supported full list of available emojis](https://www.webfx.com/tools/emoji-cheat-sheet/)
+to find the suitable code.
+
+Example:
+
+`:warning:` displays :warning:
 
 ### Extra data variables
 
@@ -298,30 +390,40 @@ You can display the email in any pages with the following code:
 {{support.email}}
 ```
 
-### Abbreviations
+### Table of contents
 
-Avoid the use of abbreviations but some like "PoW" for proof-of-work or "dApp" for
-decentralized application are now part of the Ethereum jargon. The [Abbreviation extension](https://python-markdown.github.io/extensions/abbreviations/)
-enables a tool tip hint to be provided for abbreviations.
+This extension automatically displays a table of contents of the current page on the right side of the page.
+It displays titles to the third level (`###`).
+After the third level, titles won't be displayed in the table of contents.
 
-Place abbreviations at the end of the Markdown file just before the end of file blank line.
+This extension also displays a link on the right of any title called `permalink`.
+This link can be used to point directly to the title from another website.
 
-Example:
+### Include
 
-```markdown
----
-description: This is an example page
----
+If you have content to be repeated on multiple pages, you can create it in a common page in and include it in all required pages.
 
-# My Example
+> Example:
+> 
+> To include the content of the "test_accounts.md" page in the "/docs/global" directory in another page, use:
+>
+> ```markdown
+> {!global/test_accounts.md!}
+> ```
 
-This page explains PoA networks.
+> **Important:**
+> An [exclude plugin](https://github.com/apenwarr/mkdocs-exclude) is installed (see [mkdocs.yml](mkdocs.yml) file for the config of exclusions).
+> It excludes pages from the final rendered site as otherwise every .md file is rendered and copied.
+> Pages will still be in the source repository but they won't be copied in the final site and won't appear in the search results even if you did not link them from the navigation.
+> It's handy to prevent include files to be reachable as standalone pages as they are intended to be included in other pages.
 
-... more text
+### Footnotes
 
-*[PoA]: Proof of Work
+The [Footnotes extension](https://squidfunk.github.io/mkdocs-material/extensions/footnotes/) enables
+adding footnotes.
 
-```
+Footnotes display content at the end of the page and a numbered link inside the text to go to this content.
+The extension also adds a link at the end of the footnote back to the text.
 
 ### Math
 
@@ -383,18 +485,6 @@ Ex:
     Remove the plus sign and it will be folded by default.
 ```
 
-### Emojis
-
-Emojis are fun, but they can also be useful to draw the reader's attention.
-Try to use only neutral emojis like :warning:
-
-Refer to a [supported full list of available emojis](https://www.webfx.com/tools/emoji-cheat-sheet/)
-to find the suitable code.
-
-Example:
-
-`:warning:` displays :warning:
-
 ### Magic Links
 
 If you want a URL to be displayed as a link, simply write it and this extension automatically displays it as
@@ -434,97 +524,6 @@ The [SmartSymbols](https://facelessuser.github.io/pymdown-extensions/extensions/
 ### Task lists
 
 The [Tasklist](https://squidfunk.github.io/mkdocs-material/reference/lists/#using-task-lists) extension enables displaying a list as a checklist.
-
-### Code samples and examples with SuperFences
-
-#### Format the code
-
-For writing code examples inside the documentation, refer to the developer style guides:
-
-- [Java](https://github.com/ConsenSys/ethsigner/blob/master/CODING-CONVENTIONS.md)
-- [JSON](https://jsonformatter.curiousconcept.com/)
-- [TOML](https://toml.io/en/v1.0.0)
-- [JavaScript](https://google.github.io/styleguide/jsguide.html)
-
-#### Including code in the documentation
-
-We use code blocks provided by the [SuperFences] extension to present code samples and examples in the documentation.
-
-A basic code block uses triple back ticks (`) and the language name to [enable syntax highlighting](#code-syntax-highlighting).
-
-> Example of how to write a JSON result:
->
-> ````markdown
-> ```json
-> {
->   "jsonrpc": "2.0",
->   "id": 1,
->   "result": true
-> }
-> ```
-> ````
-
-#### Tabbed code blocks
-
-[SuperFences] enables additional functionality such as the tabbed code-block.
-
-> Example grouping usage syntax and an example in different tabs in the same block:
->
-> ````markdown
-> === "Syntax"
->
->     ```bash
->     ethsigner --chain-id=<chainId>
->     ```
->
-> === "Example"
->
->     ```bash
->     ethsigner --chain-id=1337
->     ```
-> ````
-
-Always surround code blocks with blank lines.
-Code blocks also always have to be [defined with the language type](#code-syntax-highlight), for example `bash`.
-
-#### Line numbers on long code samples
-
-[SuperFences] can also add [line numbers](https://facelessuser.github.io/pymdown-extensions/extensions/superfences/#showing-line-numbers)
-to the code sample which makes it easier when discussing the code the sample.
-
-The line numbers only appear on the code block that uses the `linenums="1"` parameter.
-
-> Example:
->
-> ````markdown
-> ```javascript linenums="1"
-> // A very long javascript sample code
-> ```
-> ````
-
-#### Code syntax highlight
-
-Codehilite extension enables automatic syntax highlighting of code blocks.
-Define the language after the code block delimiter to ensure correct highlighting.
-If you don't provide the language name, the extension attempts to automatically discover it but this can lead to errors.
-
-> Example:
->
-> ````markdown
-> ```json
-> {
->   "jsonrpc" : "2.0",
->   "id" : 51,
->   "result" : {
->     "startingBlock" : "0x5a0",
->     "currentBlock" : "0xad9",
->     "highestBlock" : "0xad9"
->   }
-> }
-> ```
-> ````
-
-Pygments is the implementation for this extension, refer to [Pygments website](https://pygments.org/) for a list of the supported languages.
 
 [MkDocs]: https://www.mkdocs.org/
 [Read the Docs]: https://readthedocs.org/
