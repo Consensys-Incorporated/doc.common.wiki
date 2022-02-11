@@ -2,11 +2,11 @@ ConsenSys documentation is written using [Markdown](https://daringfireball.net/p
 
 ## Table of contents
 
-- [Documentation website](#documentation-website)
-  - [`docs` directory](#docs-directory)
-  - [MkDocs configuration](#mkdocs-configuration)
-  - [Preview the documentation](#preview-the-documentation)
-- [Formatting Markdown for documentation](#formatting-markdown-for-documentation)
+- [Documentation site](#documentation-site)
+- [MkDocs configuration](#mkdocs-configuration)
+- [Preview documentation locally](#preview-documentation-locally)
+- [Preview documentation on Read the Docs](#preview-documentation-on-read-the-docs)
+- [Format Markdown for documentation](#format-markdown-for-documentation)
 - [Installed Markdown extensions](#installed-markdown-extensions)
   - [Table of contents](#table-of-contents)
   - [Include](#include)
@@ -33,109 +33,94 @@ ConsenSys documentation is written using [Markdown](https://daringfireball.net/p
     - [Line numbers on long code samples](#line-numbers-on-long-code-samples)
     - [Code syntax highlight](#code-syntax-highlight)
 
+## Documentation site
 
-## Documentation website
+The `docs` directory at the root of each ConsenSys documentation repository contains all the site documentation, which is generated into a static HTML website using [MkDocs] and the [Material for MkDocs] theme and hosted by [Read the Docs].
 
-ConsenSys documentation websites are maintained by ConsenSys from the content of the `docs` directory of each documentation repository.
+The documentation is automatically updated using [WebHooks](https://docs.readthedocs.io/en/stable/webhooks.html) linking GitHub to the Read the Docs site when you merge a pull request (PR) in the master branch of the ConsenSys documentation repository.
 
-### `docs` directory
+The system also detects tags in the Github repository and takes care of making the latest stable release and previous versions available.
 
-The `docs` directory in the ConsenSys doc repository contains all the documentation that
-is generated into a static HTML website using [MkDocs] and the [Material for MkDocs] theme and hosted by [Read the Docs].
-
-The documentation is automatically updated using [WebHooks](https://docs.readthedocs.io/en/stable/webhooks.html)
-linking GitHub to the readthedocs sites when you merge a pull-request in the master branch of the Pegasys doc repos.
-
-The system also detects tags in the Github repository and takes care of making the latest stable release
-and previous versions available.
-
-If any issues occur, contact the maintainers of the documentation project.
-
-### MkDocs configuration
+## MkDocs configuration
 
 [MkDocs] is a Python tool that generates the static HTML website that is published.
 
-Our [MkDocs] setup uses a [Mkdocs Material] theme to render the html pages. It also comes with a number of useful extensions.
+The ConsenSys documentation MkDocs setup uses a [Material for MkDocs] theme to render the HTML pages.
+It also comes with useful [extensions](#installed-markdown-extensions).
 
-[MkDocs] in configured in the [mdkocs.yml](./mkdocs.yml) file.
-
+MkDocs in configured in the `mdkocs.yml` file at the root of the documentation repository.
 This file configures:
 
-* Site meta data and variables
-* Theme configuration
-* Page navigation
-* Extensions
-* Plugins
-* Page redirects
+- Site metadata and variables.
+- Theme configuration.
+- Page navigation.
+- Extensions.
+- Plugins.
+- Page redirects.
 
-**If you add pages to the documentation** (rather than updating existing pages), update the "nav" section
-to add your page and specify the page name.
+**If you add pages to the documentation** (rather than updating existing pages), update the `nav` section to add your page and specify the page name.
 
-**If you move an existing page to another location or rename it**, the public path will change. Create a redirection in the configuration file (see instructions after the `redirects` plugin section at the end of the mkdocs.yml file).
+**If you move an existing page to another location or rename it**, the public path changes.
+Create a redirect in the configuration file (see instructions after the `redirects` plugin section at the end of the `mkdocs.yml` file).
 
-### Preview the documentation
+## Preview documentation locally
 
-We recommended previewing your work locally before pushing your changes within a pull-request.
-As the final documentation is build with [MkDocs], you have to build your docs locally with this tool
-to ensure the Markdown is correctly understood and displayed.
+We recommend previewing your work locally before pushing your changes with a PR.
+Since the final documentation is built with MkDocs, you must build the documentation locally with MkDocs to ensure the Markdown is correctly rendered.
+To preview the documentation locally:
 
-#### Preview documentation for your PR on Read the Docs
+1. [Install Python 3](https://www.python.org/downloads/).
 
-When creating a PR on the doc repository, checks will trigger to verify links, markdown syntax, writing style and some more.
-It will also build the doc on [readthedocs.com] as a PR preview.
+1. Create a virtual environment for the project:
 
-You can find the link to this preview in the check list at the bottom of your PR page.
+    ```bash
+    python3 -m venv env
+    ```
+
+1. Activate the virtual environment:
+
+    ```bash
+    source env/bin/activate
+    ```
+
+    An `(env)` now appears at the beginning of your prompt.
+
+1. Install all the required dependencies in this virtual environment:
+
+    ```bash
+    pip install -r common/build_tools/requirements.txt
+    ```
+
+1. Run the following command in the project directory:
+
+    ```bash
+    mkdocs serve
+    ```
+
+1. In the output of this command, follow the link displayed on the line that looks like the following:
+
+    ```bash
+    [I 190206 18:48:47 server:298] Serving on http://127.0.0.1:8000
+    ```
+
+    In this case, go to `http://127.0.0.1:8000`.
+
+    You can let this server run while you work on the documentation.
+    It updates the local website automatically when you save changes in your Markdown files.
+
+1. Deactivate the virtual environment if you work on another Python project, by running `deactivate`.
+  You can preview the same documentation site locally starting from step 3 and skipping step 4, until you update Python.
+
+## Preview documentation on Read the Docs
+
+When you create a PR on a documentation repository, the PR triggers [CircleCI](https://circleci.com/) checks to verify links, Markdown syntax, writing style, and more.
+The documentation is also built on [Read the Docs] as a PR preview.
+
+You can find the link to this preview in the checklist at the bottom of your PR page.
 
 [[images/rtd_pr_preview.png]]
 
-#### Preview documentation locally
-
-* [Install Python 3](https://www.python.org/downloads/)
-* Create a virtual environment for the project running:
-
-  ```bash
-  python3 -m venv env
-  ```
-
-  This will add an env dir in your project. Never commit it, it should be ignored by git but if not, ignore it
-  and commit the changes in the .gitignore file.
-* Activate the virtual environment:
-
-  ```bash
-  source env/bin/activate
-  ```
-
-  Notice the `(env)` at the beginning of your prompt now, you activated the virtual environment.
-* Install all the required dependencies in this virtual environment:
-
-  ```bash
-  pip install -r common/build_tools/requirements.txt
-  ```
-* Run the following command in the project directory:
-
-  ```bash
-  mkdocs serve
-  ```
-
-* Follow the link displayed on the output of this command that
-  looks like `[I 190206 18:48:47 server:298] Serving on http://127.0.0.1:8000`,
-  here connect to http://127.0.0.1:8000
-
-You can let this doc server run while you work on the doc, it updates the local website
-automatically when you save changes in your Markdown files.
-
-_Note: Deactivate the virtual environment if you work on another Python project. To do so, run: `deactivate`
-See [Python 3 virtual environment doc](https://docs.python.org/3/library/venv.html) for more details._  
-
->**Important**
->
-> Run `python --version` to make sure you are using version indicated in
-> [readthedocs.yml](common/build_tools/readthedocs.yml) file.
->
-> If you are updating from a previous Python version you will also have to run pip3 install again and
-check your path.
-
-## Formatting Markdown for documentation
+## Format Markdown for documentation
 
 Final documentation rendering is essential, but the format of the Markdown files is also important.
 
