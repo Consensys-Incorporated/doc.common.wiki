@@ -1,4 +1,5 @@
 ConsenSys documentation is written using [Markdown](https://daringfireball.net/projects/markdown/) syntax.
+The following guide explains the Markdown tools, configuration, standards, and custom extensions used.
 
 ## Table of contents
 
@@ -29,24 +30,24 @@ ConsenSys documentation is written using [Markdown](https://daringfireball.net/p
 
 ## Documentation site
 
-The `docs` directory at the root of each ConsenSys documentation repository contains all the site documentation, which is generated into a static HTML website using [MkDocs] and the [Material for MkDocs] theme and hosted by [Read the Docs].
+The `docs` directory at the root of each ConsenSys documentation repository contains all the site documentation, which is generated into a static HTML website using [MkDocs] and the [Material for MkDocs] theme, and hosted by [Read the Docs].
 
 The documentation is automatically updated using [WebHooks](https://docs.readthedocs.io/en/stable/webhooks.html) linking GitHub to the Read the Docs site when you merge a pull request (PR) in the master branch of the ConsenSys documentation repository.
 
-The system also detects tags in the Github repository and takes care of making the latest stable release and previous versions available.
+The system also detects tags in the GitHub repository and makes the latest stable release and previous versions available.
 
 ## MkDocs configuration
 
 [MkDocs] is a Python tool that generates the static HTML website that is published.
 
-The ConsenSys documentation MkDocs setup uses a [Material for MkDocs] theme to render the HTML pages.
+The ConsenSys documentation MkDocs setup uses the [Material for MkDocs] theme to render the HTML pages.
 It also comes with useful [extensions](#installed-markdown-extensions).
 
 MkDocs in configured in the `mdkocs.yml` file at the root of the documentation repository.
 This file configures:
 
 - Site metadata and variables.
-- Theme configuration.
+- Theme.
 - Page navigation.
 - Extensions.
 - Plugins.
@@ -59,7 +60,7 @@ Create a redirect in the configuration file (see instructions after the `redirec
 
 ## Preview documentation locally
 
-We recommend previewing your work locally before pushing your changes with a PR.
+We recommend previewing your work locally before pushing your changes in a PR.
 Since the final documentation is built with MkDocs, you must build the documentation locally with MkDocs to ensure the Markdown is correctly rendered.
 To preview the documentation locally:
 
@@ -252,7 +253,7 @@ Supported types include:
   For example, "Configuring alternative elliptic curves is an experimental feature."
 
 * **Warning**: Used to warn the users about something important.
-  For example, "This will be deprecated in next version."
+  For example, "This will be deprecated in the next version."
 
 * **Critical**: Used to alert the user about a potential dangerous effect such as a risk of destroying something or losing assets.
   For example, "Never use the development private keys for production use."
@@ -261,7 +262,7 @@ Supported types include:
 
 The [Details](https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown-extensions/#details) extension enables collapsible admonitions by replacing the exclamation points with question marks.
 The admonition can be open or collapsed by default.
-This pattern helps reduce the content length and enables a faster overview of the whole page.
+This helps reduce the content length and enables a faster overview of the whole page.
 
 > **Example:**
 >
@@ -504,7 +505,7 @@ You can add diagrams using [Plant UML](https://plantuml.com/) syntax.
 
 ### Strikethrough
 
-The [Tilde](https://facelessuser.github.io/pymdown-extensions/extensions/tilde/) extension enables displaying text strikethrough by surround the text with double tildes (`~`).
+The [Tilde](https://facelessuser.github.io/pymdown-extensions/extensions/tilde/) extension enables displaying text strikethrough by surrounding the text with double tildes (`~`).
 
 > **Example:**
 >

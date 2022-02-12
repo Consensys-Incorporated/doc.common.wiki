@@ -1,14 +1,10 @@
 The following guidelines explain how to contribute to this repository and the other ConsenSys documentation repositories.
 
-These are mostly guidelines, not strict rules.
-Use your best judgment, and you can ask questions on [Discord].
-
 ## Table of contents
 
 - [List of ConsenSys documentation repositories](#list-of-consensys-documentation-repositories)
 - [Your first contribution](#your-first-contribution)
 - [Contribution workflow](#contribution-workflow)
-- [Style guides](#style-guides)
 - [Common submodule](#common-submodule)
     - [Retrieve the submodule](#retrieve-the-submodule)
     - [Update to the latest submodule version](#update-repositories-to-the-latest-submodule-version)
@@ -37,7 +33,7 @@ The following are the private ConsenSys documentation repositories that use this
 ## Your first contribution
 
 Start by choosing a documentation repository and looking for issues that have a `Good First Issue` label.
-`Good First Issue` issues might require only a few lines of documentation, or have enough information for a newcomer to easily document.
+`Good First Issues` might require only a few lines of documentation, or have enough information for a newcomer to easily document.
 
 When you've identified an issue you want to work on, message us on that project's channel on [Discord], and we'll assign it to you.
 
@@ -70,7 +66,8 @@ To contribute changes:
     ```
 
 1. Open the documentation repository in a text editor of your choice, for example [IntelliJ](https://www.jetbrains.com/idea/), and make your changes.
-1. Preview your changes with [MkDocs] to check that the changes render correctly, as explained in the [MkDocs and Markdown guide].
+  Refer to the [documentation style guide](Documentation-style-guide) and the [MkDocs and custom Markdown guide](MkDocs-and-custom-Markdown-guide) when making documentation changes.
+1. Preview your changes with [MkDocs] to check that the changes render correctly, as explained in the [MkDocs and Markdown guide](MkDocs-and-custom-Markdown-guide/#preview-documentation-locally).
 1. Add and commit your changes, using a clear commit message.
   Push your changes to your remote fork (usually named `origin`).
 
@@ -94,12 +91,7 @@ To contribute changes:
 1. Make any required changes to your PR based on reviewer feedback, repeating steps 5-7.
 1. After your PR is validated, all tests have passed, and your branch has no conflicts with the target branch, you can merge your PR.
 
-## Style guide
-
-Refer to the [documentation style guide](Documentation-Style-Guide) when making documentation changes.
-The style guidelines aren't all automatically enforced but are recommended to make the documentation consistent and enhance user experience.
-
-If you're unfamiliar with Markdown syntax, see the [MkDocs and Markdown guide].
+> **Tip:** You can use a Git client such as [Fork](https://fork.dev/) instead of the command line.
 
 ## Common submodule
 
@@ -108,11 +100,11 @@ This repository contains templates and scripts used by each documentation reposi
 
 Apart from the usual license and `README` files at the root of the repository, this repository includes:
 
-- [`build_tools`](https://github.com/ConsenSys/doc.common/tree/master/build_tools) directory - Contains all the [CircleCI](https://circleci.com/)-related scripts and configuration files used to test documentation PRs for Markdown, grammar, and link errors.
+- [`build_tools`](https://github.com/ConsenSys/doc.common/tree/master/build_tools) directory - Contains all the [CircleCI](https://circleci.com/)-related scripts and configuration files used to verify links, Markdown syntax, writing style, and more.
     - [`scripts`](https://github.com/Consensys/doc.common/tree/master/build_tools/scripts) subdirectory - Contains shortcut scripts to run the CI jobs locally to test your changes.
     - [`package.json`](https://github.com/ConsenSys/doc.common/blob/master/build_tools/package.json) and [`package-lock.json`](https://github.com/ConsenSys/doc.common/blob/master/build_tools/package-lock.json) - Files that must be in the documentation project root.
       The real files are in the common repository and symbolic links point to them from the documentation project root.
-- [`custom_theme`](https://github.com/Consensys/doc.common/tree/master/custom_theme) directory - Contains the MkDocs custom HTML templates, CSS and JS scripts, and images for the ConsenSys documentation custom design.
+- [`custom_theme`](https://github.com/Consensys/doc.common/tree/master/custom_theme) directory - Contains the [MkDocs](https://www.mkdocs.org/) custom HTML templates, CSS and JS scripts, and images for the ConsenSys documentation custom design.
 
 ### Retrieve the submodule
 
@@ -126,7 +118,7 @@ If you didn't use the `--recursive` option when first cloning the repository, or
 
 ### Update repositories to the latest submodule version
 
-When someone updates the code files in this common repository, you must update any forked documentation repositories to the latest common submodule version in order to incorporate the common repository changes into your documentation repository.
+When someone updates the code files in this common repository, you must update any forked documentation repositories to the latest common submodule version in order to incorporate the common changes into your repository.
 You can do this by running the following commands in your project's root directory:
 
 ```bash
@@ -139,7 +131,7 @@ git commit -m "updating submodule to latest"
 
 ## Code of conduct
 
-This project and everyone participating in it is governed by the [contributor covenant code of conduct](https://github.com/ConsenSys/doc.common/blob/master/CODE-OF-CONDUCT.md).
+This project and everyone participating in it is governed by the [contributor covenant code of conduct](Contributor-covenant-code-of-conduct).
 By contributing to documentation, you're expected to uphold this code.
 Please report unacceptable behavior to [private-quorum@consensys.net](mailto:private-quorum@consensys.net).
 
@@ -149,4 +141,3 @@ When you submit a PR for your first contribution to a documentation repository, 
 
 [Discord]: https://discord.gg/6cfyqRGbzq
 [MkDocs]: https://www.mkdocs.org/
-[MkDocs and Markdown guide]: MkDocs-And-Custom-Markdown-Guide
