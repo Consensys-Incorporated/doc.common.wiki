@@ -197,7 +197,6 @@ Define abbreviations at the end of the Markdown file.
 > ... more text ...
 >
 > *[PoA]: proof of authority
->
 > ```
 
 ### Admonitions
@@ -364,8 +363,20 @@ Refer to the [full list of support languages](https://pygments.org/languages/).
 
 ### Definitions
 
-The [Definition List](https://python-markdown.github.io/extensions/definition_lists/) extension enables listing definitions in the Markdown.
+The [Definition List](https://python-markdown.github.io/extensions/definition_lists/) extension enables listing definitions.
 This may be useful for creating glossaries.
+
+> **Example:**
+>
+> ```markdown
+> Consensus layer
+> :   The layer of the Ethereum network that enforces network rules, and generates and verifies blocks.
+>     Also known as "Ethereum 2.0" or "Eth2."
+>
+> Execution layer
+> :   The layer of the Ethereum network that contains and executes smart contracts.
+>     Also known as "Ethereum 1.0" or "Eth1."
+> ```
 
 ### Emojis
 
@@ -414,116 +425,115 @@ The [Footnotes](https://squidfunk.github.io/mkdocs-material/reference/footnotes/
 >    The footnote goes here.
 >    A clickable arrow displays that takes the reader back to the original text.
 >    When writing multi-line footnotes, indent each line with four spaces.
->
 > ```
 
 ### Highlight
 
-The [Mark extension](https://facelessuser.github.io/pymdown-extensions/extensions/mark/) enables highlighting of
-content.
+The [Mark](https://facelessuser.github.io/pymdown-extensions/extensions/mark/) extension enables highlighting of text.
+Text surrounded by double equal signs is highlighted in yellow.
 
-Text surrounded by double equals is highlighted in yellow.
-
-Example:
-
-```markdown
-==This is highlighted text==
-```
+> **Example:**
+>
+> ```markdown
+> ==This is highlighted text==
+> ```
 
 ### Include
 
-If you have content to be repeated on multiple pages, you can create it in a common page in and include it in all required pages.
+If you have content to be repeated on multiple pages, you can create it in a common page in the `/docs/global` directory and include it in all required pages.
 
-> Example:
-> 
-> To include the content of the "test_accounts.md" page in the "/docs/global" directory in another page, use:
+The following example includes the content of the `test_accounts.md` page in another page.
+
+> **Example:**
 >
 > ```markdown
 > {!global/test_accounts.md!}
 > ```
 
-> **Important:**
-> An [exclude plugin](https://github.com/apenwarr/mkdocs-exclude) is installed (see [mkdocs.yml](mkdocs.yml) file for the config of exclusions).
-> It excludes pages from the final rendered site as otherwise every .md file is rendered and copied.
-> Pages will still be in the source repository but they won't be copied in the final site and won't appear in the search results even if you did not link them from the navigation.
-> It's handy to prevent include files to be reachable as standalone pages as they are intended to be included in other pages.
+> **Note:** The [exclude plugin](https://github.com/apenwarr/mkdocs-exclude) excludes pages in the `/docs/global` directory (configurable in `mkdocs.yml`) from the final rendered site, since otherwise, every Markdown file is rendered and copied.
+> It's useful to prevent include files to be reachable as standalone pages, since they're intended to be included in other pages.
+>
+> Excluded pages are still in the source repository, but they aren't copied in the final site and don't appear in the search results.
 
 ### Keyboard shortcuts
 
-The [Keys syntax](https://facelessuser.github.io/pymdown-extensions/extensions/keys/) extension enables
-displaying keyboard shortcuts.
+The [Keys](https://facelessuser.github.io/pymdown-extensions/extensions/keys/) extension enables styling keyboard shortcuts by surrounding them with double plus signs (`+`).
 
-Example:
-
-```markdown
-++ctrl+C++
-```
+> **Example:**
+>
+> ```markdown
+> ++ctrl+C++
+> ```
 
 ### Magic links
 
-If you want a URL to be displayed as a link, simply write it and this extension automatically displays it as
-a link. You don't need to surround it with Markdown links syntax.
+The [MagicLink](https://facelessuser.github.io/pymdown-extensions/extensions/magiclink/) extension automatically displays a URL as
+a link.
+You don't need to surround the URL with Markdown link syntax.
 
 ### Math
 
-[Arithmatex extension](https://squidfunk.github.io/mkdocs-material/extensions/pymdown/#arithmatex-mathjax )
-uses [MathJax](https://www.mathjax.org/) to enables math formulas in the documentation using [the provided syntax](https://www.mathjax.org/#demo).
+The [Arithmatex](https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown-extensions/#arithmatex) extension enables rendered math formulas in the documentation using [MathJax](https://www.mathjax.org/) syntax.
 
-Example:
-
-```markdown
-$\sigma=\displaystyle\prod_{k=1}^t\sigma_{i_k}^{L_{i_k}(0)}$
-
-Constructing the threshold signature $\sigma$ from $t$ individual
-signatures $\sigma_{i_k}$, $k=1,\dots,t$ and the Lagrange polynomials
-$L_{i_1}, \dots,L_{i_t}$ associated to the set $I=\{i_1,\dots,i_t\}$ of signers.
-```
-
-will render as the following math formulas:
-
-![Math formula rendered by MathJax](images/mathjax.png)
+> **Example:**
+>
+> ```markdown
+> $\sigma=\displaystyle\prod_{k=1}^t\sigma_{i_k}^{L_{i_k}(0)}$
+>
+> Constructing the threshold signature $\sigma$ from $t$ individual
+> signatures $\sigma_{i_k}$, $k=1,\dots,t$ and the Lagrange polynomials
+> $L_{i_1}, \dots,L_{i_t}$ associated to the set $I=\{i_1,\dots,i_t\}$ of signers.
+> ```
+>
+> This Markdown renders as the following math formulas:
+>
+> ![Math formula rendered by MathJax](images/mathjax.png)
 
 ### Plant UML
 
 You can add diagrams using [Plant UML](https://plantuml.com/) syntax.
 
-````markdown
-```plantuml format="svg" alt="Plantum diagram example" title="My super diagram"
-Actor1 ->  Actor2: calls
-Actor1 <-- Actor2: responds
-```
-````
+> **Example:**
+>
+> ````markdown
+> ```plantuml format="svg" alt="Plantum diagram example" title="My super diagram"
+> Actor1 ->  Actor2: calls
+> Actor1 <-- Actor2: responds
+> ```
+> ````
 
 ### Strikethrough
 
-The [Tilde](https://facelessuser.github.io/pymdown-extensions/extensions/tilde/) extension enables text strikethrough to be displayed.
+The [Tilde](https://facelessuser.github.io/pymdown-extensions/extensions/tilde/) extension enables displaying text strikethrough by surround the text with double tildes (`~`).
 
-> Example:
+> **Example:**
 >
 > ```markdown
-> ~~This text will be struck through~~
+> ~~This text is struck through~~
 > ```
 
 ### Symbols
 
-The [SmartSymbols](https://facelessuser.github.io/pymdown-extensions/extensions/smartsymbols/) extension enables the inclusion of symbols.
-
-> Example:
->
-> `-->` draws a nice right arrow.
+The [SmartSymbols](https://facelessuser.github.io/pymdown-extensions/extensions/smartsymbols/) extension enables symbols.
+For example, `-->` draws a nice right arrow.
 
 ### TOC
 
-This extension automatically displays a table of contents of the current page on the right side of the page.
-It displays titles to the third level (`###`).
-After the third level, titles won't be displayed in the table of contents.
+The [Table of Contents](https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown/#table-of-contents) extension automatically displays a table of contents of the current page on the right side of the page.
+It displays titles to the third level (titles prefixed with `###`).
 
-This extension also displays a link on the right of any title called `permalink`.
-This link can be used to point directly to the title from another website.
+This extension also displays a permalink on the right of any title.
+This permalink can be used to point directly to the title from another website.
 
 ### Task lists
 
-The [Tasklist](https://squidfunk.github.io/mkdocs-material/reference/lists/#using-task-lists) extension enables displaying a list as a checklist.
+The [Tasklist](https://squidfunk.github.io/mkdocs-material/reference/lists/#using-task-lists) extension enables displaying an unordered list as a checklist.
+
+> **Example:**
+>
+> ```markdown
+> - [ ] This list item has an unchecked checkbox.
+> - [x] This list item has a checked checkbox.
 
 [MkDocs]: https://www.mkdocs.org/
 [Read the Docs]: https://readthedocs.org/
