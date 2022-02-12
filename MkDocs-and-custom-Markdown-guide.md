@@ -5,28 +5,26 @@ The following guide explains the Markdown tools, configuration, standards, and c
 
 - [Documentation site](#documentation-site)
 - [MkDocs configuration](#mkdocs-configuration)
-- [Preview documentation locally](#preview-documentation-locally)
-- [Preview documentation on Read the Docs](#preview-documentation-on-read-the-docs)
+- [Preview documentation](#preview-documentation)
 - [Format Markdown for documentation](#format-markdown-for-documentation)
-- [Installed Markdown extensions](#installed-markdown-extensions)
+- [Markdown extensions](#markdown-extensions)
   - [Abbreviations](#abbreviations)
-  - [Admonitions](#admonitions)
+  - [Call-outs](#call-outs)
+  - [Checklists](#checklists)
   - [Code samples](#code-samples)
   - [Definitions](#definitions)
   - [Emojis](#emojis)
-  - [Extra variables](#extra-variables)
-  - [Folding details blocks](#folding-details-blocks)
   - [Footnotes](#footnotes)
+  - [Global content](#global-content)
   - [Highlight](#highlight)
-  - [Include](#include)
-  - [Keyboard shortcuts](#keyboard-shortcuts)
+  - [Key presses](#key-presses)
   - [Magic links](#magic-links)
   - [Math](#math)
-  - [Plant UML](#plant-uml)
-  - [Strikethrough](#strike-through)
+  - [Plant UML diagrams](#plant-uml-diagrams)
+  - [Strikethrough](#strikethrough)
   - [Symbols](#symbols)
   - [Table of contents](#toc)
-  - [Task lists](#task-lists)
+  - [Variables](#variables)
 
 ## Documentation site
 
@@ -58,7 +56,9 @@ This file configures:
 **If you move an existing page to another location or rename it**, the public path changes.
 Create a redirect in the configuration file (see instructions after the `redirects` plugin section at the end of the `mkdocs.yml` file).
 
-## Preview documentation locally
+## Preview documentation
+
+### Preview locally
 
 We recommend previewing your work locally before pushing your changes in a PR.
 Since the final documentation is built with MkDocs, you must build the documentation locally with MkDocs to ensure the Markdown is correctly rendered.
@@ -106,7 +106,7 @@ To preview the documentation locally:
 1. Deactivate the virtual environment if you work on another Python project, by running `deactivate`.
   You can preview the same documentation site locally starting from step 3 and skipping step 4, until you update Python.
 
-## Preview documentation on Read the Docs
+### Preview on Read the Docs
 
 When you create a PR on a documentation repository, the PR triggers [CircleCI](https://circleci.com/) checks to verify links, Markdown syntax, writing style, and more.
 The documentation is also built on [Read the Docs] as a PR preview.
@@ -170,12 +170,12 @@ The following are rules for formatting Markdown in ConsenSys documentation:
 
 - Code examples should be written so that readers can copy and paste them and have them work without modifying them.
 
-## Installed Markdown extensions
+## Markdown extensions
+
+Extensions allow you to use simple Markdown syntax to achieve complex rendering.
+The following are the available extensions for ConsenSys documentation.
 
 > **Important:** Extensions are only available for the Markdown files under the `docs` directory.
-
-Extensions allow you to use simple Markdown syntax to achieve some complex rendering.
-The following are the available extensions.
 
 ### Abbreviations
 
@@ -200,11 +200,13 @@ Define abbreviations at the end of the Markdown file.
 > *[PoA]: proof of authority
 > ```
 
-### Admonitions
+### Call-outs
 
-The [Admonition](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) extension enables nested call-out blocks.
-Begin each admonition with three exclamation points and the [admonition type](https://squidfunk.github.io/mkdocs-material/reference/admonitions/#supported-types).
-You can [change the admonition title](https://squidfunk.github.io/mkdocs-material/reference/admonitions/#changing-the-title) by adding it in quotes.
+The [Admonition](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) extension enables call-out blocks.
+These are used frequently in the ConsenSys documentation to include side content or highlight important content.
+
+Begin each call-out with three exclamation points and the [call-out type](https://squidfunk.github.io/mkdocs-material/reference/admonitions/#supported-types).
+You can [change the call-out title](https://squidfunk.github.io/mkdocs-material/reference/admonitions/#changing-the-title) by adding it in quotes.
 
 > **Example:**
 >
@@ -212,10 +214,10 @@ You can [change the admonition title](https://squidfunk.github.io/mkdocs-materia
 > !!! note "Note title"
 >
 >     This is a multi-line note in the ConsenSys documentation.
->     You can replace `note` with a different admonition type.
+>     You can replace `note` with a different call-out type.
 >     If you omit the custom note title, the default title is `Note`.
->     Each line in the admonition content must be indented by four spaces in order to be included in the
->     admonition.
+>     Each line in the call-out content must be indented by four spaces in order to be included in the
+>     call-out.
 > ```
 
 Supported types include:
@@ -229,7 +231,7 @@ Supported types include:
 * **Example**: Used to display an example.
   This is often used with a [code sample](#code-samples).
 
-    > **Example of an example admonition:**
+    > **Example of an example call-out:**
     >
     > ````markdown
     > !!! example "Example JSON result"
@@ -243,10 +245,10 @@ Supported types include:
     >     ```
     > ````
 
-* **Info**: Used to provide non-essential detail about a subject.
+* **Info**: Used to add non-essential detail about a subject.
   For example, "The miner coinbase account is one of the accounts defined in the genesis file."
 
-* **Tip**: Used to provide information that could help improve the use of a tool.
+* **Tip**: Used to add information that could help improve the use of a tool.
   For example, "To restart the private network in the future, start from step 4."
 
 * **Caution**: Used to warn the users to proceed with caution.
@@ -258,10 +260,10 @@ Supported types include:
 * **Critical**: Used to alert the user about a potential dangerous effect such as a risk of destroying something or losing assets.
   For example, "Never use the development private keys for production use."
 
-#### Collapsible admonitions
+#### Collapsible call-outs
 
-The [Details](https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown-extensions/#details) extension enables collapsible admonitions by replacing the exclamation points with question marks.
-The admonition can be open or collapsed by default.
+The [Details](https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown-extensions/#details) extension enables collapsible call-outs by replacing the exclamation points with question marks.
+The call-out can be open or collapsed by default.
 This helps reduce the content length and enables a faster overview of the whole page.
 
 > **Example:**
@@ -273,6 +275,16 @@ This helps reduce the content length and enables a faster overview of the whole 
 >     The plus sign makes it open by default.
 >     Remove the plus sign and it will be collapsed by default.
 > ```
+
+### Checklists
+
+The [Tasklist](https://squidfunk.github.io/mkdocs-material/reference/lists/#using-task-lists) extension enables displaying an unordered list as a checklist.
+
+> **Example:**
+>
+> ```markdown
+> - [ ] This list item has an unchecked checkbox.
+> - [x] This list item has a checked checkbox.
 
 ### Code samples
 
@@ -385,24 +397,7 @@ You can use emojis in the Markdown.
 Emojis are fun, but they can also be useful to draw the reader's attention.
 Use only neutral emojis such as `:warning:`, which displays :warning:.
 
-Refer to a the [full list of available emojis](https://www.webfx.com/tools/emoji-cheat-sheet/).
-
-### Extra variables
-
-The [Extra Variables](https://pypi.org/project/mkdocs-markdownextradata-plugin/) plugin enables using values from the `extra` section in the `mkdocs.yml` file as variables in the Markdown code.
-
-For example, if you have the following in `mkdocs.yml`:
-
-```yml
-extra:
-  support:
-    email: quorum@consensys.net
-```
-You can display the email in any documentation page with the following code:
-
-```markdown
-{{support.email}}
-```
+Refer to the [full list of available emojis](https://www.webfx.com/tools/emoji-cheat-sheet/).
 
 ### Footnotes
 
@@ -428,18 +423,7 @@ The [Footnotes](https://squidfunk.github.io/mkdocs-material/reference/footnotes/
 >    When writing multi-line footnotes, indent each line with four spaces.
 > ```
 
-### Highlight
-
-The [Mark](https://facelessuser.github.io/pymdown-extensions/extensions/mark/) extension enables highlighting of text.
-Text surrounded by double equal signs is highlighted in yellow.
-
-> **Example:**
->
-> ```markdown
-> ==This is highlighted text==
-> ```
-
-### Include
+### Global content
 
 If you have content to be repeated on multiple pages, you can create it in a common page in the `/docs/global` directory and include it in all required pages.
 
@@ -452,13 +436,24 @@ The following example includes the content of the `test_accounts.md` page in ano
 > ```
 
 > **Note:** The [exclude plugin](https://github.com/apenwarr/mkdocs-exclude) excludes pages in the `/docs/global` directory (configurable in `mkdocs.yml`) from the final rendered site, since otherwise, every Markdown file is rendered and copied.
-> It's useful to prevent include files to be reachable as standalone pages, since they're intended to be included in other pages.
+> It's useful to prevent global files to be reachable as standalone pages, since they're intended to be included in other pages.
 >
 > Excluded pages are still in the source repository, but they aren't copied in the final site and don't appear in the search results.
 
-### Keyboard shortcuts
+### Highlight
 
-The [Keys](https://facelessuser.github.io/pymdown-extensions/extensions/keys/) extension enables styling keyboard shortcuts by surrounding them with double plus signs (`+`).
+The [Mark](https://facelessuser.github.io/pymdown-extensions/extensions/mark/) extension enables highlighting of text.
+Text surrounded by double equal signs is highlighted in yellow.
+
+> **Example:**
+>
+> ```markdown
+> ==This is highlighted text==
+> ```
+
+### Key presses
+
+The [Keys](https://facelessuser.github.io/pymdown-extensions/extensions/keys/) extension enables styling key presses by surrounding them with double plus signs (`+`).
 
 > **Example:**
 >
@@ -490,7 +485,7 @@ The [Arithmatex](https://squidfunk.github.io/mkdocs-material/setup/extensions/py
 >
 > ![Math formula rendered by MathJax](images/mathjax.png)
 
-### Plant UML
+### Plant UML diagrams
 
 You can add diagrams using [Plant UML](https://plantuml.com/) syntax.
 
@@ -526,15 +521,22 @@ It displays titles to the third level (titles prefixed with `###`).
 This extension also displays a permalink on the right of any title.
 This permalink can be used to point directly to the title from another website.
 
-### Task lists
+### Variables
 
-The [Tasklist](https://squidfunk.github.io/mkdocs-material/reference/lists/#using-task-lists) extension enables displaying an unordered list as a checklist.
+The [Extra Variables](https://pypi.org/project/mkdocs-markdownextradata-plugin/) plugin enables using values from the `extra` section in the `mkdocs.yml` file as variables in the Markdown code.
 
-> **Example:**
->
-> ```markdown
-> - [ ] This list item has an unchecked checkbox.
-> - [x] This list item has a checked checkbox.
+For example, if you have the following in `mkdocs.yml`:
+
+```yml
+extra:
+  support:
+    email: quorum@consensys.net
+```
+You can display the email in any documentation page with the following code:
+
+```markdown
+{{support.email}}
+```
 
 [MkDocs]: https://www.mkdocs.org/
 [Read the Docs]: https://readthedocs.org/
