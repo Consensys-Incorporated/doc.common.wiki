@@ -1,136 +1,56 @@
-## Purpose of this document
+The following style guidelines intend to help anyone contribute to the ConsenSys documentation, while keeping it consistent, well organized, and easy to understand.
 
-This document contains guidelines to ensure our documentation is consistent and well organised.
+## Table of contents
 
-This is a living document and will evolve to better suit users and contributors needs.
-
-> **Note:** Although not everything in this style guide is currently followed in the
-documentation, these guidelines are intended to be applied when writing new content and revising
-existing content.
-
-**The primary audience for this document is:**
-
-* Members of the Consensys doc team
-* All developers and technical writers contributing to the Consensys documentation
-
-## Mission statement
-
-The documentation contributes to a consistent and easy to understand experience for end users.
-We're focused on creating a great experience for both new and expert users of Ethereum clients.
+- [General guidelines](#general-guidelines)
+- [Writing style guide](#writing-style-guide)
 
 ## General guidelines
 
-The guiding principles for the documentation are:
+The following are general guidelines for writing documentation.
 
-1. Be consistent
-1. Keep it simple but technically correct
-1. Be proactive and suggest good practices
-1. Be informative and exhaustive.
-1. Be inclusive
+1. **Be consistent** - Consistency helps users follow and understand the documentation.
+  By being consistent with your word choices, visual formatting, and style of communication, users know what to expect when they read ConsenSys documentation.
 
-### 1. Be consistent
+    For example, use consistent sentence structures when [writing step-by-step instructions](https://docs.microsoft.com/en-us/style-guide/procedures-instructions/writing-step-by-step-instructions).
 
-Consistency is important to help our end users build a mental model of how our software works.
-By being consistent with our word choices, visual formatting, and style of communication it helps
-users know what to expect when they refer to or search Consensys documentation.
+1. **Be simple but technically correct** - Avoid technical jargon and assume the user isn't an Ethereum expert.
 
-For instance, always prefer the US version of a word or syntax. Use "color" instead of "colour", [Use US punctuation.](https://www.thepunctuationguide.com/british-versus-american-style.html).
+    When an understanding of a complex Ethereum concept is required, you can refer users to external resources.
+    For example, to explain how the EVM works, link to a resource such as the [Ethereum Wiki](https://eth.wiki/en/concepts/evm/ethereum-virtual-machine-(evm)-awesome-list).
 
-### 2. Keep it simple but technically correct
+1. **Be proactive and suggest good practices** - Anticipate users' needs and guide them through a process.
+  This often takes the form of [notes or tips](MkDocs-and-custom-Markdown-guide/#call-outs) alongside the main explanation.
+  Put yourself in the user's shoes and consider what questions you'd have when reading the documentation.
 
-Avoid technical jargon and always assume our end users may not be Ethereum experts.
+    Documenting good practices is also important.
+    For example, instruct users to secure private keys and protect RPC endpoints in production environments.
 
-This doesn't mean explaining all Ethereum concepts in our documentation. Explain software functionality
-and when an understanding of complex Ethereum concepts is required refer users to relevant resources.
+1. **Be informative but concise** - Provide enough information to help users develop a mental model of how the software works without forcing them to read too much text or redundant detail.
+  Cut down your text by [using simple words and concise sentences](https://docs.microsoft.com/en-us/style-guide/word-choice/use-simple-words-concise-sentences).
 
-For example, to explain how the EVM works, link to ethdocs.org documentation such as
-https://github.com/ethereum/wiki/wiki/Ethereum-Virtual-Machine-(EVM)-Awesome-List
+1. **Be inclusive** - ConsenSys documentation aims to be inclusive to all users.
+  Refer to the [Google inclusive documentation guide](https://developers.google.com/style/inclusive-documentation) and the [Microsoft bias-free communication guide](https://docs.microsoft.com/en-us/style-guide/bias-free-communication) as starting points.
 
-Simple explanations must still be technically correct.
+## Writing style guide
 
-### 3. Be proactive and suggest good practices
+ConsenSys documentation follows the [Microsoft Writing Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/), which aims for natural, simple, and clear communication.
 
-Being proactive means anticipating user needs and guiding them through a process.
-This most often takes the form of notes or tip messages alongside the main explanation.
-Put yourself in the user's shoes and consider what questions you would have when reading the documentation.
+The following are some important style recommendations:
 
-Do not assume required steps are implied, include them if you are unsure.
+- **Abbreviations** - Avoid [abbreviations and acronyms](https://docs.microsoft.com/en-us/style-guide/acronyms) unless they're well-known or often repeated in the documentation.
+  Use "for example" instead of "e.g," and "that is" instead of "i.e."
+- **Active voice** - Use [active voice](https://docs.microsoft.com/en-us/style-guide/grammar/verbs#active-and-passive-voice) where possible.
+  Use "you" to create a personal tone.
+- **Code samples** - Provide [code samples](MkDocs-and-custom-Markdown-guide/#code-samples) that can be copied and pasted in a console or editor with minimal editing, and work as expected.
+    - When writing code samples in a programming language, refer to the programming language's style guide.
+    - Always provide code samples as text in a code block; never use screenshots that would force the user to type it manually.
+    - When breaking up lines in a command sample, add line breaks (`\`) to ensure it can work when pasted.
+    - Don't include the console prompt (`>`,`$`,`#`,`%`, or the full `user@mycomputer Develop %`) or other characters that would prevent the command to run when pasted.
+    - If values must be replaced in a sample, use placeholders such as `<your IP address>`.
+- **Contractions** - Use common contractions, such as "it’s" and "you’re," to create a friendly, informal tone.
+- **"We recommend"** - In general, don't use first person. However, use "we recommend" to introduce a product recommendation.
+  Don't use "ConsenSys recommends" or "it is recommended."
+- **Sentence case for headings** - Use sentence case instead of title case for headings.
 
-Documenting good practices is also important.
-For example, instruct users to secure private keys and protect RPC endpoints on production environments.
-
-### 4. Be informative but concise
-
-We seek a balance between providing enough relevant information to help our users develop a solid
-mental model of how software works without forcing them to read too much text or redundant detail.
-
-To provide additional detail, use sub-sections.
-
-### 5. Be inclusive
-
-Consider that users who will read the docs are from different background and cultures and that they have different sensitivities.
-Avoid potential offensive terms and, for instance, prefer "allow list and deny list" to "white list and black list".
-
-We believe that we all have a role to play to improve our world, and even if writing inclusive doc might not look like a huge improvement, it's a first step in the right direction.
-
-We suggest to refer to [Google inclusive doc writing guide](https://developers.google.com/style/inclusive-documentation) and [Microsoft bias free writing guidelines](https://docs.microsoft.com/en-us/style-guide/bias-free-communication) as starting points.
-
-## Writing Style Guide
-
-We use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/) as our general guide
-to writing technical documentation.
-We take guidance from it but do not apply every rule.
-For example, we use title case rather than sentence case.
-
-The Microsoft Style Guide aims for natural, simple, and clear communication.
-
-[Read the slides about using short sentences, removing passive voice and redundant words.](https://docs.google.com/presentation/d/e/2PACX-1vSwgz7vXVt3uaU5RPglRNBQkJpvOfIw1EGyLWN2f1-EU6Hb5ETp4G0A8CWqdXxeJq5vXSNLJqWbnIbm/pub?start=false&loop=false&delayms=3000)
-
-Here are some important points we follow:
-
-### Active voice
-
-Use active voice. Use _you_ to create a more personal friendly style. Avoid gendered pronouns (_he_ or _she_).
-
-### Contractions
-
-Use contractions. For example, don’t.
-
-Use common contractions, such as it’s and you’re, to create a friendly, informal tone.
-
-### Recommend
-
-It's acceptable to use "we recommend" to introduce a product recommendation.
-Don't use "PegaSys recommends" or "it is recommended."
-
-Example: Instead of _This is not recommended for production code_ use _We don't recommend this for production code_.
-
-### Directory vs folder
-
-Use _directory_ over _folder_ because we are writing for technical people.
-
-### Sentence case for headings
-
-Use sentence case for headings.
-
-Note: This is a case where we are not following the Microsoft Writing Style Guide.
-
-### Avoid abbreviations
-
-Try not to use abbreviations [except for well known ones and some jargon](MkDocs-And-Custom-Markdown-Guide#abbreviations).
-Don't use "e.g." but use "for example".
-Don't use "i.e." but use "that is".
-
-### Code samples
-
-Code samples are very handy to show how it works.
-But it's even handier for new users and not very technical users who will not necessarily easily understand exactly how the code works and how to use it or edit it.
-
-Make sure all your code sample are displayed in correctly configured [code blocks](MkDocs-And-Custom-Markdown-Guide#code-samples-and-examples-with-superfences) and that they can be copied and pasted directly (manually or using the copy icon in code blocks) in a console or editor with minimal editing:
-
-- always provide code samples as text, never use screenshots that would force user to type it manually.
-- don't include prompt (`>`,`$`,`#`,`%` or full `user@mycomputer Develop %`) or other character that would prevent the command to run in a console when pasted.
-- add line breaks `\` if you break lines to make sure it can work directly.
-- if values have to be replaced in the sample, use placeholders as `<your IP address here>`.
-- do not add line numbers manually.
-- if your sample is too long and you need to use an ellipsis `...` in it, make sure it's advertised top the user by a sentence such as "Partial configuration file", "Incomplete configuration file" or similar.
+Refer to the Microsoft Guide for any other questions on style.

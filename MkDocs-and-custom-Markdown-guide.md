@@ -168,7 +168,7 @@ The following are rules for formatting Markdown in ConsenSys documentation:
 
     You can quickly formate tables by using [Markdown Table Formatter](http://markdowntable.com/) or create tables from scratch using [Tables Generator](https://www.tablesgenerator.com/markdown_tables).
 
-- Code examples should be written so that readers can copy and paste them and have them work without modifying them.
+- [Code samples](#code-samples) should be written so that users can copy and paste them with minimal editing and have them work as expected.
 
 ## Markdown extensions
 
@@ -288,17 +288,6 @@ The [Tasklist](https://squidfunk.github.io/mkdocs-material/reference/lists/#usin
 
 ### Code samples
 
-#### Format the code
-
-When writing code samples in the documentation, refer to the developer style guides:
-
-- [Java](https://github.com/ConsenSys/ethsigner/blob/master/CODING-CONVENTIONS.md)
-- [JSON](https://jsonformatter.curiousconcept.com/)
-- [TOML](https://toml.io/en/v1.0.0)
-- [JavaScript](https://google.github.io/styleguide/jsguide.html)
-
-#### Code blocks
-
 The [SuperFences] extension enables using code blocks to present code samples in the documentation.
 A basic code block uses triple back ticks (`) and the language name to enable [syntax highlighting](#code-syntax-highlighting).
 Always surround code blocks with blank lines.
@@ -394,7 +383,7 @@ This may be useful for creating glossaries.
 ### Emojis
 
 You can use emojis in the Markdown.
-Emojis are fun, but they can also be useful to draw the reader's attention.
+Emojis are fun, but they can also be useful to draw the user's attention.
 Use only neutral emojis such as `:warning:`, which displays :warning:.
 
 Refer to the [full list of available emojis](https://www.webfx.com/tools/emoji-cheat-sheet/).
@@ -413,13 +402,13 @@ The [Footnotes](https://squidfunk.github.io/mkdocs-material/reference/footnotes/
 > # My example
 >
 > You can add a footnote[^1] to provide additional information about a subject.
-> The footnote number displays as a clickable superscript that takes the reader to the footnote.
+> The footnote number displays as a clickable superscript that takes the user to the footnote.
 >
 > ... more text ...
 >
 > [^1]:
 >    The footnote goes here.
->    A clickable arrow displays that takes the reader back to the original text.
+>    A clickable arrow displays that takes the user back to the original text.
 >    When writing multi-line footnotes, indent each line with four spaces.
 > ```
 
