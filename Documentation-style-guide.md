@@ -1,4 +1,5 @@
-The following style guidelines intend to help anyone contribute to the ConsenSys documentation, while keeping it consistent, well organized, and easy to understand.
+The following are writing style guidelines for contributing to the ConsenSys documentation.
+These guidelines aim to keep the documentation consistent, well-organized, and easy to understand.
 
 ## Table of contents
 
@@ -7,7 +8,7 @@ The following style guidelines intend to help anyone contribute to the ConsenSys
 
 ## General guidelines
 
-The following are general guidelines for writing documentation.
+The following are general documentation style guidelines:
 
 1. **Be consistent** - Consistency helps users follow and understand the documentation.
   By being consistent with your word choices, visual formatting, and style of communication, users know what to expect when they read ConsenSys documentation.
