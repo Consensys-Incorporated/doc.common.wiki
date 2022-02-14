@@ -11,12 +11,10 @@ These guidelines aim to keep the documentation consistent, well-organized, and e
 The following are general documentation style guidelines:
 
 1. **Be consistent** - Consistency helps users follow and understand the documentation.
-  By being consistent with your word choices, visual formatting, and style of communication, users know what to expect when they read ConsenSys documentation.
-
+  By being consistent with your word choices, visual formatting, and style of communication, users know what to expect when they read the documentation.
     For example, use consistent sentence structures when [writing step-by-step instructions](https://docs.microsoft.com/en-us/style-guide/procedures-instructions/writing-step-by-step-instructions).
 
 1. **Be simple but technically correct** - Avoid technical jargon and assume the user isn't an Ethereum expert.
-
     When an understanding of a complex Ethereum concept is required, you can refer users to external resources.
     For example, to explain how the EVM works, link to a resource such as the [Ethereum Wiki](https://eth.wiki/en/concepts/evm/ethereum-virtual-machine-(evm)-awesome-list).
 
@@ -35,8 +33,7 @@ The following are general documentation style guidelines:
 
 ## Writing style guide
 
-ConsenSys documentation follows the [Microsoft Writing Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/), which aims for natural, simple, and clear communication.
-
+ConsenSys documentation follows the [Microsoft Writing Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/), which is a straightforward reference for natural and clear writing style.
 The following are some important style recommendations:
 
 - **Abbreviations** - Avoid [abbreviations and acronyms](https://docs.microsoft.com/en-us/style-guide/acronyms) unless they're well-known or often repeated in the documentation.
@@ -50,8 +47,8 @@ The following are some important style recommendations:
     - Don't include the console prompt (`>`,`$`,`#`,`%`, or the full `user@mycomputer Develop %`) or other characters that would prevent the command to run when pasted.
     - If values must be replaced in a sample, use placeholders such as `<your IP address>`.
 - **Contractions** - Use common contractions, such as "it’s" and "you’re," to create a friendly, informal tone.
+- **Sentence case for headings** - Use sentence case instead of title case for headings.
 - **"We recommend"** - In general, don't use first person. However, use "we recommend" to introduce a product recommendation.
   Don't use "ConsenSys recommends" or "it is recommended."
-- **Sentence case for headings** - Use sentence case instead of title case for headings.
 
 Refer to the Microsoft Guide for any other questions on style.
