@@ -1,5 +1,7 @@
 ConsenSys documentation and everyone participating in it is governed by the following contributor covenant code of conduct.
-By contributing to documentation, you're expected to uphold this code. 
+By contributing to documentation, you're expected to uphold this code.
+
+This code of conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org).
 
 ## Our pledge
 
@@ -43,7 +45,3 @@ The project team is obligated to maintain confidentiality with regard to the rep
 Further details of specific enforcement policies may be posted separately.
 
 Project maintainers who don't follow or enforce the code of conduct in good faith may face temporary or permanent repercussions as determined by other members of the project's leadership.
-
-## Attribution
-
-This code of conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org).
