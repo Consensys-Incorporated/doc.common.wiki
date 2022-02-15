@@ -32,7 +32,7 @@ HTTP error codes include:
   Update the link.
 - `4xx` - Refer to the [full list of HTTP codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes).
 - `5xx` - The web server is experiencing issues.
-  You may rerun the job later.
+  You may re-run the job later.
 
 > **Example:**
 >
@@ -50,7 +50,7 @@ HTTP error codes include:
 > ```
 >
 > These errors mean the two links in `./docs/index.md` to the `consensys.net` site don't work because the server has issues.
-> The `503` code which means `Service Unavailable`.
+> The `503` code means `Service Unavailable`.
 
 ## `markdownlint` errors
 
@@ -70,12 +70,12 @@ These warnings are also displayed in the `markdownlint_info.out` artifact.
 > ```
 >
 > This indicates that you have an error in the file `docs/Reference/Responsible-Disclosure.md` at line 18, character 1.
-> The error code is [`MD007`](https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md#md007---unordered-list-indentation) and the description message is `Unordered list indentation [Expected: 2; Actual: 4]` indicating that there are four spaces used to increment the line instead of the expected two.
+> The error code is [`MD007`](https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md#md007---unordered-list-indentation) and the description message is `Unordered list indentation [Expected: 2; Actual: 4]` indicating that there are four spaces used to indent the line instead of the expected two.
 > Fix by removing the two spaces.
 
 Frequent Markdown errors in the ConsenSys documentation include:
 
-- Not trimming end of line spaces.
+- Not trimming end-of-line spaces.
   You can configure your editor to automatically fix this.
 - Not adding blank lines around lists, code blocks, or titles.
 - Using the wrong title level (for example, starting a page with `##` instead of `#`, or jumping from `#` to `###`).
@@ -119,5 +119,5 @@ The error message under **Run Vale** displays writing errors that you must fix, 
 
 If you're introducing a new product term not recognized by Vale:
 
-1. [Make a documentation contribution](Contributing-to-documentation/#contribution-workflow) to this [`doc.common`](https://github.com/ConsenSys/doc.common) repository, adding the term to the vale [`accept.txt`](https://github.com/ConsenSys/doc.common/blob/master/build_tools/vale/vale_styles/Vocab/Consensys/accept.txt) file.
+1. [Make a documentation contribution](Contributing-to-documentation/#contribution-workflow) to this [`doc.common`](https://github.com/ConsenSys/doc.common) repository, adding the term to the Vale [`accept.txt`](https://github.com/ConsenSys/doc.common/blob/master/build_tools/vale/vale_styles/Vocab/Consensys/accept.txt) file.
 1. In the documentation repository in which you're making the original contribution, [update the submodule to the latest version](Contributing-to-documentation/#update-repositories-to-the-latest-submodule-version).

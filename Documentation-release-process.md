@@ -1,36 +1,30 @@
-Releasing a new stable version of the documentation is to be done when the software new version is released.
+A new stable version of the documentation is released when a new version of the corresponding software is released.
 
-The process is the same for all Consensys documentation that uses this common repos.
+The process is the same for all ConsenSys documentation that uses this common repository.
 
-The process is composed of 1 manual action and 2 automatically triggered actions:
+The process consists of one manual action and two automatically triggered actions:
 
-1. Manually create a release on Github.
-1. Automatically build the newly released doc.
-1. Automatically activate newly released doc version.
+## 1. Manually create a release on GitHub.
 
-## Github repository release manual actions
+When a new version of the software is released, the ConsensSys documentation team manually [creates a release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) on the corresponding GitHub documentation repository.
 
-Documentation versioning follows the exact same Calendar Versioning (CalVer) pattern as the software to enable users to find the documentation matching their software version easily.
+Documentation versioning follows the same Calendar Versioning (CalVer) pattern as the software to help users match the documentation version to the software version easily.
 
-This is done by creating a release on the Github documentation repository, see `https://github.com/Consensys/doc.[project]/releases` (replace `[project]` buy the project repos name.)
+The GitHub release creation process tags the Git repository with the new version (for example, `21.1.4`).
 
-The Github release creation process creates a tag in the Git repository and a Github release that will trigger the build of the new documentation version on Besu Read The Docs project.
+## 2. Automatically build the documentation on Read the Docs.
 
-This part must be done manually by the release team.
+When Read the Docs (RTD) detects a new tag on a documentation repository, RTD automatically generates the following documentation versions:
 
-## Read The Docs automatic webhook triggered build
+- **Latest** - Corresponds to the latest commit in the master branch of the documentation repository.
+- **CalVer version** - Corresponds to the tag in the master branch that was created during the release (for example, `21.1.4`).
+- **Stable** - Corresponds to the last created tag.
 
-Read The Docs (RTD) will generate the following versions when a new tag is detected on the repository:
+RTD builds all three versions, all showing the same content from the same commit.
 
-**Latest**: corresponds to the latest commit in the master branch of the doc repos
-**CalVer version** (for example: "21.1.4"): corresponds to the tag in the master tat was created during the release
-**Stable**: corresponds to the last created tag (for example 21.1.4)
+As contributors continue to work on the documentation, RTD rebuilds **latest** from the latest master commit each time a new PR is merged, and the **CalVer version** and **stable** remain behind **latest**.
 
-When creating a release, RTD will build 3 versions : **latest**, **CalVer version** and **stable** and they will all show the same content from the same commit.
-
-But then when contributors will continue to work on the doc, the **latest** will be rebuilt from the latest master commit each time a new PR is merged and the **CalVer version** and **stable** will be behind **latest**.
-
-## Read The Docs version automatic activation
+## 3. Automatically activate documentation version on Read the Docs.
 
 By default, new doc CalVer version are not activated and are not public in RTD, but we have a setup that tells RTD to activate CalVer numbered versions automatically and make it public once built.
 
