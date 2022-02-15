@@ -1,6 +1,4 @@
-A new stable version of the documentation is released when a new version of the corresponding software is released.
-
-The process is the same for all ConsenSys documentation repositories that use this common repository.
+For all ConsenSys documentation repositories that use this common repository, a new stable version of the documentation is released when a new version of the corresponding software is released.
 
 The process consists of one manual action and two automatically triggered actions:
 
