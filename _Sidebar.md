@@ -1,3 +1,5 @@
+# Table of contents
+
 - **[Home](https://github.com/ConsenSys/doc.common/wiki)**
 - **[Contributing to documentation](https://github.com/ConsenSys/doc.common/wiki/Contributing-to-documentation)**
 - **[MkDocs and custom Markdown guide](https://github.com/ConsenSys/doc.common/wiki/MkDocs-and-custom-Markdown-guide)**
