@@ -16,19 +16,19 @@ The following guidelines explain how to contribute to this repository and the ot
 The following are the public ConsenSys documentation repositories that use this common repository.
 Use this guide to contribute to this repository or any of these repositories:
 
-- [Tessera documentation](https://github.com/Consensys/doc.tessera)
-- [Teku documentation](https://github.com/Consensys/doc.teku)
-- [EthSigner documentation](https://github.com/Consensys/doc.ethsigner)
-- [Web3Signer documentation](https://github.com/Consensys/doc.web3signer)
-- [Gnark documentation](https://github.com/consensys/doc.gnark)
-- [Quorum Key Manager documentation](https://github.com/consensys/doc.quorum-key-manager)
-- [ConsenSys Rollups documentation](https://github.com/consensys/doc.rollups)
+- [Tessera](https://github.com/Consensys/doc.tessera)
+- [Teku](https://github.com/Consensys/doc.teku)
+- [EthSigner](https://github.com/Consensys/doc.ethsigner)
+- [Web3Signer](https://github.com/Consensys/doc.web3signer)
+- [Gnark](https://github.com/consensys/doc.gnark)
+- [Quorum Key Manager](https://github.com/consensys/doc.quorum-key-manager)
+- [ConsenSys Rollups](https://github.com/consensys/doc.rollups)
 
 The following are the private ConsenSys documentation repositories that use this common repository:
 
-- [Orchestrate documentation](https://github.com/Consensys/doc.orchestrate)
-- [Quorum Plugins documentation](https://github.com/Consensys/doc.quorumplugins)
-- [Quorum Blockchain Service documentation](https://github.com/consensys/doc.qbs)
+- [Orchestrate](https://github.com/Consensys/doc.orchestrate)
+- [Quorum Plugins](https://github.com/Consensys/doc.quorumplugins)
+- [Quorum Blockchain Service](https://github.com/consensys/doc.qbs)
 
 ## Your first contribution
 
