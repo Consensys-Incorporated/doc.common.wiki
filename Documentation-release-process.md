@@ -1,6 +1,6 @@
 A new stable version of the documentation is released when a new version of the corresponding software is released.
 
-The process is the same for all ConsenSys documentation that uses this common repository.
+The process is the same for all ConsenSys documentation repositories that use this common repository.
 
 The process consists of one manual action and two automatically triggered actions:
 
@@ -14,20 +14,18 @@ The GitHub release creation process tags the Git repository with the new version
 
 ## 2. Automatically build the documentation on Read the Docs.
 
-When Read the Docs (RTD) detects a new tag on a documentation repository, RTD automatically generates the following documentation versions:
+When [Read the Docs (RTD)](https://readthedocs.org/) detects a new tag on a documentation repository, RTD automatically generates the following documentation versions:
 
 - **Latest** - Corresponds to the latest commit in the master branch of the documentation repository.
-- **CalVer version** - Corresponds to the tag in the master branch that was created during the release (for example, `21.1.4`).
+- **CalVer** - Corresponds to the tag in the master branch that was created during the release (for example, `21.1.4`).
 - **Stable** - Corresponds to the last created tag.
 
 RTD builds all three versions, all showing the same content from the same commit.
 
-As contributors continue to work on the documentation, RTD rebuilds **latest** from the latest master commit each time a new PR is merged, and the **CalVer version** and **stable** remain behind **latest**.
+As contributors continue to work on the documentation, RTD rebuilds the latest version from the latest master commit each time a new PR is merged, and the CalVer and stable versions remain behind **latest**.
 
 ## 3. Automatically activate documentation version on Read the Docs.
 
-By default, new doc CalVer version are not activated and are not public in RTD, but we have a setup that tells RTD to activate CalVer numbered versions automatically and make it public once built.
+By default, new documentation CalVer versions are not activated and not public on RTD, but ConsenSys documentation has custom rules for RTD to automatically activate and publish CalVer versions.
 
-This automation rules are visible in the admin tab of the project on https://readthedocs.com/dashboard/
-
-You can check the history of activations on this page as a maintainer (requires access to Readthedocs.com for the Consensys org, if you need it, ask Pliny team on our Consensys Slack #documentation channel).
+If you have access to RTD as a ConsenSys documentation maintainer, you can view these automation rules and the history of version activations in the **Admin** tab of the RTD documentation project.
