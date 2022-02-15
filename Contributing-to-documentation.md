@@ -66,8 +66,8 @@ To contribute changes:
     ```
 
 1. Open the documentation repository in a text editor of your choice, for example [IntelliJ](https://www.jetbrains.com/idea/), and make your changes.
-  Refer to the [documentation style guide](Documentation-style-guide) and the [MkDocs and custom Markdown guide](MkDocs-and-custom-Markdown-guide) when making documentation changes.
-1. Preview your changes with [MkDocs] to check that the changes render correctly, as explained in the [MkDocs and Markdown guide](MkDocs-and-custom-Markdown-guide/#preview-documentation).
+  Refer to the [documentation style guide](Documentation-style-guide) and the [MkDocs and Markdown guide](MkDocs-and-Markdown-guide) when making documentation changes.
+1. Preview your changes with [MkDocs] to check that the changes render correctly, as explained in the [MkDocs and Markdown guide](MkDocs-and-Markdown-guide/#preview-documentation).
 1. Add and commit your changes, using a clear commit message.
   Push your changes to your remote fork (usually named `origin`).
 
