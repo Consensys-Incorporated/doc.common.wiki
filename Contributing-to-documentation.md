@@ -67,7 +67,7 @@ To contribute changes:
 
 1. Open the documentation repository in a text editor of your choice, for example [IntelliJ](https://www.jetbrains.com/idea/), and make your changes.
   Refer to the [documentation style guide](Documentation-style-guide) and the [MkDocs and Markdown guide](MkDocs-and-Markdown-guide) when making documentation changes.
-1. Preview your changes with [MkDocs] to check that the changes render correctly, as explained in the [MkDocs and Markdown guide](MkDocs-and-Markdown-guide/#preview-documentation).
+1. [Preview your changes with MkDocs](MkDocs-and-Markdown-guide/#preview-documentation) to check that the changes render correctly.
 1. Add and commit your changes, using a clear commit message.
   Push your changes to your remote fork (usually named `origin`).
 
@@ -77,7 +77,7 @@ To contribute changes:
     git push origin
     ```
 
-1. Navigate to the original documentation repository, and you'll see a banner prompting you to create a PR with your recent changes.
+1. Navigate to the original ConsenSys documentation repository, and you'll see a banner prompting you to create a PR with your recent changes.
   Create a PR, filling out the description according to the template.
   Remember to [link the issue](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) that the PR fixes in the description.
 
