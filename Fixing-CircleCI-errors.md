@@ -13,9 +13,8 @@ Anyone can run the CI checks on their local machine using the [local tests helpe
 
 ## `build` errors
 
-The `build` job builds the documentation using MkDocs in `strict` mode.
-This fails on errors and warnings.
-Select the error **Details**, which takes you to the CircleCI site.
+The `build` job builds the documentation using MkDocs in `strict` mode, failing on both errors and warnings.
+Select the `build` **Details**, which takes you to the CircleCI site.
 Check the error message under **Run MkDocs** and make any required fixes.
 
 The best way to reproduce the error is by running `mkdocs build -s` locally in a [virtual environment](MkDocs-and-custom-Markdown-guide/#preview-documentation).
@@ -23,7 +22,7 @@ The best way to reproduce the error is by running `mkdocs build -s` locally in a
 ## `linkchecker` errors
 
 The `linkchecker` job verifies links.
-Select the error **Details**, which takes you to the CircleCI site.
+Select the `linkchecker` **Details**, which takes you to the CircleCI site.
 The error message under **Run markdown link checker** displays all the broken links and their HTTP error codes.
 
 HTTP error codes include:
@@ -55,7 +54,7 @@ HTTP error codes include:
 ## `markdownlint` errors
 
 The `markdownlint` job verifies Markdown syntax.
-Select the error **Details**, which takes you to the CircleCI site.
+Select the `markdownlint` **Details**, which takes you to the CircleCI site.
 
 The error message under **Run Markdownlint** displays Markdown errors that you must fix.
 These errors are also displayed in the `markdownlint.out` artifact.
@@ -93,7 +92,7 @@ View the [full list of `markdownlint` errors and fixes](https://github.com/David
 
 The `vale` job verifies the documentation against basic writing guidelines configured in the [common submodule `vale` directory](https://github.com/ConsenSys/doc.common/tree/master/build_tools/vale).
 
-Select the error **Details**, which takes you to the CircleCI site.
+Select the `vale` **Details**, which takes you to the CircleCI site.
 The error message under **Run Vale** displays writing errors that you must fix, and warnings that you should be aware of but don't prevent the tests from passing.
 
 > **Example:**

@@ -20,9 +20,9 @@ When [Read the Docs (RTD)](https://readthedocs.org/) detects a new tag on a docu
 
 RTD builds all three versions, all showing the same content from the same commit.
 
-As contributors continue to work on the documentation, RTD rebuilds the latest version from the latest master commit each time a new PR is merged, and the CalVer and stable versions remain behind **latest**.
+As contributors continue to work on the documentation, RTD rebuilds the latest version from the latest master commit each time a new PR is merged, and the CalVer and stable versions remain behind latest.
 
-## 3. Automatically activate documentation version on Read the Docs.
+## 3. Automatically activate the documentation version on Read the Docs.
 
 By default, new documentation CalVer versions are not activated and not public on RTD, but ConsenSys documentation has custom rules for RTD to automatically activate and publish CalVer versions.
 
