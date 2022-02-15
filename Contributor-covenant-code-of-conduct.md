@@ -1,3 +1,6 @@
+ConsenSys documentation and everyone participating in it is governed by the following contributor covenant code of conduct.
+By contributing to documentation, you're expected to uphold this code. 
+
 ## Our pledge
 
 In the interest of fostering an open and welcoming environment, we as ConsenSys documentation contributors and maintainers pledge to make participation in our project and community a harassment-free experience for everyone, regardless of age, body size, disability, ethnicity, gender, level of experience and education, nationality, political identity, race, religion, sexual identity and orientation, or socioeconomic status.
