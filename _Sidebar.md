@@ -1,10 +1,10 @@
 * **[Home](https://github.com/ConsenSys/doc.common/wiki)**
 * **Documentation guidelines**
-    * [Contributing to documentation](https://github.com/ConsenSys/doc.common/wiki/Contributing-to-Documentation)
-    * [MkDocs and custom Markdown guide](https://github.com/ConsenSys/doc.common/wiki/MkDocs-And-Custom-Markdown-Guide)
-    * [Documentation style guide](https://github.com/ConsenSys/doc.common/wiki/Documentation-Style-Guide)
-    * [Frequent writing and syntax errors](https://github.com/ConsenSys/doc.common/wiki/Frequent-writing-and-syntax-errors)
+    * [Contributing to documentation](https://github.com/ConsenSys/doc.common/wiki/Contributing-to-documentation)
+    * [MkDocs and custom Markdown guide](https://github.com/ConsenSys/doc.common/wiki/MkDocs-and-custom-Markdown-guide)
+    * [Documentation style guide](https://github.com/ConsenSys/doc.common/wiki/Documentation-style-guide)
+    * [CircleCI errors](https://github.com/ConsenSys/doc.common/wiki/CircleCI-errors)
     * [Documentation release process](https://github.com/ConsenSys/doc.common/wiki/Documentation-release-process)
 * **Additional reference**
-    * [Contributor covenant code of conduct](https://github.com/ConsenSys/doc.common/wiki/Contributor-Covenant-Code-of-Conduct)
+    * [Contributor covenant code of conduct](https://github.com/ConsenSys/doc.common/wiki/Contributor-covenant-code-of-conduct)
     * [Governance](https://github.com/ConsenSys/doc.common/wiki/Governance)
