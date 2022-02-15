@@ -1,23 +1,28 @@
 ConsenSys documentation uses [CircleCI](https://circleci.com/) to verify links, Markdown syntax, writing style, and more on all documentation changes.
-This page describes the CI errors and fixes.
+This page describes the four CI error types:
 
-Submitting or updating a PR automatically runs a CI job, displaying a checklist of the bottom of the PR page.
+- [`build` errors](#build-errors)
+- [`linkchecker` errors](#linkchecker-errors)
+- [`markdownlint` errors](#markdonwlint-errors)
+- [`vale` errors](#vale-errors)
+
+Submitting or updating a PR automatically runs all CI checks, displaying a checklist at the bottom of the PR page.
 
 Manually re-running a failed job on CircleCI requires a ConsenSys account.
 Anyone can run the CI checks on their local machine using the [local tests helper scripts](https://github.com/Consensys/doc.common/tree/master/build_tools/scripts).
 
-## `ci/circleci: build` errors
+## `build` errors
 
-This job builds the documentation using MkDocs in `strict` mode.
+The `build` job builds the documentation using MkDocs in `strict` mode.
 This fails on errors and warnings.
 Select the error **Details**, which takes you to the CircleCI site.
 Check the error message under **Run MkDocs** and make any required fixes.
 
 The best way to reproduce the error is by running `mkdocs build -s` locally in a [virtual environment](MkDocs-and-custom-Markdown-guide/#preview-documentation).
 
-## `ci/circleci: linkchecker` errors
+## `linkchecker` errors
 
-This job verifies links.
+The `linkchecker` job verifies links.
 Select the error **Details**, which takes you to the CircleCI site.
 The error message under **Run markdown link checker** displays all the broken links and their HTTP error codes.
 
@@ -47,9 +52,9 @@ HTTP error codes include:
 > These errors mean the two links in `./docs/index.md` to the `consensys.net` site don't work because the server has issues.
 > The `503` code which means `Service Unavailable`.
 
-## `ci/circleci: markdownlint` errors
+## `markdownlint` errors
 
-This job verifies Markdown syntax.
+The `markdownlint` job verifies Markdown syntax.
 Select the error **Details**, which takes you to the CircleCI site.
 
 The error message under **Run Markdownlint** displays Markdown errors that you must fix.
@@ -84,9 +89,9 @@ Frequent Markdown errors in the ConsenSys documentation include:
 
 View the [full list of `markdownlint` errors and fixes](https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md).
 
-## `ci/circleci: vale` errors
+## `vale` errors
 
-This job verifies the documentation against basic writing guidelines configured in the [common submodule `vale` directory](https://github.com/ConsenSys/doc.common/tree/master/build_tools/vale).
+The `vale` job verifies the documentation against basic writing guidelines configured in the [common submodule `vale` directory](https://github.com/ConsenSys/doc.common/tree/master/build_tools/vale).
 
 Select the error **Details**, which takes you to the CircleCI site.
 The error message under **Run Vale** displays writing errors that you must fix, and warnings that you should be aware of but don't prevent the tests from passing.
