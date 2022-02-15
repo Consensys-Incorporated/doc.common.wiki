@@ -85,11 +85,14 @@ To contribute changes:
     fixes #<ISSUE-NUM>
     ```
 
+1. The bottom of the PR page displays a list of [CircleCI](https://circleci.com/) checks that verify links, Markdown syntax, writing style, and more.
+  If you have any [CI errors](CircleCI-errors), make any required changes to your PR, repeating steps 5-7.
+
 1. In the right sidebar of your PR, select the reviewer(s) who should review your PR (typically the original issue raiser).
   Ask the ConsenSys documentation team to review by selecting **ConsenSys/protocol-pliny** as a reviewer.
   If you don't know who to choose or can't because you're not a maintainer yet, select the reviewers listed by GitHub or keep the default value.
 1. Make any required changes to your PR based on reviewer feedback, repeating steps 5-7.
-1. After your PR is validated, all tests have passed, and your branch has no conflicts with the target branch, you can merge your PR.
+1. After your PR is validated, all checks have passed, and your branch has no conflicts with the target branch, you can merge your PR.
 
 > **Tip:** You can use a Git client such as [Fork](https://fork.dev/) instead of the command line.
 

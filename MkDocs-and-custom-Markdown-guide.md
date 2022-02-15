@@ -112,6 +112,8 @@ When you create a PR on a documentation repository, the PR triggers [CircleCI](h
 The documentation is also built on [Read the Docs] as a PR preview.
 
 You can find the link to this preview in the checklist at the bottom of your PR page.
+The preview only works for registered and permitted Read the Docs users.
+Ask for help on [Discord](https://discord.gg/6cfyqRGbzq) if needed.
 
 [[images/rtd_pr_preview.png]]
 
