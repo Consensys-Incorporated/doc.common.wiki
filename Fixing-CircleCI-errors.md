@@ -1,5 +1,5 @@
 ConsenSys documentation uses [CircleCI](https://circleci.com/) to verify links, Markdown syntax, writing style, and more on all documentation changes.
-This page describes the four CI error types:
+This page describes the four CI error types and how to fix them:
 
 - [`build` errors](#build-errors)
 - [`linkchecker` errors](#linkchecker-errors)
