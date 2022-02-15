@@ -30,7 +30,7 @@ The following guide explains the Markdown tools, configuration, standards, and c
 
 The `docs` directory at the root of each ConsenSys documentation repository contains all the site documentation, which is generated into a static HTML website using [MkDocs] and the [Material for MkDocs] theme, and hosted by [Read the Docs].
 
-The documentation is automatically updated using [WebHooks](https://docs.readthedocs.io/en/stable/webhooks.html) linking GitHub to the Read the Docs site when you merge a pull request (PR) in the master branch of the ConsenSys documentation repository.
+The documentation is automatically updated using [webhooks](https://docs.readthedocs.io/en/stable/integrations.html) linking GitHub to the Read the Docs site when you merge a pull request (PR) in the master branch of the ConsenSys documentation repository.
 
 The system also detects tags in the GitHub repository and [makes the latest stable release and previous versions available](Documentation-release-process).
 
@@ -104,7 +104,7 @@ To preview the documentation locally:
     It updates the local website automatically when you save changes in your Markdown files.
 
 1. Deactivate the virtual environment if you work on another Python project, by running `deactivate`.
-  You can preview the same documentation site locally starting from step 3 and skipping step 4, until you update Python.
+  You can preview the same documentation site again starting from step 3 and skipping step 4, until you update Python.
 
 ### Preview on Read the Docs
 
@@ -213,13 +213,12 @@ You can [change the call-out title](https://squidfunk.github.io/mkdocs-material/
 > **Example:**
 >
 > ```markdown
-> !!! note "Note title"
+> !!! note
 >
 >     This is a multi-line note in the ConsenSys documentation.
 >     You can replace `note` with a different call-out type.
->     If you omit the custom note title, the default title is `Note`.
->     Each line in the call-out content must be indented by four spaces in order to be included in the
->     call-out.
+>     The default note title is `Note`.
+>     Each line in the call-out content must be indented by four spaces to be included in the call-out.
 > ```
 
 Supported types include:
@@ -418,13 +417,7 @@ The [Footnotes](https://squidfunk.github.io/mkdocs-material/reference/footnotes/
 
 If you have content to be repeated on multiple pages, you can create it in a common page in the `/docs/global` directory and include it in all required pages.
 
-The following example includes the content of the `test_accounts.md` page in another page.
-
-> **Example:**
->
-> ```markdown
-> {!global/test_accounts.md!}
-> ```
+For example, use `{!global/test_accounts.md!}` to include the content of the `test_accounts.md` page in another page.
 
 > **Note:** The [exclude plugin](https://github.com/apenwarr/mkdocs-exclude) excludes pages in the `/docs/global` directory (configurable in `mkdocs.yml`) from the final rendered site, since otherwise, every Markdown file is rendered and copied.
 > It's useful to prevent global files to be reachable as standalone pages, since they're intended to be included in other pages.
@@ -444,7 +437,7 @@ Text surrounded by double equal signs is highlighted in yellow.
 
 ### Key presses
 
-The [Keys](https://facelessuser.github.io/pymdown-extensions/extensions/keys/) extension enables styling key presses by surrounding them with double plus signs (`+`).
+The [Keys](https://facelessuser.github.io/pymdown-extensions/extensions/keys/) extension enables styling key presses by surrounding them with double plus signs.
 
 > **Example:**
 >
@@ -523,11 +516,7 @@ extra:
   support:
     email: quorum@consensys.net
 ```
-You can display the email in any documentation page with the following code:
-
-```markdown
-{{support.email}}
-```
+You can display the email in any documentation page using `{{support.email}}`.
 
 [MkDocs]: https://www.mkdocs.org/
 [Read the Docs]: https://readthedocs.org/
