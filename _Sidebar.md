@@ -2,7 +2,7 @@
 
 - **[Home](https://github.com/ConsenSys/doc.common/wiki)**
 - **[Contributing to documentation](https://github.com/ConsenSys/doc.common/wiki/Contributing-to-documentation)**
-- **[MkDocs and custom Markdown guide](https://github.com/ConsenSys/doc.common/wiki/MkDocs-and-custom-Markdown-guide)**
+- **[MkDocs and Markdown guide](https://github.com/ConsenSys/doc.common/wiki/MkDocs-and-Markdown-guide)**
 - **[Documentation style guide](https://github.com/ConsenSys/doc.common/wiki/Documentation-style-guide)**
 - **[Fixing CircleCI errors](https://github.com/ConsenSys/doc.common/wiki/Fixing-CircleCI-errors)**
 - **[Documentation release process](https://github.com/ConsenSys/doc.common/wiki/Documentation-release-process)**
