@@ -86,7 +86,7 @@ To contribute changes:
     ```
 
 1. The bottom of the PR page displays a list of [CircleCI](https://circleci.com/) checks that verify links, Markdown syntax, writing style, and more.
-  If you have any [CI errors](CircleCI-errors), make any required changes to your PR, repeating steps 5-7.
+  If you have any [CI errors](Fixing-CircleCI-errors), make any required changes to your PR, repeating steps 5-7.
 
 1. In the right sidebar of your PR, select the reviewer(s) who should review your PR (typically the original issue raiser).
   Ask the ConsenSys documentation team to review by selecting **ConsenSys/protocol-pliny** as a reviewer.
