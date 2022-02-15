@@ -32,7 +32,7 @@ The `docs` directory at the root of each ConsenSys documentation repository cont
 
 The documentation is automatically updated using [WebHooks](https://docs.readthedocs.io/en/stable/webhooks.html) linking GitHub to the Read the Docs site when you merge a pull request (PR) in the master branch of the ConsenSys documentation repository.
 
-The system also detects tags in the GitHub repository and makes the latest stable release and previous versions available.
+The system also detects tags in the GitHub repository and [makes the latest stable release and previous versions available](Documentation-release-process).
 
 ## MkDocs configuration
 
