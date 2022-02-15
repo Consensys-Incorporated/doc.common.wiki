@@ -1,10 +1,9 @@
 ConsenSys documentation uses [CircleCI](https://circleci.com/) to verify links, Markdown syntax, writing style, and more on all documentation changes.
-This following page describes the CI error types and frequent errors and fixes.
+This page describes the CI errors and fixes.
 
 Submitting or updating a PR automatically runs a CI job, displaying a checklist of the bottom of the PR page.
 
 Manually re-running a failed job on CircleCI requires a ConsenSys account.
-If you need to re-run a job, ask for help on [Discord](https://discord.gg/6cfyqRGbzq).
 Anyone can run the CI checks on their local machine using the [local tests helper scripts](https://github.com/Consensys/doc.common/tree/master/build_tools/scripts).
 
 ## `ci/circleci: build` errors
